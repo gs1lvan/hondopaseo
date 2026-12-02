@@ -23,9 +23,11 @@ def main():
         '<link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest">',
         '<link rel="icon" href="data:image/svg+xml;base64,' + encode_file(ROOT / 'assets/icon.svg') + '" type="image/svg+xml">')
     page = page.replace(
-        '<link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css">',
+        '<link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="rutas.css">',
         '<style>' + (ROOT / 'assets/leaflet.css').read_text(encoding='utf-8') + '\n' +
-        (ROOT / 'styles.css').read_text(encoding='utf-8') + '</style>')
+        (ROOT / 'styles.css').read_text(encoding='utf-8') + '\n' +
+        (ROOT / 'rutas.css').read_text(encoding='utf-8') + '</style>')
+    page = page.replace('href="ricote.html"', 'href="https://gs1lvan.github.io/hondopaseo/ricote.html"')
     page = page.replace('<script src="assets/leaflet.js" defer></script><script src="app.js" defer></script>', '')
     app = app.replace("function setHash(hash){history.replaceState(null,'',hash);}",
                       "function setHash(hash){try{history.replaceState(null,'',hash);}catch{}}")
