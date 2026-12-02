@@ -1,0 +1,579 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Cartagena · ruta circular con guía en cada parada</name>
+    <open>1</open>
+    <description>Ruta circular a pie de 3.9 km, con inicio y final en el mismo punto del puerto. 15 paradas numeradas. Todos los iconos y el único trazado son azules. Pulsa cualquier parada para abrir su ficha con historia, detalles, consejos y fuentes. Propuesta para el 5–6 de diciembre de 2026; horarios orientativos, sin reservas. El encendido inaugural del puerto es el sábado 5 a las 19:00. Anfiteatro: parada exterior. El trazado sigue la cartografía de OpenStreetMap y puede requerir ajustes por obras o accesos. Cartografía © OpenStreetMap contributors, https://www.openstreetmap.org/copyright. Información comprobada el 2/12/2026.</description>
+    <LookAt>
+      <longitude>-0.9847</longitude>
+      <latitude>37.6014</latitude>
+      <altitude>0</altitude>
+      <heading>0</heading>
+      <tilt>0</tilt>
+      <range>1700</range>
+      <altitudeMode>clampToGround</altitudeMode>
+    </LookAt>
+    <Style id="parada">
+      <IconStyle>
+        <scale>1.05</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+        </Icon>
+        <hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction" />
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.85</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <bgColor>ffffffff</bgColor>
+        <textColor>ff253343</textColor>
+        <text>$[description]</text>
+        <displayMode>default</displayMode>
+      </BalloonStyle>
+    </Style>
+    <Style id="ruta">
+      <LineStyle>
+        <color>ffb36b16</color>
+        <width>5</width>
+      </LineStyle>
+    </Style>
+    <Folder>
+      <name>15 paradas · pulsa para abrir la guía</name>
+      <open>1</open>
+      <Placemark>
+        <name>01. Puerto · inicio y final</name>
+        <description>&lt;div style="font-family:Arial,sans-serif;max-width:390px;color:#253343;line-height:1.45"&gt;
+&lt;div style="background:#166bb3;color:#fff;padding:14px 16px"&gt;&lt;div style="font-size:11px;letter-spacing:1px"&gt;CARTAGENA · PARADA 01 / 15&lt;/div&gt;&lt;h2 style="font-size:21px;margin:6px 0"&gt;Puerto · inicio y final&lt;/h2&gt;&lt;div style="font-size:13px"&gt;10:00 · salida | 19:00 · regreso&lt;/div&gt;&lt;/div&gt;
+&lt;div style="padding:8px 16px"&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Historia y curiosidades&lt;/h3&gt;&lt;p&gt;El frente marítimo permite entender la relación entre Cartagena y su puerto. La ampliación portuaria de comienzos del siglo XX transformó este entorno y dio lugar a la cercana plaza de los Héroes de Cavite.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Fíjate en&lt;/h3&gt;&lt;p&gt;Compara las fachadas históricas del frente urbano con los muelles y embarcaciones. Es un buen lugar para fotografiar la relación entre la ciudad y el mar.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Para tu visita&lt;/h3&gt;&lt;p&gt;Aquí empieza y termina el recorrido. El sábado 5 de diciembre de 2026, a las 19:00, se anuncia el encendido navideño con música, 300 drones y fuegos artificiales. El marcador es orientativo: no señala el escenario ni una entrada de aparcamiento. El domingo 6 no se repite el acto inaugural.&lt;/p&gt;&lt;p style="border-top:1px solid #dfe8ef;padding-top:10px"&gt;&lt;b&gt;Siguiente: 02. Paseo de Alfonso XII · patrimonio marítimo&lt;/b&gt;&lt;br/&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;destination=37.5974676%2C-0.9822334&amp;amp;travelmode=walking"&gt;Cómo llegar andando a la siguiente parada&lt;/a&gt;&lt;/p&gt;&lt;p style="font-size:11px;color:#607080"&gt;Fuentes: &lt;a href="https://www.turismoregiondemurcia.es/es/lugar_de_interes/plaza-de-los-heroes-de-cavite-y-cuba-7963/"&gt;Historia del frente marítimo&lt;/a&gt; · &lt;a href="https://www.cartagena.es/detalle_noticias.asp?id=90379"&gt;Programa del encendido&lt;/a&gt;&lt;br/&gt;Consulta: 2 de diciembre de 2026. Horarios orientativos.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</description>
+        <styleUrl>#parada</styleUrl>
+        <ExtendedData>
+          <Data name="orden">
+            <value>1</value>
+          </Data>
+          <Data name="horario_orientativo">
+            <value>10:00 · salida | 19:00 · regreso</value>
+          </Data>
+          <Data name="siguiente_parada">
+            <value>02. Paseo de Alfonso XII · patrimonio marítimo</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-0.9850843,37.5977360,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>02. Paseo de Alfonso XII · patrimonio marítimo</name>
+        <description>&lt;div style="font-family:Arial,sans-serif;max-width:390px;color:#253343;line-height:1.45"&gt;
+&lt;div style="background:#166bb3;color:#fff;padding:14px 16px"&gt;&lt;div style="font-size:11px;letter-spacing:1px"&gt;CARTAGENA · PARADA 02 / 15&lt;/div&gt;&lt;h2 style="font-size:21px;margin:6px 0"&gt;Paseo de Alfonso XII · patrimonio marítimo&lt;/h2&gt;&lt;div style="font-size:13px"&gt;10:10 · paseo junto al agua&lt;/div&gt;&lt;/div&gt;
+&lt;div style="padding:8px 16px"&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Historia y curiosidades&lt;/h3&gt;&lt;p&gt;En este paseo se encuentra ARQVA, el Museo Nacional de Arqueología Subacuática. Su sede actual se inauguró en 2008 y está dedicada a investigar, conservar y explicar el patrimonio sumergido español.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Fíjate en&lt;/h3&gt;&lt;p&gt;Observa la arquitectura contemporánea del museo y el contraste con las construcciones históricas del puerto. La arqueología submarina ayuda a conocer los viajes y el comercio del pasado.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Para tu visita&lt;/h3&gt;&lt;p&gt;La ruta propone un paseo exterior, no la entrada al museo. Después continúa hacia la calle Gisbert para acercarte al entorno del anfiteatro. El punto está en el paseo, no en la puerta de ARQVA.&lt;/p&gt;&lt;p style="border-top:1px solid #dfe8ef;padding-top:10px"&gt;&lt;b&gt;Siguiente: 03. Anfiteatro Romano · parada exterior&lt;/b&gt;&lt;br/&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;destination=37.6009114%2C-0.9806919&amp;amp;travelmode=walking"&gt;Cómo llegar andando a la siguiente parada&lt;/a&gt;&lt;/p&gt;&lt;p style="font-size:11px;color:#607080"&gt;Fuentes: &lt;a href="https://www.cultura.gob.es/cultura/areas/museos/mc/museos-estatales/prepara-tu-visita/arqva.html"&gt;ARQVA · Ministerio de Cultura&lt;/a&gt;&lt;br/&gt;Consulta: 2 de diciembre de 2026. Horarios orientativos.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</description>
+        <styleUrl>#parada</styleUrl>
+        <ExtendedData>
+          <Data name="orden">
+            <value>2</value>
+          </Data>
+          <Data name="horario_orientativo">
+            <value>10:10 · paseo junto al agua</value>
+          </Data>
+          <Data name="siguiente_parada">
+            <value>03. Anfiteatro Romano · parada exterior</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-0.9822334,37.5974676,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>03. Anfiteatro Romano · parada exterior</name>
+        <description>&lt;div style="font-family:Arial,sans-serif;max-width:390px;color:#253343;line-height:1.45"&gt;
+&lt;div style="background:#166bb3;color:#fff;padding:14px 16px"&gt;&lt;div style="font-size:11px;letter-spacing:1px"&gt;CARTAGENA · PARADA 03 / 15&lt;/div&gt;&lt;h2 style="font-size:21px;margin:6px 0"&gt;Anfiteatro Romano · parada exterior&lt;/h2&gt;&lt;div style="font-size:13px"&gt;10:45 · 15–25 minutos&lt;/div&gt;&lt;/div&gt;
+&lt;div style="padding:8px 16px"&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Historia y curiosidades&lt;/h3&gt;&lt;p&gt;Se construyó a mediados del siglo I d. C. para combates de gladiadores y espectáculos con animales. Podía acoger aproximadamente entre 10.000 y 11.000 espectadores. En 1854 se levantó sobre él la plaza de toros, que ocultó buena parte del edificio romano.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Fíjate en&lt;/h3&gt;&lt;p&gt;La curiosidad es la superposición de dos edificios de espectáculos separados por muchos siglos. Las excavaciones han recuperado accesos abovedados y estructuras relacionadas con la arena.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Para tu visita&lt;/h3&gt;&lt;p&gt;Parada en el entorno público exterior. No hay visita interior confirmada para el 5–6 de diciembre de 2026. Respeta las vallas y los desvíos de obras; no todos los restos son visibles desde la calle. Consulta: 968 500 093.&lt;/p&gt;&lt;p style="border-top:1px solid #dfe8ef;padding-top:10px"&gt;&lt;b&gt;Siguiente: 04. Plaza de la Merced · El Lago&lt;/b&gt;&lt;br/&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;destination=37.6024686%2C-0.9813390&amp;amp;travelmode=walking"&gt;Cómo llegar andando a la siguiente parada&lt;/a&gt;&lt;/p&gt;&lt;p style="font-size:11px;color:#607080"&gt;Fuentes: &lt;a href="https://puertodeculturas.cartagena.es/ficha_anfiteatro_romano.asp"&gt;Historia y visitas del anfiteatro&lt;/a&gt; · &lt;a href="https://www.cartagena.es/detalle_noticias.asp?id=90864"&gt;Situación de las obras · 2/12/2026&lt;/a&gt;&lt;br/&gt;Consulta: 2 de diciembre de 2026. Horarios orientativos.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</description>
+        <styleUrl>#parada</styleUrl>
+        <ExtendedData>
+          <Data name="orden">
+            <value>3</value>
+          </Data>
+          <Data name="horario_orientativo">
+            <value>10:45 · 15–25 minutos</value>
+          </Data>
+          <Data name="siguiente_parada">
+            <value>04. Plaza de la Merced · El Lago</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-0.9806919,37.6009114,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>04. Plaza de la Merced · El Lago</name>
+        <description>&lt;div style="font-family:Arial,sans-serif;max-width:390px;color:#253343;line-height:1.45"&gt;
+&lt;div style="background:#166bb3;color:#fff;padding:14px 16px"&gt;&lt;div style="font-size:11px;letter-spacing:1px"&gt;CARTAGENA · PARADA 04 / 15&lt;/div&gt;&lt;h2 style="font-size:21px;margin:6px 0"&gt;Plaza de la Merced · El Lago&lt;/h2&gt;&lt;div style="font-size:13px"&gt;11:20 · 15–20 minutos&lt;/div&gt;&lt;/div&gt;
+&lt;div style="padding:8px 16px"&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Historia y curiosidades&lt;/h3&gt;&lt;p&gt;La plaza tomó su nombre de un convento de la Merced hoy desaparecido. Su remodelación de 1878 incorporó especies adaptadas al clima. En 1926 se añadió el monumento al comandante Villamartín.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Fíjate en&lt;/h3&gt;&lt;p&gt;Busca el Palacio Aguirre, de 1901: su torre de esquina, la cerámica de colores y las abejas decorativas son detalles característicos. El edificio está vinculado al Museo Regional de Arte Moderno.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Para tu visita&lt;/h3&gt;&lt;p&gt;Paseo exterior por la plaza. Continúa por el entorno de la plaza de Risueño hacia la calle del Duque. Parte del patrimonio arqueológico del entorno sigue pendiente de recuperación.&lt;/p&gt;&lt;p style="border-top:1px solid #dfe8ef;padding-top:10px"&gt;&lt;b&gt;Siguiente: 05. Calle del Duque · la ciudad romana bajo tus pies&lt;/b&gt;&lt;br/&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;destination=37.6019325%2C-0.9822267&amp;amp;travelmode=walking"&gt;Cómo llegar andando a la siguiente parada&lt;/a&gt;&lt;/p&gt;&lt;p style="font-size:11px;color:#607080"&gt;Fuentes: &lt;a href="https://www.turismoregiondemurcia.es/es/jardin/plaza-de-la-merced-7971/"&gt;Plaza de la Merced · Turismo Región de Murcia&lt;/a&gt;&lt;br/&gt;Consulta: 2 de diciembre de 2026. Horarios orientativos.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</description>
+        <styleUrl>#parada</styleUrl>
+        <ExtendedData>
+          <Data name="orden">
+            <value>4</value>
+          </Data>
+          <Data name="horario_orientativo">
+            <value>11:20 · 15–20 minutos</value>
+          </Data>
+          <Data name="siguiente_parada">
+            <value>05. Calle del Duque · la ciudad romana bajo tus pies</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-0.9813390,37.6024686,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>05. Calle del Duque · la ciudad romana bajo tus pies</name>
+        <description>&lt;div style="font-family:Arial,sans-serif;max-width:390px;color:#253343;line-height:1.45"&gt;
+&lt;div style="background:#166bb3;color:#fff;padding:14px 16px"&gt;&lt;div style="font-size:11px;letter-spacing:1px"&gt;CARTAGENA · PARADA 05 / 15&lt;/div&gt;&lt;h2 style="font-size:21px;margin:6px 0"&gt;Calle del Duque · la ciudad romana bajo tus pies&lt;/h2&gt;&lt;div style="font-size:13px"&gt;11:40 · paseo hacia el museo&lt;/div&gt;&lt;/div&gt;
+&lt;div style="padding:8px 16px"&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Historia y curiosidades&lt;/h3&gt;&lt;p&gt;Este tramo permite enlazar el casco histórico con sus yacimientos romanos. Cerca está el Augusteum, en la calle Caballero, un espacio vinculado al culto al emperador Augusto.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Fíjate en&lt;/h3&gt;&lt;p&gt;Imagina el contraste entre las viviendas actuales y los edificios públicos de Carthago Nova conservados bajo el nivel de la calle. El culto imperial también servía para difundir el poder de Roma.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Para tu visita&lt;/h3&gt;&lt;p&gt;Esta parada es un enlace a pie: no incluye entrada al Augusteum. Sigue hacia la plaza de San Ginés y la calle San Francisco para llegar al callejón de Zorrilla.&lt;/p&gt;&lt;p style="border-top:1px solid #dfe8ef;padding-top:10px"&gt;&lt;b&gt;Siguiente: 06. Casa Museo Isaac Peral · callejón de Zorrilla&lt;/b&gt;&lt;br/&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;destination=37.6012301%2C-0.9837469&amp;amp;travelmode=walking"&gt;Cómo llegar andando a la siguiente parada&lt;/a&gt;&lt;/p&gt;&lt;p style="font-size:11px;color:#607080"&gt;Fuentes: &lt;a href="https://puertodeculturas.cartagena.es/ficha_augusteum.asp"&gt;Augusteum · Cartagena Puerto de Culturas&lt;/a&gt;&lt;br/&gt;Consulta: 2 de diciembre de 2026. Horarios orientativos.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</description>
+        <styleUrl>#parada</styleUrl>
+        <ExtendedData>
+          <Data name="orden">
+            <value>5</value>
+          </Data>
+          <Data name="horario_orientativo">
+            <value>11:40 · paseo hacia el museo</value>
+          </Data>
+          <Data name="siguiente_parada">
+            <value>06. Casa Museo Isaac Peral · callejón de Zorrilla</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-0.9822267,37.6019325,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>06. Casa Museo Isaac Peral · callejón de Zorrilla</name>
+        <description>&lt;div style="font-family:Arial,sans-serif;max-width:390px;color:#253343;line-height:1.45"&gt;
+&lt;div style="background:#166bb3;color:#fff;padding:14px 16px"&gt;&lt;div style="font-size:11px;letter-spacing:1px"&gt;CARTAGENA · PARADA 06 / 15&lt;/div&gt;&lt;h2 style="font-size:21px;margin:6px 0"&gt;Casa Museo Isaac Peral · callejón de Zorrilla&lt;/h2&gt;&lt;div style="font-size:13px"&gt;12:00 · 40–60 minutos&lt;/div&gt;&lt;/div&gt;
+&lt;div style="padding:8px 16px"&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Historia y curiosidades&lt;/h3&gt;&lt;p&gt;Isaac Peral nació en Cartagena el 1 de junio de 1851. Marino e inventor, desarrolló el submarino torpedero eléctrico. Su casa natal abrió como museo el 1 de junio de 2026, coincidiendo con el 175 aniversario de su nacimiento.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Fíjate en&lt;/h3&gt;&lt;p&gt;En el edificio se conservaron la escalera, elementos de madera y un aljibe del siglo XVIII visible bajo un suelo de vidrio. En la esquina con la calle San Francisco hay un mural dedicado al inventor y a su submarino.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Para tu visita&lt;/h3&gt;&lt;p&gt;Dirección: callejón de Zorrilla, 3. Horario de invierno publicado: martes a domingo, 10:00–17:30. Entrada general: 4 €; reducida: 3 €. Visita guiada publicada a las 12:00, de unos 40 minutos, sujeta a disponibilidad. Marcador orientativo en el callejón.&lt;/p&gt;&lt;p style="border-top:1px solid #dfe8ef;padding-top:10px"&gt;&lt;b&gt;Siguiente: 07. Plaza de San Francisco · Casa Maestre&lt;/b&gt;&lt;br/&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;destination=37.6021555%2C-0.9843008&amp;amp;travelmode=walking"&gt;Cómo llegar andando a la siguiente parada&lt;/a&gt;&lt;/p&gt;&lt;p style="font-size:11px;color:#607080"&gt;Fuentes: &lt;a href="https://puertodeculturas.cartagena.es/ficha_isaac_peral.asp"&gt;Información, horarios y entradas&lt;/a&gt; · &lt;a href="https://www.cartagena.es/detalle_noticias.asp?id=88397"&gt;Apertura y rehabilitación&lt;/a&gt;&lt;br/&gt;Consulta: 2 de diciembre de 2026. Horarios orientativos.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</description>
+        <styleUrl>#parada</styleUrl>
+        <ExtendedData>
+          <Data name="orden">
+            <value>6</value>
+          </Data>
+          <Data name="horario_orientativo">
+            <value>12:00 · 40–60 minutos</value>
+          </Data>
+          <Data name="siguiente_parada">
+            <value>07. Plaza de San Francisco · Casa Maestre</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-0.9837469,37.6012301,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>07. Plaza de San Francisco · Casa Maestre</name>
+        <description>&lt;div style="font-family:Arial,sans-serif;max-width:390px;color:#253343;line-height:1.45"&gt;
+&lt;div style="background:#166bb3;color:#fff;padding:14px 16px"&gt;&lt;div style="font-size:11px;letter-spacing:1px"&gt;CARTAGENA · PARADA 07 / 15&lt;/div&gt;&lt;h2 style="font-size:21px;margin:6px 0"&gt;Plaza de San Francisco · Casa Maestre&lt;/h2&gt;&lt;div style="font-size:13px"&gt;13:00 · pausa para comer&lt;/div&gt;&lt;/div&gt;
+&lt;div style="padding:8px 16px"&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Historia y curiosidades&lt;/h3&gt;&lt;p&gt;La Casa Maestre, de 1906, es una de las fachadas modernistas de la plaza. Su diseño se inspira en la Casa Calvet de Gaudí; la fachada es la parte conservada conforme al proyecto original.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Fíjate en&lt;/h3&gt;&lt;p&gt;Detente en la ornamentación de la puerta, el mirador central y las curvas de las ventanas. Mira las fachadas desde cierta distancia para apreciar la composición completa.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Para tu visita&lt;/h3&gt;&lt;p&gt;Buen punto del recorrido para comer o tomar algo. La Casa Maestre es de acceso privado: se contempla desde el exterior. El marcador está en el borde peatonal de la plaza.&lt;/p&gt;&lt;p style="border-top:1px solid #dfe8ef;padding-top:10px"&gt;&lt;b&gt;Siguiente: 08. Santa Florentina · paseo comercial y Navidad&lt;/b&gt;&lt;br/&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;destination=37.6041689%2C-0.9872203&amp;amp;travelmode=walking"&gt;Cómo llegar andando a la siguiente parada&lt;/a&gt;&lt;/p&gt;&lt;p style="font-size:11px;color:#607080"&gt;Fuentes: &lt;a href="https://www.turismoregiondemurcia.es/es/monumento/casa-maestre-7879/"&gt;Casa Maestre · Turismo Región de Murcia&lt;/a&gt;&lt;br/&gt;Consulta: 2 de diciembre de 2026. Horarios orientativos.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</description>
+        <styleUrl>#parada</styleUrl>
+        <ExtendedData>
+          <Data name="orden">
+            <value>7</value>
+          </Data>
+          <Data name="horario_orientativo">
+            <value>13:00 · pausa para comer</value>
+          </Data>
+          <Data name="siguiente_parada">
+            <value>08. Santa Florentina · paseo comercial y Navidad</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-0.9843008,37.6021555,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>08. Santa Florentina · paseo comercial y Navidad</name>
+        <description>&lt;div style="font-family:Arial,sans-serif;max-width:390px;color:#253343;line-height:1.45"&gt;
+&lt;div style="background:#166bb3;color:#fff;padding:14px 16px"&gt;&lt;div style="font-size:11px;letter-spacing:1px"&gt;CARTAGENA · PARADA 08 / 15&lt;/div&gt;&lt;h2 style="font-size:21px;margin:6px 0"&gt;Santa Florentina · paseo comercial y Navidad&lt;/h2&gt;&lt;div style="font-size:13px"&gt;15:00 · paseo sin prisas&lt;/div&gt;&lt;/div&gt;
+&lt;div style="padding:8px 16px"&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Historia y curiosidades&lt;/h3&gt;&lt;p&gt;Santa Florentina forma parte del conjunto de calles del centro que reciben iluminación navideña en 2026. Los motivos anunciados para estas vías se inspiran en ramas de almendro.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Fíjate en&lt;/h3&gt;&lt;p&gt;Compara la decoración de esta calle con la de Carmen y Jabonerías. De día puedes fijarte en escaparates y fachadas; las luces se estrenan el sábado 5 a las 19:00.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Para tu visita&lt;/h3&gt;&lt;p&gt;El marcador señala el extremo de Santa Florentina próximo a San Fernando y Juan XXIII. La ruta continúa hacia Canales y la calle del Carmen. La apertura de cada comercio depende del establecimiento.&lt;/p&gt;&lt;p style="border-top:1px solid #dfe8ef;padding-top:10px"&gt;&lt;b&gt;Siguiente: 09. Calle del Carmen · historia y escaparates&lt;/b&gt;&lt;br/&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;destination=37.6044055%2C-0.9897635&amp;amp;travelmode=walking"&gt;Cómo llegar andando a la siguiente parada&lt;/a&gt;&lt;/p&gt;&lt;p style="font-size:11px;color:#607080"&gt;Fuentes: &lt;a href="https://www.cartagena.es/detalle_noticias.asp?id=90379"&gt;Decoración navideña anunciada para 2026&lt;/a&gt;&lt;br/&gt;Consulta: 2 de diciembre de 2026. Horarios orientativos.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</description>
+        <styleUrl>#parada</styleUrl>
+        <ExtendedData>
+          <Data name="orden">
+            <value>8</value>
+          </Data>
+          <Data name="horario_orientativo">
+            <value>15:00 · paseo sin prisas</value>
+          </Data>
+          <Data name="siguiente_parada">
+            <value>09. Calle del Carmen · historia y escaparates</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-0.9872203,37.6041689,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>09. Calle del Carmen · historia y escaparates</name>
+        <description>&lt;div style="font-family:Arial,sans-serif;max-width:390px;color:#253343;line-height:1.45"&gt;
+&lt;div style="background:#166bb3;color:#fff;padding:14px 16px"&gt;&lt;div style="font-size:11px;letter-spacing:1px"&gt;CARTAGENA · PARADA 09 / 15&lt;/div&gt;&lt;h2 style="font-size:21px;margin:6px 0"&gt;Calle del Carmen · historia y escaparates&lt;/h2&gt;&lt;div style="font-size:13px"&gt;15:30 · paseo comercial&lt;/div&gt;&lt;/div&gt;
+&lt;div style="padding:8px 16px"&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Historia y curiosidades&lt;/h3&gt;&lt;p&gt;El nombre de la calle se vincula a la iglesia del Carmen. El templo fue construido entre finales del siglo XVII y 1710 como iglesia del convento de San Joaquín, de los Carmelitas Descalzos.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Fíjate en&lt;/h3&gt;&lt;p&gt;Si recorres la calle, busca la iglesia y compara su fachada con los edificios comerciales. En este eje también está la Casa Dorda, obra de Víctor Beltrí con balcones y decoración floral.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Para tu visita&lt;/h3&gt;&lt;p&gt;El punto marca el cruce con San Roque, no la puerta de la iglesia. Desde aquí, San Roque permite pasar a Jabonerías y continuar el recorrido circular.&lt;/p&gt;&lt;p style="border-top:1px solid #dfe8ef;padding-top:10px"&gt;&lt;b&gt;Siguiente: 10. Calle Jabonerías · memoria de los oficios&lt;/b&gt;&lt;br/&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;destination=37.6040547%2C-0.9903287&amp;amp;travelmode=walking"&gt;Cómo llegar andando a la siguiente parada&lt;/a&gt;&lt;/p&gt;&lt;p style="font-size:11px;color:#607080"&gt;Fuentes: &lt;a href="https://archivogeneral.carm.es/archivoGeneral/arg.detalle_documento_descriptor?idDetalle=2991828&amp;amp;idFicha=1006"&gt;Historia de la iglesia · Archivo General de Murcia&lt;/a&gt; · &lt;a href="https://turismo.cartagena.es/itinerario_modernista.asp"&gt;Casa Dorda · ruta municipal&lt;/a&gt;&lt;br/&gt;Consulta: 2 de diciembre de 2026. Horarios orientativos.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</description>
+        <styleUrl>#parada</styleUrl>
+        <ExtendedData>
+          <Data name="orden">
+            <value>9</value>
+          </Data>
+          <Data name="horario_orientativo">
+            <value>15:30 · paseo comercial</value>
+          </Data>
+          <Data name="siguiente_parada">
+            <value>10. Calle Jabonerías · memoria de los oficios</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-0.9897635,37.6044055,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>10. Calle Jabonerías · memoria de los oficios</name>
+        <description>&lt;div style="font-family:Arial,sans-serif;max-width:390px;color:#253343;line-height:1.45"&gt;
+&lt;div style="background:#166bb3;color:#fff;padding:14px 16px"&gt;&lt;div style="font-size:11px;letter-spacing:1px"&gt;CARTAGENA · PARADA 10 / 15&lt;/div&gt;&lt;h2 style="font-size:21px;margin:6px 0"&gt;Calle Jabonerías · memoria de los oficios&lt;/h2&gt;&lt;div style="font-size:13px"&gt;16:00 · paseo comercial&lt;/div&gt;&lt;/div&gt;
+&lt;div style="padding:8px 16px"&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Historia y curiosidades&lt;/h3&gt;&lt;p&gt;El nombre de Jabonerías recuerda las fábricas y almacenes de jabón que existieron en esta zona. Es un ejemplo de cómo los nombres de las calles conservan la memoria de sus antiguos oficios.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Fíjate en&lt;/h3&gt;&lt;p&gt;Además de los escaparates, observa los balcones y los cambios de anchura de la calle. La Navidad de 2026 incluye aquí motivos luminosos de inspiración vegetal.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Para tu visita&lt;/h3&gt;&lt;p&gt;Recorre Jabonerías hacia el sureste hasta enlazar con el entorno del Icue y Puertas de Murcia. Este tramo evita volver por la calle del Carmen.&lt;/p&gt;&lt;p style="border-top:1px solid #dfe8ef;padding-top:10px"&gt;&lt;b&gt;Siguiente: 11. Puertas de Murcia · El Icue y Palacio Pedreño&lt;/b&gt;&lt;br/&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;destination=37.6022789%2C-0.9876381&amp;amp;travelmode=walking"&gt;Cómo llegar andando a la siguiente parada&lt;/a&gt;&lt;/p&gt;&lt;p style="font-size:11px;color:#607080"&gt;Fuentes: &lt;a href="https://cartagenadelevante.com/2013/09/26/cartagena-jabonerias-versus-sagasta/"&gt;Historia del nombre de la calle&lt;/a&gt; · &lt;a href="https://www.cartagena.es/detalle_noticias.asp?id=90379"&gt;Decoración navideña&lt;/a&gt;&lt;br/&gt;Consulta: 2 de diciembre de 2026. Horarios orientativos.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</description>
+        <styleUrl>#parada</styleUrl>
+        <ExtendedData>
+          <Data name="orden">
+            <value>10</value>
+          </Data>
+          <Data name="horario_orientativo">
+            <value>16:00 · paseo comercial</value>
+          </Data>
+          <Data name="siguiente_parada">
+            <value>11. Puertas de Murcia · El Icue y Palacio Pedreño</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-0.9903287,37.6040547,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>11. Puertas de Murcia · El Icue y Palacio Pedreño</name>
+        <description>&lt;div style="font-family:Arial,sans-serif;max-width:390px;color:#253343;line-height:1.45"&gt;
+&lt;div style="background:#166bb3;color:#fff;padding:14px 16px"&gt;&lt;div style="font-size:11px;letter-spacing:1px"&gt;CARTAGENA · PARADA 11 / 15&lt;/div&gt;&lt;h2 style="font-size:21px;margin:6px 0"&gt;Puertas de Murcia · El Icue y Palacio Pedreño&lt;/h2&gt;&lt;div style="font-size:13px"&gt;16:20 · 10–15 minutos&lt;/div&gt;&lt;/div&gt;
+&lt;div style="padding:8px 16px"&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Historia y curiosidades&lt;/h3&gt;&lt;p&gt;En el encuentro de Puertas de Murcia con Carmen, Santa Florentina y Sagasta está El Icue, escultura de Manuel Ardil Pagán que representa al muchacho popular que deambulaba por los muelles de Cartagena.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Fíjate en&lt;/h3&gt;&lt;p&gt;Antes de continuar, busca la figura del Icue en el cruce. Frente a ella está el Palacio Pedreño, cuya decoración incluye una cabeza de Mercurio, personaje asociado al comercio.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Para tu visita&lt;/h3&gt;&lt;p&gt;El marcador se sitúa más adelante, en Puertas de Murcia: el Icue queda al paso desde Jabonerías. Continúa hacia San Sebastián. Es un tramo comercial para caminar despacio.&lt;/p&gt;&lt;p style="border-top:1px solid #dfe8ef;padding-top:10px"&gt;&lt;b&gt;Siguiente: 12. Plaza de San Sebastián · detalles modernistas&lt;/b&gt;&lt;br/&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;destination=37.6015629%2C-0.9867832&amp;amp;travelmode=walking"&gt;Cómo llegar andando a la siguiente parada&lt;/a&gt;&lt;/p&gt;&lt;p style="font-size:11px;color:#607080"&gt;Fuentes: &lt;a href="https://www.turismoregiondemurcia.es/es/monumento/el-icue-7973/"&gt;El Icue · Turismo Región de Murcia&lt;/a&gt; · &lt;a href="https://turismo.cartagena.es/itinerario_modernista.asp"&gt;Palacio Pedreño · ruta municipal&lt;/a&gt;&lt;br/&gt;Consulta: 2 de diciembre de 2026. Horarios orientativos.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</description>
+        <styleUrl>#parada</styleUrl>
+        <ExtendedData>
+          <Data name="orden">
+            <value>11</value>
+          </Data>
+          <Data name="horario_orientativo">
+            <value>16:20 · 10–15 minutos</value>
+          </Data>
+          <Data name="siguiente_parada">
+            <value>12. Plaza de San Sebastián · detalles modernistas</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-0.9876381,37.6022789,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>12. Plaza de San Sebastián · detalles modernistas</name>
+        <description>&lt;div style="font-family:Arial,sans-serif;max-width:390px;color:#253343;line-height:1.45"&gt;
+&lt;div style="background:#166bb3;color:#fff;padding:14px 16px"&gt;&lt;div style="font-size:11px;letter-spacing:1px"&gt;CARTAGENA · PARADA 12 / 15&lt;/div&gt;&lt;h2 style="font-size:21px;margin:6px 0"&gt;Plaza de San Sebastián · detalles modernistas&lt;/h2&gt;&lt;div style="font-size:13px"&gt;16:40 · 10–15 minutos&lt;/div&gt;&lt;/div&gt;
+&lt;div style="padding:8px 16px"&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Historia y curiosidades&lt;/h3&gt;&lt;p&gt;Desde este entorno puedes acercarte al Gran Hotel, inaugurado en 1916. Su arquitectura combina influencias del modernismo francés y vienés.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Fíjate en&lt;/h3&gt;&lt;p&gt;Su elemento más reconocible es la esquina curva coronada por una cúpula. Observa también la alternancia de colores de las plantas y los detalles de hierro.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Para tu visita&lt;/h3&gt;&lt;p&gt;La parada es exterior. Después baja por la calle Mayor hacia el Ayuntamiento. En la plaza se ha anunciado un gran ángel luminoso para la Navidad de 2026.&lt;/p&gt;&lt;p style="border-top:1px solid #dfe8ef;padding-top:10px"&gt;&lt;b&gt;Siguiente: 13. Calle Mayor · fachadas para mirar hacia arriba&lt;/b&gt;&lt;br/&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;destination=37.6001941%2C-0.9863204&amp;amp;travelmode=walking"&gt;Cómo llegar andando a la siguiente parada&lt;/a&gt;&lt;/p&gt;&lt;p style="font-size:11px;color:#607080"&gt;Fuentes: &lt;a href="https://itrem.carm.es/es/monumento/gran-hotel-7894/"&gt;Gran Hotel · Turismo Región de Murcia&lt;/a&gt; · &lt;a href="https://turismo.cartagena.es/itinerario_modernista.asp"&gt;Detalles arquitectónicos · ruta municipal&lt;/a&gt; · &lt;a href="https://www.cartagena.es/detalle_noticias.asp?id=90379"&gt;Navidad 2026&lt;/a&gt;&lt;br/&gt;Consulta: 2 de diciembre de 2026. Horarios orientativos.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</description>
+        <styleUrl>#parada</styleUrl>
+        <ExtendedData>
+          <Data name="orden">
+            <value>12</value>
+          </Data>
+          <Data name="horario_orientativo">
+            <value>16:40 · 10–15 minutos</value>
+          </Data>
+          <Data name="siguiente_parada">
+            <value>13. Calle Mayor · fachadas para mirar hacia arriba</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-0.9867832,37.6015629,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>13. Calle Mayor · fachadas para mirar hacia arriba</name>
+        <description>&lt;div style="font-family:Arial,sans-serif;max-width:390px;color:#253343;line-height:1.45"&gt;
+&lt;div style="background:#166bb3;color:#fff;padding:14px 16px"&gt;&lt;div style="font-size:11px;letter-spacing:1px"&gt;CARTAGENA · PARADA 13 / 15&lt;/div&gt;&lt;h2 style="font-size:21px;margin:6px 0"&gt;Calle Mayor · fachadas para mirar hacia arriba&lt;/h2&gt;&lt;div style="font-size:13px"&gt;17:00 · 20–30 minutos&lt;/div&gt;&lt;/div&gt;
+&lt;div style="padding:8px 16px"&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Historia y curiosidades&lt;/h3&gt;&lt;p&gt;La calle Mayor concentra edificios del modernismo cartagenero. En la Casa Llagostera, de 1916, la cerámica de Gaspar Polo representa a Minerva y Mercurio y los escudos de Barcelona, Cartagena y Manlleu.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Fíjate en&lt;/h3&gt;&lt;p&gt;Busca también los miradores blancos de la Casa Cervantes y los símbolos de sus fachadas relacionados con el comercio, la industria y la minería.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Para tu visita&lt;/h3&gt;&lt;p&gt;La ruta propone contemplar los exteriores y pasear por el eje comercial. La accesibilidad interior depende de cada edificio. Continúa hacia la plaza del Ayuntamiento.&lt;/p&gt;&lt;p style="border-top:1px solid #dfe8ef;padding-top:10px"&gt;&lt;b&gt;Siguiente: 14. Plaza del Ayuntamiento · Palacio Consistorial&lt;/b&gt;&lt;br/&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;destination=37.5992244%2C-0.9856867&amp;amp;travelmode=walking"&gt;Cómo llegar andando a la siguiente parada&lt;/a&gt;&lt;/p&gt;&lt;p style="font-size:11px;color:#607080"&gt;Fuentes: &lt;a href="https://turismo.cartagena.es/itinerario_modernista.asp"&gt;Casa Llagostera y Casa Cervantes · ruta municipal&lt;/a&gt;&lt;br/&gt;Consulta: 2 de diciembre de 2026. Horarios orientativos.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</description>
+        <styleUrl>#parada</styleUrl>
+        <ExtendedData>
+          <Data name="orden">
+            <value>13</value>
+          </Data>
+          <Data name="horario_orientativo">
+            <value>17:00 · 20–30 minutos</value>
+          </Data>
+          <Data name="siguiente_parada">
+            <value>14. Plaza del Ayuntamiento · Palacio Consistorial</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-0.9863204,37.6001941,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>14. Plaza del Ayuntamiento · Palacio Consistorial</name>
+        <description>&lt;div style="font-family:Arial,sans-serif;max-width:390px;color:#253343;line-height:1.45"&gt;
+&lt;div style="background:#166bb3;color:#fff;padding:14px 16px"&gt;&lt;div style="font-size:11px;letter-spacing:1px"&gt;CARTAGENA · PARADA 14 / 15&lt;/div&gt;&lt;h2 style="font-size:21px;margin:6px 0"&gt;Plaza del Ayuntamiento · Palacio Consistorial&lt;/h2&gt;&lt;div style="font-size:13px"&gt;17:30 · 20–30 minutos&lt;/div&gt;&lt;/div&gt;
+&lt;div style="padding:8px 16px"&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Historia y curiosidades&lt;/h3&gt;&lt;p&gt;El Palacio Consistorial se construyó entre 1900 y 1907, con proyecto de Tomás Rico y colaboración de Francisco de Paula Oliver. Su planta triangular permite que cada una de sus tres fachadas sea distinta.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Fíjate en&lt;/h3&gt;&lt;p&gt;Fíjate en las cúpulas, los escudos y las cabezas decorativas. En su construcción se usaron mármol de Macael, granito, hierro y zinc. Si visitas el interior, destaca la escalera imperial.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Para tu visita&lt;/h3&gt;&lt;p&gt;La parada principal es exterior; consulta aparte el acceso al interior. En esta plaza se ha anunciado un árbol navideño transitable de 20 metros. Las luces se estrenan el sábado 5 a las 19:00.&lt;/p&gt;&lt;p style="border-top:1px solid #dfe8ef;padding-top:10px"&gt;&lt;b&gt;Siguiente: 15. Héroes de Cavite · memoria naval&lt;/b&gt;&lt;br/&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;destination=37.5981993%2C-0.9859244&amp;amp;travelmode=walking"&gt;Cómo llegar andando a la siguiente parada&lt;/a&gt;&lt;/p&gt;&lt;p style="font-size:11px;color:#607080"&gt;Fuentes: &lt;a href="https://itrem.carm.es/es/monumento/palacio-consistorial-350/"&gt;Palacio Consistorial · Turismo Región de Murcia&lt;/a&gt; · &lt;a href="https://www.cartagena.es/detalle_noticias.asp?id=90379"&gt;Árbol y decoración navideña&lt;/a&gt;&lt;br/&gt;Consulta: 2 de diciembre de 2026. Horarios orientativos.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</description>
+        <styleUrl>#parada</styleUrl>
+        <ExtendedData>
+          <Data name="orden">
+            <value>14</value>
+          </Data>
+          <Data name="horario_orientativo">
+            <value>17:30 · 20–30 minutos</value>
+          </Data>
+          <Data name="siguiente_parada">
+            <value>15. Héroes de Cavite · memoria naval</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-0.9856867,37.5992244,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>15. Héroes de Cavite · memoria naval</name>
+        <description>&lt;div style="font-family:Arial,sans-serif;max-width:390px;color:#253343;line-height:1.45"&gt;
+&lt;div style="background:#166bb3;color:#fff;padding:14px 16px"&gt;&lt;div style="font-size:11px;letter-spacing:1px"&gt;CARTAGENA · PARADA 15 / 15&lt;/div&gt;&lt;h2 style="font-size:21px;margin:6px 0"&gt;Héroes de Cavite · memoria naval&lt;/h2&gt;&lt;div style="font-size:13px"&gt;18:00 · regreso al puerto&lt;/div&gt;&lt;/div&gt;
+&lt;div style="padding:8px 16px"&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Historia y curiosidades&lt;/h3&gt;&lt;p&gt;El monumento se inauguró en 1923 y es obra de Julio González Pola, financiada por suscripción pública. Recuerda a los caídos de 1898; Cartagena fue puerto de partida de la escuadra de Cuba.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Fíjate en&lt;/h3&gt;&lt;p&gt;Observa las figuras del conjunto y cómo se relacionan con el frente marítimo. El espacio de la plaza surgió tras la transformación de la antigua dársena de botes a comienzos del siglo XX.&lt;/p&gt;&lt;h3 style="font-size:15px;color:#166bb3"&gt;Para tu visita&lt;/h3&gt;&lt;p&gt;Desde aquí regresa a la parada 01, cerrando el círculo en el puerto. Si vas el sábado 5, puedes esperar al encendido de las 19:00; después, un paseo por las calles del centro permite ver las luces encendidas.&lt;/p&gt;&lt;p style="border-top:1px solid #dfe8ef;padding-top:10px"&gt;&lt;b&gt;Siguiente: 01. Puerto · inicio y final&lt;/b&gt;&lt;br/&gt;&lt;a href="https://www.google.com/maps/dir/?api=1&amp;amp;destination=37.5977360%2C-0.9850843&amp;amp;travelmode=walking"&gt;Cómo llegar andando a la siguiente parada&lt;/a&gt;&lt;/p&gt;&lt;p style="font-size:11px;color:#607080"&gt;Fuentes: &lt;a href="https://www.turismoregiondemurcia.es/es/lugar_de_interes/plaza-de-los-heroes-de-cavite-y-cuba-7963/"&gt;Plaza y monumento · Turismo Región de Murcia&lt;/a&gt;&lt;br/&gt;Consulta: 2 de diciembre de 2026. Horarios orientativos.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</description>
+        <styleUrl>#parada</styleUrl>
+        <ExtendedData>
+          <Data name="orden">
+            <value>15</value>
+          </Data>
+          <Data name="horario_orientativo">
+            <value>18:00 · regreso al puerto</value>
+          </Data>
+          <Data name="siguiente_parada">
+            <value>01. Puerto · inicio y final</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-0.9859244,37.5981993,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Placemark>
+      <name>Ruta circular completa · 3.9 km</name>
+      <description>Un único recorrido a pie y de un solo color. Empieza en la parada 01 del puerto, sigue las paradas 02 a 15 y vuelve exactamente al punto inicial. Pulsa los iconos para abrir las fichas. Pequeños accesos a monumentos pueden requerir volver unos metros. Trazado orientativo según OpenStreetMap: sigue la señalización local.</description>
+      <styleUrl>#ruta</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-0.9850843,37.5977360,0
+-0.9845919,37.5977542,0
+-0.9845347,37.5977746,0
+-0.9842318,37.5977850,0
+-0.9837071,37.5978031,0
+-0.9837071,37.5977990,0
+-0.9837048,37.5977694,0
+-0.9833978,37.5977802,0
+-0.9833520,37.5977649,0
+-0.9833113,37.5977513,0
+-0.9832910,37.5974296,0
+-0.9822334,37.5974676,0
+-0.9822262,37.5977407,0
+-0.9821834,37.5977429,0
+-0.9821405,37.5977450,0
+-0.9820831,37.5978599,0
+-0.9799826,37.5979385,0
+-0.9799847,37.5979979,0
+-0.9799887,37.5981133,0
+-0.9799920,37.5982080,0
+-0.9799933,37.5982441,0
+-0.9797574,37.5982526,0
+-0.9797026,37.5982546,0
+-0.9797032,37.5982589,0
+-0.9797541,37.5986119,0
+-0.9797731,37.5987290,0
+-0.9798230,37.5987091,0
+-0.9798291,37.5987534,0
+-0.9798371,37.5987652,0
+-0.9798618,37.5988017,0
+-0.9798906,37.5988442,0
+-0.9798995,37.5988574,0
+-0.9799646,37.5989534,0
+-0.9804883,37.5997274,0
+-0.9806375,37.5999479,0
+-0.9806769,37.6000050,0
+-0.9806889,37.6000276,0
+-0.9806984,37.6000504,0
+-0.9807078,37.6000773,0
+-0.9807145,37.6001043,0
+-0.9807232,37.6001363,0
+-0.9807359,37.6001740,0
+-0.9807426,37.6001881,0
+-0.9807508,37.6002016,0
+-0.9807608,37.6002152,0
+-0.9807727,37.6002276,0
+-0.9807399,37.6002482,0
+-0.9807561,37.6002638,0
+-0.9807730,37.6002774,0
+-0.9807939,37.6002920,0
+-0.9808173,37.6003080,0
+-0.9808438,37.6003277,0
+-0.9808665,37.6003471,0
+-0.9808896,37.6003692,0
+-0.9809112,37.6003936,0
+-0.9809424,37.6004359,0
+-0.9813178,37.6009616,0
+-0.9813860,37.6010570,0
+-0.9816433,37.6014168,0
+-0.9821042,37.6018747,0
+-0.9820625,37.6019007,0
+-0.9821201,37.6019580,0
+-0.9820903,37.6019759,0
+-0.9819118,37.6020831,0
+-0.9817902,37.6019463,0
+-0.9817491,37.6019045,0
+-0.9815287,37.6016805,0
+-0.9813631,37.6015011,0
+-0.9811933,37.6013062,0
+-0.9811107,37.6013565,0
+-0.9809995,37.6012645,0
+-0.9806919,37.6009114,0
+-0.9801141,37.6012506,0
+-0.9805459,37.6012883,0
+-0.9807125,37.6013046,0
+-0.9809040,37.6015257,0
+-0.9809893,37.6016236,0
+-0.9811730,37.6018272,0
+-0.9812003,37.6018589,0
+-0.9815874,37.6022789,0
+-0.9816110,37.6023045,0
+-0.9813390,37.6024686,0
+-0.9813858,37.6025182,0
+-0.9814308,37.6024899,0
+-0.9814088,37.6024669,0
+-0.9821399,37.6020284,0
+-0.9822080,37.6019877,0
+-0.9821841,37.6019604,0
+-0.9822267,37.6019325,0
+-0.9830691,37.6013800,0
+-0.9831947,37.6014921,0
+-0.9832686,37.6014901,0
+-0.9839010,37.6014661,0
+-0.9837469,37.6012301,0
+-0.9839010,37.6014661,0
+-0.9841349,37.6014535,0
+-0.9841787,37.6014507,0
+-0.9842510,37.6014400,0
+-0.9843341,37.6014198,0
+-0.9843991,37.6013945,0
+-0.9844811,37.6014815,0
+-0.9844731,37.6015129,0
+-0.9845837,37.6016681,0
+-0.9846664,37.6016331,0
+-0.9847767,37.6017821,0
+-0.9848474,37.6018721,0
+-0.9848069,37.6018807,0
+-0.9846885,37.6019133,0
+-0.9846703,37.6019229,0
+-0.9846503,37.6019352,0
+-0.9845115,37.6020233,0
+-0.9843008,37.6021555,0
+-0.9841737,37.6022339,0
+-0.9840639,37.6023016,0
+-0.9840012,37.6023412,0
+-0.9839094,37.6023970,0
+-0.9838989,37.6024254,0
+-0.9840611,37.6026029,0
+-0.9841992,37.6027560,0
+-0.9842370,37.6027979,0
+-0.9844136,37.6029819,0
+-0.9839835,37.6031769,0
+-0.9843120,37.6035578,0
+-0.9844255,37.6036975,0
+-0.9849560,37.6037837,0
+-0.9849737,37.6037867,0
+-0.9856920,37.6039095,0
+-0.9863479,37.6040208,0
+-0.9866732,37.6040761,0
+-0.9872203,37.6041689,0
+-0.9881014,37.6046909,0
+-0.9886522,37.6043629,0
+-0.9892243,37.6039945,0
+-0.9897635,37.6044055,0
+-0.9903003,37.6040729,0
+-0.9903287,37.6040547,0
+-0.9901274,37.6038617,0
+-0.9899663,37.6037726,0
+-0.9895796,37.6035554,0
+-0.9893213,37.6034113,0
+-0.9891315,37.6033101,0
+-0.9890764,37.6032867,0
+-0.9884637,37.6030602,0
+-0.9881139,37.6029359,0
+-0.9878774,37.6026199,0
+-0.9876381,37.6022789,0
+-0.9874787,37.6021739,0
+-0.9873994,37.6021187,0
+-0.9872672,37.6019805,0
+-0.9871968,37.6019028,0
+-0.9871210,37.6018139,0
+-0.9870020,37.6017667,0
+-0.9868431,37.6017874,0
+-0.9868401,37.6017456,0
+-0.9868344,37.6017206,0
+-0.9867832,37.6015629,0
+-0.9866984,37.6015817,0
+-0.9866551,37.6015439,0
+-0.9866653,37.6015392,0
+-0.9866726,37.6015314,0
+-0.9866758,37.6015223,0
+-0.9866746,37.6015126,0
+-0.9866695,37.6015040,0
+-0.9866140,37.6014491,0
+-0.9866554,37.6014336,0
+-0.9868305,37.6013643,0
+-0.9868620,37.6013540,0
+-0.9864753,37.6005064,0
+-0.9864187,37.6003972,0
+-0.9863204,37.6001941,0
+-0.9861943,37.5999589,0
+-0.9861147,37.5998389,0
+-0.9857794,37.5994275,0
+-0.9857643,37.5993944,0
+-0.9856867,37.5992244,0
+-0.9855655,37.5989586,0
+-0.9854159,37.5986308,0
+-0.9854323,37.5985845,0
+-0.9855486,37.5986078,0
+-0.9855771,37.5985615,0
+-0.9855905,37.5985345,0
+-0.9856016,37.5985052,0
+-0.9856082,37.5984715,0
+-0.9857291,37.5984535,0
+-0.9857884,37.5984505,0
+-0.9858229,37.5984492,0
+-0.9858165,37.5983073,0
+-0.9859284,37.5983046,0
+-0.9859244,37.5981993,0
+-0.9859207,37.5981004,0
+-0.9859051,37.5981008,0
+-0.9858045,37.5981032,0
+-0.9856902,37.5981059,0
+-0.9856794,37.5980857,0
+-0.9856496,37.5980626,0
+-0.9856230,37.5980544,0
+-0.9856048,37.5980574,0
+-0.9856166,37.5980369,0
+-0.9856140,37.5980098,0
+-0.9856017,37.5979795,0
+-0.9855745,37.5979544,0
+-0.9855396,37.5979380,0
+-0.9854247,37.5978914,0
+-0.9853884,37.5978944,0
+-0.9853864,37.5978457,0
+-0.9853851,37.5978124,0
+-0.9853844,37.5977955,0
+-0.9853836,37.5977746,0
+-0.9851394,37.5977339,0
+-0.9850843,37.5977360,0</coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>
