@@ -5,7 +5,7 @@
   <meta name="theme-color" content="#102e46"><meta name="description" content="Un paseo circular por Cartagena con 15 paradas, fotografías, historias y un mapa para descubrir la ciudad a tu ritmo.">
   <title>Cartagena a pie · Quince historias junto al mar</title>
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="rutas.css">
   <script src="assets/leaflet.js" defer></script><script src="app.js" defer></script>
 </head>
 <body>
@@ -14,6 +14,7 @@
     <button class="brand" id="homeButton" aria-label="Volver al inicio"><span class="brand-mark">ct<span>·</span></span><span>Cartagena <b>a pie</b></span></button>
     <nav aria-label="Navegación principal"><button id="listButton" class="nav-button">Paradas</button><button id="mapButton" class="nav-button map-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18-6 3V6l6-3 6 3 6-3v15l-6 3-6-3Zm0 0V3m6 3v15"/></svg>Mapa</button></nav>
   </header>
+  <nav class="route-switch" aria-label="Elegir guía"><span>HondoPaseo · Tus guías</span><a href="index.html#inicio" aria-current="page">Cartagena a pie</a><a href="ricote.html">Valle de Ricote</a></nav>
   <main id="main">
     <section id="homeView">
       <div class="hero">

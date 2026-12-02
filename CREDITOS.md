@@ -142,3 +142,66 @@ Las fotografías proceden de Wikimedia Commons. Se han redimensionado y converti
 
 - Datos cartográficos: © OpenStreetMap contributors. https://www.openstreetmap.org/copyright
 - Leaflet 1.9.4: https://leafletjs.com/ — licencia BSD-2-Clause; véase `assets/LEAFLET-LICENSE.txt`.
+
+
+## Valle de Ricote
+
+Fotografías de contexto de las localidades. Redimensionadas y convertidas a WebP; la presentación puede recortar la imagen mediante CSS.
+
+### Vista de Blanca desde la Virgen de Blanca
+
+- Archivo: `assets/ricote-blanca.webp`
+- Autor: Aliroru
+- Fuente: https://commons.wikimedia.org/wiki/File:Vista_municipio_Blanca_desde_Virgen_Blanca.jpg
+- Licencia: CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+
+### Vista de Ricote
+
+- Archivo: `assets/ricote-ricote.webp`
+- Autor: Lopezsuarez
+- Fuente: https://commons.wikimedia.org/wiki/File:Ricote_(Murcia).jpg
+- Licencia: CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+
+### Vista general de Abarán
+
+- Archivo: `assets/ricote-abaran.webp`
+- Autor: Lionni (atribución indicada en Wikimedia Commons)
+- Fuente: https://commons.wikimedia.org/wiki/File:Abaran_vista_general.jpg
+- Licencia: Public domain
+
+### El río Segura y el azud de Ojós vistos desde Blanca
+
+- Archivo: `assets/ricote-ojos.webp`
+- Autor: A. Molina · subido por Serdnaserdna
+- Fuente: https://commons.wikimedia.org/wiki/File:R%C3%ADo_Segura_y_Azud_de_Oj%C3%B3s_(Autor-_A._Molina).jpg
+- Licencia: CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+
+### Ulea vista desde Villanueva del Río Segura
+
+- Archivo: `assets/ricote-ulea.webp`
+- Autor: Sebasgs
+- Fuente: https://commons.wikimedia.org/wiki/File:Ulea.jpg
+- Licencia: CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+
+### Plaza de la Constitución de Villanueva del Río Segura
+
+- Archivo: `assets/ricote-villanueva.webp`
+- Autor: Raulgonzaaalez
+- Fuente: https://commons.wikimedia.org/wiki/File:Plaza_de_la_Constituci%C3%B3n_(Villanueva_del_Segura).JPG
+- Licencia: CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+
+### Ayuntamiento y basílica de la Asunción de Cieza
+
+- Archivo: `assets/ricote-cieza.webp`
+- Autor: Zarateman
+- Fuente: https://commons.wikimedia.org/wiki/File:Cieza_-_Ayuntamiento_y_Bas%C3%ADlica_de_la_Asunci%C3%B3n.jpg
+- Licencia: CC0 · http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+### Balneario de Archena
+
+- Archivo: `assets/ricote-archena.webp`
+- Autor: Balneario de Archena
+- Fuente: https://commons.wikimedia.org/wiki/File:BALNEARIO_ARCHENA.jpg
+- Licencia: Public domain
+
+Los textos de Ricote enlazan a sus fuentes oficiales en `ricote.json`. El mapa utiliza OpenStreetMap y coordenadas de las localidades obtenidas de Wikipedia en español; no son puntos de acceso a los lugares.

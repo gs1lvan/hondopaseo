@@ -1,0 +1,74 @@
+{
+  "blanca": {
+    "file": "assets/ricote-blanca.webp",
+    "caption": "Vista de Blanca desde la Virgen de Blanca",
+    "author": "Aliroru",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vista_municipio_Blanca_desde_Virgen_Blanca.jpg",
+    "adaptation": "Redimensionada y convertida a WebP. Recorte de presentación mediante CSS."
+  },
+  "ricote": {
+    "file": "assets/ricote-ricote.webp",
+    "caption": "Vista de Ricote",
+    "author": "Lopezsuarez",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ricote_(Murcia).jpg",
+    "adaptation": "Redimensionada y convertida a WebP. Recorte de presentación mediante CSS."
+  },
+  "abaran": {
+    "file": "assets/ricote-abaran.webp",
+    "caption": "Vista general de Abarán",
+    "author": "Lionni (atribución indicada en Wikimedia Commons)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Abaran_vista_general.jpg",
+    "adaptation": "Redimensionada y convertida a WebP. Recorte de presentación mediante CSS."
+  },
+  "ojos": {
+    "file": "assets/ricote-ojos.webp",
+    "caption": "El río Segura y el azud de Ojós vistos desde Blanca",
+    "author": "A. Molina · subido por Serdnaserdna",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Segura_y_Azud_de_Oj%C3%B3s_(Autor-_A._Molina).jpg",
+    "adaptation": "Redimensionada y convertida a WebP. Recorte de presentación mediante CSS."
+  },
+  "ulea": {
+    "file": "assets/ricote-ulea.webp",
+    "caption": "Ulea vista desde Villanueva del Río Segura",
+    "author": "Sebasgs",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ulea.jpg",
+    "adaptation": "Redimensionada y convertida a WebP. Recorte de presentación mediante CSS."
+  },
+  "villanueva": {
+    "file": "assets/ricote-villanueva.webp",
+    "caption": "Plaza de la Constitución de Villanueva del Río Segura",
+    "author": "Raulgonzaaalez",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Constituci%C3%B3n_(Villanueva_del_Segura).JPG",
+    "adaptation": "Redimensionada y convertida a WebP. Recorte de presentación mediante CSS."
+  },
+  "cieza": {
+    "file": "assets/ricote-cieza.webp",
+    "caption": "Ayuntamiento y basílica de la Asunción de Cieza",
+    "author": "Zarateman",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Cieza_-_Ayuntamiento_y_Bas%C3%ADlica_de_la_Asunci%C3%B3n.jpg",
+    "adaptation": "Redimensionada y convertida a WebP. Recorte de presentación mediante CSS."
+  },
+  "archena": {
+    "file": "assets/ricote-archena.webp",
+    "caption": "Balneario de Archena",
+    "author": "Balneario de Archena",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:BALNEARIO_ARCHENA.jpg",
+    "adaptation": "Redimensionada y convertida a WebP. Recorte de presentación mediante CSS."
+  }
+}
