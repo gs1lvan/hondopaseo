@@ -28,7 +28,7 @@ def main():
         (ROOT / 'styles.css').read_text(encoding='utf-8') + '\n' +
         (ROOT / 'rutas.css').read_text(encoding='utf-8') + '</style>')
     page = page.replace('href="ricote.html"', 'href="https://gs1lvan.github.io/hondopaseo/ricote.html"')
-    page = page.replace('<script src="assets/leaflet.js" defer></script><script src="app.js?v=hp-menu-1" defer></script><script src="menu.js" defer></script>', '')
+    page = page.replace('<script src="assets/leaflet.js" defer></script><script src="app.js?v=resume-1" defer></script><script src="menu.js" defer></script>', '')
     app = app.replace("function setHash(hash){history.replaceState(null,'',hash);}",
                       "function setHash(hash){try{history.replaceState(null,'',hash);}catch{}}")
     fetch_source = "const [a,b]=await Promise.all([fetch('data.json'),fetch('photos.json')]);if(!a.ok||!b.ok)throw Error('Missing data');guide=await a.json();let photoData=await b.json();"
