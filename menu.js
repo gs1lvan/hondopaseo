@@ -1,0 +1,76 @@
+'use strict';
+(() => {
+  const trigger = document.getElementById('hpMenuButton');
+  if (!trigger) return;
+  const shell = trigger.parentElement;
+  const isCartagena = Boolean(document.getElementById('homeView'));
+  const dropdown = document.createElement('nav');
+  dropdown.id = 'hpMenu';
+  dropdown.className = 'hp-dropdown';
+  dropdown.setAttribute('aria-label', 'Menú de HondoPaseo');
+  dropdown.hidden = true;
+  dropdown.innerHTML = `
+    <div class="hp-menu-heading"><span>HondoPaseo</span><small>A tu ritmo, a tu manera.</small></div>
+    <button class="hp-menu-item hp-saved-toggle" id="hpSavedToggle" aria-expanded="false" aria-controls="hpSavedRoutes">
+      <span class="hp-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10H3Z"/></svg></span>
+      <span class="hp-menu-label"><strong>Rutas guardadas</strong><small>Las guías que ya tienes disponibles</small></span><span class="hp-menu-count">2</span>
+    </button>
+    <div id="hpSavedRoutes" class="hp-saved-routes" hidden>
+      <a href="index.html#inicio" data-hp-route="cartagena"><strong>Cartagena a pie</strong><small>Puerto, patrimonio y calles con historia</small></a>
+      <a href="ricote.html" data-hp-route="ricote"><strong>Valle de Ricote</strong><small>Pueblos, huerta y miradores</small></a>
+    </div>
+    <a class="hp-menu-item hp-home-link" href="${isCartagena ? '#inicio' : 'ricote.html'}" id="hpRouteHome">
+      <span class="hp-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 11 9-8 9 8M5 10v11h14V10M9 21v-8h6v8"/></svg></span><span class="hp-menu-label"><strong>Inicio de esta ruta</strong></span>
+    </a>
+    <p class="hp-ideas-heading">Ideas para más adelante</p>
+    <button class="hp-menu-item hp-example" data-hp-idea="Aquí podrías guardar los lugares que más te gustan y volver a encontrarlos en cualquier ruta." aria-expanded="false" aria-controls="hpIdeaNote"><span class="hp-menu-icon" aria-hidden="true">♡</span><span class="hp-menu-label"><strong>Favoritos</strong><small>Tus rincones preferidos</small></span><span class="hp-example-badge">Ejemplo</span></button>
+    <button class="hp-menu-item hp-example" data-hp-idea="Aquí podrías reunir paradas de distintas rutas para preparar tu próxima salida." aria-expanded="false" aria-controls="hpIdeaNote"><span class="hp-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="15" rx="2"/><path d="M8 3v6m8-6v6M4 12h16"/></svg></span><span class="hp-menu-label"><strong>Mi próxima escapada</strong><small>Planes que te apetece hacer</small></span><span class="hp-example-badge">Ejemplo</span></button>
+    <button class="hp-menu-item hp-example" data-hp-idea="Aquí podrías apuntar recuerdos, consejos y detalles de cada paseo." aria-expanded="false" aria-controls="hpIdeaNote"><span class="hp-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5ZM8 8h8M8 12h8M8 16h5"/></svg></span><span class="hp-menu-label"><strong>Mis notas</strong><small>Lo que quieres recordar</small></span><span class="hp-example-badge">Ejemplo</span></button>
+    <button class="hp-menu-item hp-example" data-hp-idea="Aquí podrías elegir el tamaño del texto, el aspecto de la guía y otras preferencias." aria-expanded="false" aria-controls="hpIdeaNote"><span class="hp-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/><circle cx="8" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></svg></span><span class="hp-menu-label"><strong>Ajustes</strong><small>La guía a tu gusto</small></span><span class="hp-example-badge">Ejemplo</span></button>
+    <div id="hpIdeaNote" class="hp-idea-note" role="status" hidden></div>`;
+  shell.append(dropdown);
+  const savedToggle = document.getElementById('hpSavedToggle');
+  const savedRoutes = document.getElementById('hpSavedRoutes');
+  const ideaNote = document.getElementById('hpIdeaNote');
+  const current = dropdown.querySelector(`[data-hp-route="${isCartagena ? 'cartagena' : 'ricote'}"]`);
+  current.setAttribute('aria-current', 'page');
+  function closeMenu({ focus = false } = {}) {
+    dropdown.hidden = true;
+    trigger.setAttribute('aria-expanded', 'false');
+    trigger.setAttribute('aria-label', 'Abrir menú de HondoPaseo');
+    if (focus) trigger.focus();
+  }
+  trigger.addEventListener('click', () => {
+    const opening = dropdown.hidden;
+    dropdown.hidden = !opening;
+    trigger.setAttribute('aria-expanded', String(opening));
+    trigger.setAttribute('aria-label', `${opening ? 'Cerrar' : 'Abrir'} menú de HondoPaseo`);
+  });
+  savedToggle.addEventListener('click', () => {
+    savedRoutes.hidden = !savedRoutes.hidden;
+    savedToggle.setAttribute('aria-expanded', String(!savedRoutes.hidden));
+  });
+  dropdown.querySelectorAll('[data-hp-idea]').forEach(button => button.addEventListener('click', () => {
+    const opening = button.getAttribute('aria-expanded') !== 'true';
+    dropdown.querySelectorAll('[data-hp-idea]').forEach(item => item.setAttribute('aria-expanded', 'false'));
+    button.setAttribute('aria-expanded', String(opening));
+    ideaNote.hidden = !opening;
+    ideaNote.textContent = opening ? `Idea de ejemplo: ${button.dataset.hpIdea}` : '';
+    if (opening) ideaNote.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+  }));
+  function routeHome(event) {
+    if (!isCartagena) return;
+    event.preventDefault();
+    closeMenu();
+    document.dispatchEvent(new Event('hondopaseo:home'));
+  }
+  document.getElementById('hpRouteHome').addEventListener('click', routeHome);
+  if (isCartagena) dropdown.querySelector('[data-hp-route="cartagena"]').addEventListener('click', routeHome);
+  document.addEventListener('pointerdown', event => { if (!shell.contains(event.target)) closeMenu(); });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !dropdown.hidden) { event.preventDefault(); closeMenu({ focus: true }); }
+  });
+  shell.addEventListener('focusout', event => {
+    if (event.relatedTarget && !shell.contains(event.relatedTarget)) closeMenu();
+  });
+})();

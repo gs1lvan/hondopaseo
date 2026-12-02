@@ -4,13 +4,13 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#102e46"><meta name="description" content="Descubre el Valle de Ricote en coche y a pie. Pueblos, miradores, patrimonio, naturaleza y sabores, con filtros para preparar tu propio viaje.">
   <title>Valle de Ricote · HondoPaseo</title>
-  <link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="rutas.css">
-  <script src="assets/leaflet.js" defer></script><script src="ricote.js" defer></script>
+  <link rel="icon" href="assets/icon.svg?v=hp-menu-1" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="rutas.css?v=hp-menu-1">
+  <script src="assets/leaflet.js" defer></script><script src="ricote.js" defer></script><script src="menu.js" defer></script>
 </head>
 <body class="ricote-page">
   <a class="skip" href="#explorar">Ir a los planes</a>
-  <header class="topbar"><a class="brand brand-link" href="index.html#inicio"><span class="brand-mark">hp<span>·</span></span><span>Hondo<b>Paseo</b></span></a><nav aria-label="Navegación principal"><a class="nav-button" href="#explorar">Planes</a><button id="openMap" class="nav-button map-button">Mapa</button></nav></header>
+  <header class="topbar"><div class="hp-menu-shell"><button class="brand hp-brand" id="hpMenuButton" aria-label="Abrir menú de HondoPaseo" aria-expanded="false" aria-controls="hpMenu"><span class="brand-mark hp-mark" aria-hidden="true">HP<span>·</span></span><span>Hondo<b>Paseo</b></span></button></div><nav aria-label="Navegación principal"><a class="nav-button" href="#explorar">Planes</a><button id="openMap" class="nav-button map-button">Mapa</button></nav></header>
   <nav class="route-switch" aria-label="Elegir guía"><span>Tus guías</span><a href="index.html#inicio">Cartagena a pie</a><a href="ricote.html" aria-current="page">Valle de Ricote</a></nav>
   <main>
     <section class="valley-hero" aria-labelledby="valleyTitle">
