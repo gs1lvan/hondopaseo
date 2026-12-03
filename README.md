@@ -8,7 +8,7 @@ La primera ruta es **Cartagena a pie**: un recorrido circular de unos **3,9 km**
 
 - Fotografías reales con sus autores y licencias.
 - Historia, curiosidades y recomendaciones en cada parada.
-- Botones Anterior y Siguiente, con navegación circular.
+- Botones Anterior y Siguiente y swipe en ambos sentidos, con vuelta entre última y primera parada.
 - Lista completa de paradas sin buscador y mapa interactivo.
 - Enlaces para caminar hasta la siguiente parada en Google Maps.
 - Recorrido KML para Google Earth y otras aplicaciones compatibles.
@@ -67,14 +67,14 @@ Estos ajustes son generales de HondoPaseo y también deben usarse al añadir nue
 - Menú HP mediante `menu.js`, con Rutas guardadas y las ideas de ejemplo.
 - Accesos destacados **Paradas** y **Mapa** inmediatamente después de las etiquetas informativas de la portada, con las clases compartidas `hero-route-actions` y `hero-route-button`.
 - Botón **Iniciar paseo** al abrir la aplicación; **Continuar el paseo** después de visitar una parada en esa sesión.
-- Progreso independiente para cada ruta mediante `route-progress.js`. Recuperar el último punto al reabrir sin un destino explícito; los enlaces a una parada concreta tienen prioridad. `#inicio` muestra la portada y el botón permite iniciar desde el punto guardado.
+- Progreso temporal mediante `route-progress.js`, solo en memoria mientras se permanece en la ruta actual. Al recargar, entrar en otra ruta o volver a ella con el navegador, se reinicia y se muestra su portada con «Iniciar paseo» desde la primera parada. Un fragmento antiguo como `#parada-15` tampoco restaura el punto al abrir la página. Volver a la portada de la misma ruta sin abandonarla permite continuar durante ese uso. No se lee ni se guarda el progreso en almacenamiento persistente del navegador.
 - En las portadas, deslizar hacia la izquierda abre la siguiente ruta del selector; hacia la derecha, la anterior. En los extremos se mantiene la ruta actual. Los enlaces del selector siguen disponibles. Todas las rutas comparten este gesto mediante `swipe.js`.
 - Contador destacado «Parada N de total» en un distintivo azul oscuro sobre la esquina superior izquierda de la foto. Incluye la descripción del recorrido («Recorrido circular» en Cartagena, «De Archena a Cieza» en Ricote) y la barra de avance. No hay una franja de progreso separada encima de la imagen. Se actualiza al navegar, abrir una parada desde la lista o el mapa y recuperar el progreso.
 - Fondo negro bajo las imágenes y durante el deslizamiento para evitar destellos blancos. Las fotos de portada y parada aparecen suavemente después de cargarse y decodificarse; las zonas de lectura mantienen su fondo blanco.
 - Animación deslizante de 260 ms en todos los gestos horizontales que cambian de ruta o parada, desde el lado correspondiente al gesto. Al cambiar de ruta, espera a que se cargue el contenido de la portada; los gestos en los extremos y los controles conservan su comportamiento. Evita gestos repetidos durante la transición y respeta «Reducir movimiento». La dirección del cambio entre páginas se conserva solo durante la navegación en la pestaña actual.
-- Avance a la siguiente parada deslizando de derecha a izquierda con `swipe.js`, sin interferir con el desplazamiento vertical ni con los controles. Todas usan `guideView` y `nextButton`.
+- Navegación entre paradas con `swipe.js`: derecha a izquierda avanza y de izquierda a derecha retrocede, con transición en ambos sentidos. La última enlaza con la primera y la primera con la última, incluso en las rutas lineales; este ciclo es solo de navegación por las fichas y no añade un traslado al mapa. Los enlaces a pie o en coche siguen terminando donde acaba el recorrido real. Todas usan `guideView`, `nextButton` y `prevButton`, sin interferir con el desplazamiento vertical ni los controles.
 
-Las guías cargan `route-progress.js` antes de `app.js`, que crea el progreso con un identificador de ruta único. Los datos comparten el esquema `stops`, `highlights`, `circular` y `travelMode`; una parada puede reunir varios lugares en `places`. La guía de Cartagena conserva el progreso anterior a este módulo. Al añadir una guía, registrar también sus enlaces en el menú, el selector y los recursos de `sw.js`.
+Las guías cargan `route-progress.js` antes de `app.js`, que crea el progreso con un identificador de ruta único. Los datos comparten el esquema `stops`, `highlights`, `circular` y `travelMode`; una parada puede reunir varios lugares en `places`. El progreso previo guardado por versiones antiguas se ignora. Al añadir una guía, registrar también sus enlaces en el menú, el selector y los recursos de `sw.js`.
 
 ## Publicación actual
 

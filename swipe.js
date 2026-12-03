@@ -95,13 +95,15 @@
 
   const surface = document.getElementById('guideView') || document.getElementById('planDialog');
   const next = document.getElementById('nextButton') || document.getElementById('nextPlan');
-  if (surface && next) {
+  const previous = document.getElementById('prevButton') || document.getElementById('prevPlan');
+  if (surface && (next || previous)) {
     bindSwipe(surface, () => !surface.hidden && (surface.tagName !== 'DIALOG' || surface.open) &&
-      !next.disabled && !menuOpen() &&
+      !menuOpen() &&
       !Array.from(document.querySelectorAll('dialog[open]')).some(dialog => dialog !== surface),
     direction => {
-      if (direction !== 1) return;
-      next.click();
+      const button = direction === 1 ? next : previous;
+      if (!button || button.disabled) return;
+      button.click();
       slideIn(surface, direction);
     });
   }
