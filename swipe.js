@@ -5,8 +5,7 @@
   const routeSwitch = document.querySelector('.route-switch');
   const routes = Array.from(routeSwitch?.querySelectorAll('a[href]') || []);
   const currentRoute = routes.findIndex(link => link.getAttribute('aria-current') === 'page');
-  const arrivalKey = 'hondopaseo:swipe-arrival';
-  let busy = false, animation = null, navigationTimer = null, cleanupArrival = null;
+  let busy = false, animation = null, navigationTimer = null;
 
   function reducedMotion() {
     return window.matchMedia?.('(prefers-reduced-motion: reduce)').matches === true;
@@ -25,53 +24,9 @@
       });
     } catch { busy = false; }
   }
-  function rememberArrival(target, direction) {
-    try {
-      const url = new URL(target.href, location.href);
-      if (url.origin !== location.origin || reducedMotion()) return;
-      sessionStorage.setItem(arrivalKey, JSON.stringify({
-        path: url.pathname, hash: url.hash, direction, time: Date.now()
-      }));
-    } catch { /* Navigation also works when session storage is unavailable. */ }
-  }
-  function restoreArrival() {
-    let arrival;
-    try {
-      const saved = sessionStorage.getItem(arrivalKey);
-      sessionStorage.removeItem(arrivalKey);
-      arrival = JSON.parse(saved);
-    } catch { return; }
-    if (!arrival || !home || arrival.path !== location.pathname || arrival.hash !== location.hash ||
-      ![1, -1].includes(arrival.direction) || Date.now() - arrival.time < 0 ||
-      Date.now() - arrival.time > 10000 || !Number.isFinite(arrival.time) ||
-      reducedMotion() || typeof home.animate !== 'function') return;
-
-    // Wait for the route content before animating its cover into view.
-    busy = true;
-    home.style.visibility = 'hidden';
-    let timer;
-    const reveal = () => {
-      if (!cleanupArrival) return;
-      cleanupArrival();
-      if (!home.hidden) slideIn(home, arrival.direction);
-    };
-    cleanupArrival = () => {
-      clearTimeout(timer);
-      document.removeEventListener('hondopaseo:ready', reveal);
-      home.style.visibility = '';
-      busy = false;
-      cleanupArrival = null;
-    };
-    if (document.documentElement.dataset.hpReady === 'true') reveal();
-    else {
-      document.addEventListener('hondopaseo:ready', reveal, { once: true });
-      timer = setTimeout(reveal, 1800);
-    }
-  }
   window.addEventListener('pageshow', event => {
     if (!event.persisted) return;
     clearTimeout(navigationTimer);
-    cleanupArrival?.();
     animation?.cancel();
     animation = null;
     busy = false;
@@ -82,7 +37,6 @@
   function changeRoute(direction) {
     const target = routes[currentRoute + direction];
     if (!target) return;
-    rememberArrival(target, direction);
     busy = true;
     target.click();
     navigationTimer = setTimeout(() => { busy = false; }, 1500);
@@ -107,7 +61,6 @@
       slideIn(surface.querySelector('.stop-body') || surface, direction);
     });
   }
-  restoreArrival();
 
   // Both screens use the same thresholds and cancellation rules.
   function bindSwipe(surface, available, navigate) {

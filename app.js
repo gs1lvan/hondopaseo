@@ -33,19 +33,19 @@ function photoAt(i){return photos[String(guide.stops[i].id)]||null;}
 function imageFor(i){return photoAt(i)?.file||photoAt(0)?.file||'';}
 function simpleTitle(i){return guide.stops[i].title.split(' · ')[0];}
 function cleanTitle(i){const a=guide.stops[i].title.split(' · ');return {title:a[0],subtitle:a.slice(1).join(' · ')};}
-const stopPhotoTransitions=new WeakMap();
-function setStopPhoto(img,i){
-  const prior=stopPhotoTransitions.get(img);
+const photoTransitions=new WeakMap();
+function setTransitionPhoto(img,i){
+  const prior=photoTransitions.get(img);
   prior?.animation?.cancel();
   const retained=prior?.previous;
   if(prior)prior.previous=null;
   const state={previous:null,animation:null,loadedSource:null,failed:false};
-  stopPhotoTransitions.set(img,state);
+  photoTransitions.set(img,state);
   if(img.complete&&img.naturalWidth>0&&img.getAttribute('src')){
     retained?.remove();
     const previous=img.cloneNode(false);
     previous.removeAttribute('id');previous.removeAttribute('data-photo-loading');
-    previous.className='stop-photo-previous';previous.alt='';
+    previous.className=img.id==='heroPhoto'?'hero-photo-previous':'stop-photo-previous';previous.alt='';
     previous.setAttribute('aria-hidden','true');
     img.before(previous);state.previous=previous;
   }else if(retained)state.previous=retained;
@@ -57,7 +57,7 @@ function setStopPhoto(img,i){
     if(state.loadedSource===source)return;
     state.loadedSource=source;
     const reveal=()=>{
-      if(state.failed||stopPhotoTransitions.get(img)!==state||img.src!==source)return;
+      if(state.failed||photoTransitions.get(img)!==state||img.src!==source)return;
       img.dataset.photoLoading='false';
       if(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches||typeof img.animate!=='function'){cleanup();return;}
       try{
@@ -71,7 +71,7 @@ function setStopPhoto(img,i){
   img.onload=loaded;
   let fallback=false;
   img.onerror=()=>{
-    if(stopPhotoTransitions.get(img)!==state)return;
+    if(photoTransitions.get(img)!==state)return;
     if(!fallback&&i!==0&&imageFor(0)){fallback=true;img.src=imageFor(0);}
     else{img.onerror=null;state.failed=true;img.dataset.photoLoading='true';cleanup();}
   };
@@ -79,19 +79,46 @@ function setStopPhoto(img,i){
   if(img.complete&&img.naturalWidth>0)loaded();
 }
 function setPhoto(img,i){
-  if(img.id==='stopPhoto'){setStopPhoto(img,i);return;}
-  const animated=img.id==='heroPhoto'||img.id==='stopPhoto';
+  if(img.id==='stopPhoto'||img.id==='heroPhoto'){setTransitionPhoto(img,i);return;}
   img.alt=photoAt(i)?.caption||simpleTitle(i);
-  if(animated)img.dataset.photoLoading='true';
-  const loaded=()=>{
-    const source=img.src;
-    const reveal=()=>{if(img.onload===loaded&&img.src===source)img.dataset.photoLoading='false';};
-    if(typeof img.decode==='function')img.decode().then(reveal,reveal);else reveal();
-  };
-  img.onload=animated?loaded:null;
   img.onerror=()=>{img.onerror=null;if(i!==0&&imageFor(0))img.src=imageFor(0);};
   img.src=imageFor(i);
-  if(animated&&img.complete&&img.naturalWidth>0)loaded();
+}
+const routeArrivalKey='hondopaseo:swipe-arrival';
+function rememberRoutePhoto(event){
+  if(event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||
+    window.matchMedia?.('(prefers-reduced-motion: reduce)').matches)return;
+  const link=event.target.closest?.('.route-switch a[href], [data-hp-route]');
+  if(!link||link.hasAttribute('download')||(link.target&&link.target!=='_self'))return;
+  try{
+    const url=new URL(link.href,location.href);
+    const normalize=path=>path.replace(/\/index\.html$/,'/');
+    if(url.origin!==location.origin||normalize(url.pathname)===normalize(location.pathname))return;
+    const img=$(mode==='guide'?'stopPhoto':'heroPhoto');
+    const prior=photoTransitions.get(img);
+    const photo=img.dataset.photoLoading==='true'?prior?.previous?.src:(img.currentSrc||img.src);
+    if(!photo)return;
+    const source=new URL(photo,location.href);
+    if(source.origin!==location.origin||!source.pathname.match(/\.(webp|png|jpe?g|avif|gif|svg)$/i))return;
+    sessionStorage.setItem(routeArrivalKey,JSON.stringify({path:url.pathname,hash:url.hash,photo:source.href,time:Date.now()}));
+  }catch{}
+}
+function prepareRoutePhoto(){
+  try{
+    const saved=sessionStorage.getItem(routeArrivalKey);
+    sessionStorage.removeItem(routeArrivalKey);
+    const arrival=JSON.parse(saved);
+    if(!arrival||arrival.path!==location.pathname||arrival.hash!==location.hash||
+      !Number.isFinite(arrival.time)||Date.now()-arrival.time<0||Date.now()-arrival.time>10000||
+      window.matchMedia?.('(prefers-reduced-motion: reduce)').matches)return;
+    const source=new URL(arrival.photo);
+    if(source.origin!==location.origin||!source.pathname.match(/\.(webp|png|jpe?g|avif|gif|svg)$/i))return;
+    const img=$('heroPhoto'),previous=img.cloneNode(false);
+    previous.removeAttribute('id');previous.removeAttribute('data-photo-loading');
+    previous.className='hero-photo-previous';previous.alt='';previous.setAttribute('aria-hidden','true');
+    previous.src=source.href;img.before(previous);img.dataset.photoLoading='true';
+    photoTransitions.set(img,{previous,animation:null});
+  }catch{}
 }
 function showToast(message){$('toast').textContent=message;$('toast').hidden=false;clearTimeout(showToast.timer);showToast.timer=setTimeout(()=>$('toast').hidden=true,3500);}
 function copyWithSelection(text){
@@ -187,5 +214,7 @@ document.querySelectorAll('[data-open-map]').forEach(button=>button.onclick=()=>
 $('copyStopName').onclick=copyStopName;
 document.addEventListener('hondopaseo:home',showHome);$('listButton').onclick=openList;$('allStopsButton').onclick=openList;$('counterButton').onclick=openList;$('mapButton').onclick=()=>openMap();$('homeMapButton').onclick=()=>openMap(0);$('startButton').onclick=()=>openStop(savedIndex());$('prevButton').onclick=()=>moveStop(-1);$('nextButton').onclick=()=>moveStop(1);$('mapReadButton').onclick=()=>openStop(mapSelected);$('fitMapButton').onclick=fitMap;$('locateButton').onclick=locate;$('creditsButton').onclick=()=>$('creditsDialog').showModal();document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d&&e.clientX>=0){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}}));window.addEventListener('hashchange',()=>{if(!guide)return;const linked=stopFromHash();if(linked!==null)openStop(linked,{hash:false});else if(location.hash==='#inicio')showHome();});
 window.addEventListener('pageshow',event=>{if(event.persisted&&guide)resetRoute();});
+document.addEventListener('click',rememberRoutePhoto);
+prepareRoutePhoto();
 start();
 if('serviceWorker'in navigator)window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{$('offlineStatus').textContent='Las fotos y las historias quedan guardadas para abrir esta guía sin conexión. El mapa de calles necesita internet.';}).catch(()=>{});});
