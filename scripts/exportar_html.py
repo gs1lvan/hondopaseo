@@ -22,13 +22,13 @@ def main():
     page = page.replace(
         '<link rel="icon" href="assets/icon.svg?v=hp-menu-1" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest">',
         '<link rel="icon" href="data:image/svg+xml;base64,' + encode_file(ROOT / 'assets/icon.svg') + '" type="image/svg+xml">')
-    page = page.replace(
-        '<link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css?v=map-distance-1"><link rel="stylesheet" href="rutas.css?v=fixed-routes-2">',
-        '<style>' + (ROOT / 'assets/leaflet.css').read_text(encoding='utf-8') + '\n' +
+    page = re.sub(
+        r'<link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css(?:\?[^"]*)?"><link rel="stylesheet" href="rutas.css(?:\?[^"]*)?">',
+        lambda match: '<style>' + (ROOT / 'assets/leaflet.css').read_text(encoding='utf-8') + '\n' +
         (ROOT / 'styles.css').read_text(encoding='utf-8') + '\n' +
-        (ROOT / 'rutas.css').read_text(encoding='utf-8') + '</style>')
+        (ROOT / 'rutas.css').read_text(encoding='utf-8') + '</style>', page)
     page = page.replace('href="ricote.html#inicio"', 'href="https://gs1lvan.github.io/hondopaseo/ricote.html#inicio"')
-    page = page.replace('<script src="assets/leaflet.js" defer></script><script src="route-progress.js?v=1" defer></script><script src="app.js?v=map-distance-1" defer></script><script src="menu.js?v=fixed-routes-2" defer></script><script src="swipe.js?v=1" defer></script>', '')
+    page = re.sub(r'<script src="(?:assets/leaflet|route-progress|app|menu|swipe)\.js(?:\?[^"]*)?" defer></script>', '', page)
     app = app.replace("function setHash(hash){history.replaceState(null,'',hash);}",
                       "function setHash(hash){try{history.replaceState(null,'',hash);}catch{}}")
     fetch_source = "const [a,b]=await Promise.all([fetch(dataFile),fetch(photosFile)]);if(!a.ok||!b.ok)throw Error('Missing data');guide=await a.json();let photoData=await b.json();"

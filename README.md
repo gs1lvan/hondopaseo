@@ -9,7 +9,7 @@ La primera ruta es **Cartagena a pie**: un recorrido circular de unos **3,9 km**
 - Fotografías reales con sus autores y licencias.
 - Historia, curiosidades y recomendaciones en cada parada.
 - Botones Anterior y Siguiente, con navegación circular.
-- Lista de paradas con búsqueda y mapa interactivo.
+- Lista completa de paradas sin buscador y mapa interactivo.
 - Enlaces para caminar hasta la siguiente parada en Google Maps.
 - Recorrido KML para Google Earth y otras aplicaciones compatibles.
 - Caché de la guía para lectura sin conexión tras completar la primera carga. El mapa de calles necesita internet.
@@ -61,7 +61,9 @@ Cartagena es el modelo de todas las rutas: recorridos definidos con paradas nume
 Estos ajustes son generales de HondoPaseo y también deben usarse al añadir nuevas rutas:
 
 - Icono de copiar junto al nombre de cada parada, con confirmación «Nombre copiado». Copia el nombre sin el subtítulo para pegarlo en Google u otra aplicación.
-- Mapas: los recorridos a pie muestran la línea del paseo y su distancia bajo el título del mapa (por ejemplo, «3,9 km a pie»). Las rutas con traslados en coche muestran solo las paradas, sin líneas entre ellas ni distancia de paseo; los lugares de cada parada se exploran libremente a pie.
+- Kilómetros: las rutas exclusivamente a pie muestran siempre la distancia de `guide.distance` con el texto «a pie» (por ejemplo, «3,9 km a pie»). Se presenta en la cabecera fija, la portada, las fichas y los encabezados de la lista de paradas, el mapa y los créditos, con el mismo estilo azul bajo el título. Los encabezados de las listas permanecen visibles al desplazarse. Las rutas que incluyen coche, como Ricote, no muestran kilómetros, tampoco los de sus paseos internos. Todas las rutas comparten `updateRouteDistances()` y los elementos `[data-route-distance]`.
+- Lista de paradas: muestra todas las paradas ordenadas, sin buscador.
+- Mapas: los recorridos a pie muestran la línea del paseo. Las rutas con traslados en coche muestran solo las paradas, sin líneas entre ellas; los lugares de cada parada se exploran libremente a pie.
 - Menú HP mediante `menu.js`, con Rutas guardadas y las ideas de ejemplo.
 - Accesos destacados **Paradas** y **Mapa** inmediatamente después de las etiquetas informativas de la portada, con las clases compartidas `hero-route-actions` y `hero-route-button`.
 - Botón **Iniciar paseo** al abrir la aplicación; **Continuar el paseo** después de visitar una parada en esa sesión.
