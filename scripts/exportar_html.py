@@ -28,7 +28,7 @@ def main():
         (ROOT / 'styles.css').read_text(encoding='utf-8') + '\n' +
         (ROOT / 'rutas.css').read_text(encoding='utf-8') + '</style>')
     page = page.replace('href="ricote.html"', 'href="https://gs1lvan.github.io/hondopaseo/ricote.html"')
-    page = page.replace('<script src="assets/leaflet.js" defer></script><script src="app.js?v=resume-1" defer></script><script src="menu.js" defer></script>', '')
+    page = page.replace('<script src="assets/leaflet.js" defer></script><script src="app.js?v=resume-1" defer></script><script src="menu.js" defer></script><script src="swipe.js?v=1" defer></script>', '')
     app = app.replace("function setHash(hash){history.replaceState(null,'',hash);}",
                       "function setHash(hash){try{history.replaceState(null,'',hash);}catch{}}")
     fetch_source = "const [a,b]=await Promise.all([fetch('data.json'),fetch('photos.json')]);if(!a.ok||!b.ok)throw Error('Missing data');guide=await a.json();let photoData=await b.json();"
@@ -46,12 +46,14 @@ def main():
         'href="data:application/vnd.google-earth.kml+xml;base64,' + encode_file(ROOT / kml_name) +
         '" download="' + kml_name + '"')
     menu = (ROOT / 'menu.js').read_text(encoding='utf-8').replace('href="ricote.html"', 'href="https://gs1lvan.github.io/hondopaseo/ricote.html"')
+    swipe = (ROOT / 'swipe.js').read_text(encoding='utf-8')
     leaflet = re.sub(r'\n?//# sourceMappingURL=.*', '',
                      (ROOT / 'assets/leaflet.js').read_text(encoding='utf-8'))
     page = page.replace('</body>', '<script id="embedded-guide" type="application/json">' + payload +
         '</script>\n<script>' + leaflet.replace('</script', '<\\/script') + '</script>\n<script>' +
         app.replace('</script', '<\\/script') + '</script>\n<script>' +
-        menu.replace('</script', '<\\/script') + '</script>\n</body>')
+        menu.replace('</script', '<\\/script') + '</script>\n<script>' +
+        swipe.replace('</script', '<\\/script') + '</script>\n</body>')
     output = ROOT / 'descargas/HondoPaseo_Cartagena.html'
     output.parent.mkdir(exist_ok=True)
     output.write_text(page, encoding='utf-8')
