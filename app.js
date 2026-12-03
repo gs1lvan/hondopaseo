@@ -97,7 +97,6 @@ function openStop(i,{scroll=true,hash=true}={}){
   const stop=guide.stops[index],name=cleanTitle(index);
   $('photoStepNumber').textContent=String(index+1);$('photoStepTotal').textContent=String(total);
   $('navCount').textContent=String(index+1).padStart(2,'0');
-  $('progressFill').style.width=`${(index+1)/total*100}%`;
   $('stopTitle').textContent=name.title;$('stopSubtitle').textContent=name.subtitle;
   $('stopTime').textContent=stop.time||'';
   $('stopHistory').textContent=stop.history;$('stopLook').textContent=stop.look;$('stopVisit').textContent=stop.visit;

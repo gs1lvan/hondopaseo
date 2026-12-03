@@ -5,8 +5,8 @@
   <meta name="theme-color" content="#102e46"><meta name="description" content="Una ruta definida por el Valle de Ricote: ocho paradas ordenadas de Archena a Cieza, en coche y a pie, con historias, fotografías y mapa.">
   <title>Valle de Ricote · HondoPaseo</title>
   <link rel="icon" href="assets/icon.svg?v=hp-menu-1" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css?v=stop-badge-5"><link rel="stylesheet" href="rutas.css?v=fixed-routes-2">
-  <script src="assets/leaflet.js" defer></script><script src="route-progress.js?v=session-reset-6" defer></script><script src="app.js?v=clean-stop-7" defer></script><script src="menu.js?v=fixed-routes-2" defer></script><script src="swipe.js?v=session-reset-6" defer></script>
+  <link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css?v=counter-only-8"><link rel="stylesheet" href="rutas.css?v=fixed-routes-2">
+  <script src="assets/leaflet.js" defer></script><script src="route-progress.js?v=session-reset-6" defer></script><script src="app.js?v=counter-only-8" defer></script><script src="menu.js?v=fixed-routes-2" defer></script><script src="swipe.js?v=session-reset-6" defer></script>
 </head>
 <body data-route="ricote" data-guide="ricote.json?v=fixed-routes-2" data-photos="ricote-photos.json?v=fixed-routes-2">
   <a class="skip" href="#main">Ir al contenido</a>
@@ -36,10 +36,7 @@
     <article id="guideView" hidden>
       <figure class="stop-figure"><img id="stopPhoto" alt="">
         <div class="stop-progress-badge" role="group" aria-label="Progreso del recorrido">
-          <span class="stop-progress-label">Parada</span>
           <p id="stepCount" class="stop-progress-count"><strong id="photoStepNumber">1</strong><span>de <span id="photoStepTotal">8</span></span></p>
-          <span class="stop-progress-route">De Archena a Cieza</span>
-          <div class="progress-track" aria-hidden="true"><div id="progressFill"></div></div>
         </div>
         <figcaption id="photoCaption"></figcaption>
       </figure>
