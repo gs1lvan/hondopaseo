@@ -66,6 +66,7 @@ Estos ajustes son generales de HondoPaseo y también deben usarse al añadir nue
 - Accesos destacados **Paradas** y **Mapa** inmediatamente después de las etiquetas informativas de la portada, con las clases compartidas `hero-route-actions` y `hero-route-button`.
 - Botón **Iniciar paseo** al abrir la aplicación; **Continuar el paseo** después de visitar una parada en esa sesión.
 - Progreso independiente para cada ruta mediante `route-progress.js`. Recuperar el último punto al reabrir sin un destino explícito; los enlaces a una parada concreta tienen prioridad. `#inicio` muestra la portada y el botón permite iniciar desde el punto guardado.
+- En las portadas, deslizar hacia la izquierda abre la siguiente ruta del selector; hacia la derecha, la anterior. En los extremos se mantiene la ruta actual. Los enlaces del selector siguen disponibles. Todas las rutas comparten este gesto mediante `swipe.js`.
 - Avance a la siguiente parada deslizando de derecha a izquierda con `swipe.js`, sin interferir con el desplazamiento vertical ni con los controles. Todas usan `guideView` y `nextButton`.
 
 Las guías cargan `route-progress.js` antes de `app.js`, que crea el progreso con un identificador de ruta único. Los datos comparten el esquema `stops`, `highlights`, `circular` y `travelMode`; una parada puede reunir varios lugares en `places`. La guía de Cartagena conserva el progreso anterior a este módulo. Al añadir una guía, registrar también sus enlaces en el menú, el selector y los recursos de `sw.js`.
@@ -83,3 +84,4 @@ Información de Cartagena consultada el **2 de diciembre de 2026**. El anfiteatr
 Información del Valle de Ricote revisada el **3 de diciembre de 2026**, con enlaces al portal oficial de Turismo Región de Murcia y al Ayuntamiento de Ricote. Las actividades estacionales y las visitas con reserva se identifican en sus fichas. Las coordenadas del mapa sitúan localidades, no accesos a monumentos.
 
 Las fotos históricas y las imágenes de contexto están identificadas en sus pies. Consulta [CREDITOS.md](CREDITOS.md) y los enlaces de cada fotografía. Las licencias de recursos de terceros se mantienen; no se ha asignado una licencia general al código propio.
+
