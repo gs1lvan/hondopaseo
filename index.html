@@ -5,14 +5,14 @@
   <meta name="theme-color" content="#102e46"><meta name="description" content="Un paseo circular por Cartagena con 15 paradas, fotografías, historias y un mapa para descubrir la ciudad a tu ritmo.">
   <title>Cartagena a pie · Quince historias junto al mar</title>
   <link rel="icon" href="assets/icon.svg?v=hp-menu-1" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="rutas.css?v=hp-menu-1">
-  <script src="assets/leaflet.js" defer></script><script src="app.js?v=start-label-1" defer></script><script src="menu.js" defer></script><script src="swipe.js?v=1" defer></script>
+  <link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css?v=hero-tools-1"><link rel="stylesheet" href="rutas.css?v=hp-menu-1">
+  <script src="assets/leaflet.js" defer></script><script src="app.js?v=hero-tools-1" defer></script><script src="menu.js" defer></script><script src="swipe.js?v=1" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Ir al contenido</a>
   <header class="topbar">
     <div class="hp-menu-shell"><button class="brand hp-brand" id="hpMenuButton" aria-label="Abrir menú de HondoPaseo" aria-expanded="false" aria-controls="hpMenu"><span class="brand-mark hp-mark" aria-hidden="true">HP<span>·</span></span><span>Hondo<b>Paseo</b></span></button></div>
-    <nav aria-label="Navegación principal"><button id="listButton" class="nav-button">Paradas</button><button id="mapButton" class="nav-button map-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18-6 3V6l6-3 6 3 6-3v15l-6 3-6-3Zm0 0V3m6 3v15"/></svg>Mapa</button></nav>
+    <nav id="guideTools" aria-label="Herramientas del paseo" hidden><button data-open-stops class="nav-button">Paradas</button><button data-open-map class="nav-button map-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18-6 3V6l6-3 6 3 6-3v15l-6 3-6-3Zm0 0V3m6 3v15"/></svg>Mapa</button></nav>
   </header>
   <nav class="route-switch" aria-label="Elegir guía"><span>HondoPaseo · Tus guías</span><a href="index.html#inicio" aria-current="page">Cartagena a pie</a><a href="ricote.html">Valle de Ricote</a></nav>
   <main id="main">
@@ -20,7 +20,7 @@
       <div class="hero">
         <img id="heroPhoto" alt="Puerto de Cartagena" class="hero-photo" fetchpriority="high">
         <div class="hero-shade"></div>
-        <div class="hero-content"><p class="eyebrow light">CARTAGENA · REGIÓN DE MURCIA</p><h1>Cartagena,<br><em>paso a paso.</em></h1><p class="hero-copy">Del mar a la ciudad romana.<br>Quince historias para mirar con otros ojos.</p><div class="hero-tags"><span>Ruta circular</span><span>3,9 km a pie</span><span>Un día, sin prisas</span></div></div>
+        <div class="hero-content"><p class="eyebrow light">CARTAGENA · REGIÓN DE MURCIA</p><h1>Cartagena,<br><em>paso a paso.</em></h1><p class="hero-copy">Del mar a la ciudad romana.<br>Quince historias para mirar con otros ojos.</p><div class="hero-tags"><span>Ruta circular</span><span>3,9 km a pie</span><span>Un día, sin prisas</span></div><div class="hero-route-actions" role="group" aria-label="Explorar la ruta"><button id="listButton" class="hero-route-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg>Paradas</button><button id="mapButton" class="hero-route-button hero-route-map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18-6 3V6l6-3 6 3 6-3v15l-6 3-6-3Zm0 0V3m6 3v15"/></svg>Mapa</button></div></div>
         <span class="hero-bottom">UN PASEO ENTRE DOS MIL AÑOS DE HISTORIA</span>
       </div>
       <div class="home-actions"><button class="button primary" id="startButton">Iniciar paseo</button><button class="button secondary" id="homeMapButton">Ver el recorrido</button></div>
