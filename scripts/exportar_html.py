@@ -27,7 +27,14 @@ def main():
         lambda match: '<style>' + (ROOT / 'assets/leaflet.css').read_text(encoding='utf-8') + '\n' +
         (ROOT / 'styles.css').read_text(encoding='utf-8') + '\n' +
         (ROOT / 'rutas.css').read_text(encoding='utf-8') + '</style>', page)
-    page = page.replace('href="ricote.html#inicio"', 'href="https://gs1lvan.github.io/hondopaseo/ricote.html#inicio"')
+    fonts = (ROOT / 'assets/fonts/fonts.css').read_text(encoding='utf-8')
+    for font in (ROOT / 'assets/fonts').glob('*.woff'):
+        fonts = fonts.replace('url(' + font.name + ')', 'url(data:font/woff;base64,' + encode_file(font) + ')')
+    appearance_css = (ROOT / 'appearance.css').read_text(encoding='utf-8').replace("@import url('assets/fonts/fonts.css');", fonts)
+    page = re.sub(r'<link rel="stylesheet" href="appearance\.css(?:\?[^"]*)?">', lambda match: '<style>' + appearance_css + '</style>', page)
+    appearance_js = (ROOT / 'appearance.js').read_text(encoding='utf-8')
+    page = re.sub(r'<script src="appearance\.js(?:\?[^"]*)?"></script>', lambda match: '<script>' + appearance_js.replace('</script', '<\\/script') + '</script>', page)
+    page = page.replace('href="ricote.html#inicio"' , 'href="https://gs1lvan.github.io/hondopaseo/ricote.html#inicio"')
     page = re.sub(r'<script src="(?:assets/leaflet|route-progress|app|menu|swipe)\.js(?:\?[^"]*)?" defer></script>', '', page)
     app = app.replace("function setHash(hash){history.replaceState(null,'',hash);}",
                       "function setHash(hash){try{history.replaceState(null,'',hash);}catch{}}")
@@ -45,6 +52,7 @@ def main():
     page = page.replace('href="' + kml_name + '" download',
         'href="data:application/vnd.google-earth.kml+xml;base64,' + encode_file(ROOT / kml_name) +
         '" download="' + kml_name + '"')
+    page = page.replace('assets/cartagena-01-puerto.webp', photos[0]['file'])
     menu = (ROOT / 'menu.js').read_text(encoding='utf-8').replace('href="ricote.html#inicio"', 'href="https://gs1lvan.github.io/hondopaseo/ricote.html#inicio"')
     swipe = (ROOT / 'swipe.js').read_text(encoding='utf-8')
     progress = (ROOT / 'route-progress.js').read_text(encoding='utf-8')

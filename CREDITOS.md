@@ -205,3 +205,9 @@ Fotografías de contexto de las localidades. Redimensionadas y convertidas a Web
 - Licencia: Public domain
 
 Los textos de Ricote enlazan a sus fuentes oficiales en `ricote.json`. El mapa utiliza OpenStreetMap y coordenadas de las localidades obtenidas de Wikipedia en español; no son puntos de acceso a los lugares.
+
+## Tipografías de las apariencias
+
+DM Sans, DM Serif Display, Barlow Condensed, Alfa Slab One, Archivo Black, Bree Serif y Patrick Hand se distribuyen bajo SIL Open Font License 1.1. Los archivos originales de licencia están en `assets/fonts/*-OFL.txt`. Tipografías obtenidas del proyecto Google Fonts; se sirven localmente, sin solicitudes a Google al abrir la aplicación.
+
+Se incluyen versiones reducidas a caracteres latinos, convertidas a WOFF y renombradas internamente como HP Cartel, HP Fanzine, HP Condensed, HP Pueblo Serif, HP Sans, HP Diario Serif y HP Hand; mantienen las licencias y atribuciones originales.

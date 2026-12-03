@@ -1,0 +1,77 @@
+@font-face {
+  font-family: 'HP Cartel';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(font-00.woff) format('woff');
+}
+@font-face {
+  font-family: 'HP Fanzine';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(font-01.woff) format('woff');
+}
+@font-face {
+  font-family: 'HP Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(font-02.woff) format('woff');
+}
+@font-face {
+  font-family: 'HP Condensed';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(font-03.woff) format('woff');
+}
+@font-face {
+  font-family: 'HP Pueblo Serif';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(font-04.woff) format('woff');
+}
+@font-face {
+  font-family: 'HP Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(font-05.woff) format('woff');
+}
+@font-face {
+  font-family: 'HP Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(font-06.woff) format('woff');
+}
+@font-face {
+  font-family: 'HP Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(font-07.woff) format('woff');
+}
+@font-face {
+  font-family: 'HP Diario Serif';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(font-08.woff) format('woff');
+}
+@font-face {
+  font-family: 'HP Diario Serif';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(font-09.woff) format('woff');
+}
+@font-face {
+  font-family: 'HP Hand';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(font-10.woff) format('woff');
+}

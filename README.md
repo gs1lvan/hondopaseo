@@ -92,3 +92,11 @@ Información del Valle de Ricote revisada el **3 de diciembre de 2026**, con enl
 
 Las fotos históricas y las imágenes de contexto están identificadas en sus pies. Consulta [CREDITOS.md](CREDITOS.md) y los enlaces de cada fotografía. Las licencias de recursos de terceros se mantienen; no se ha asignado una licencia general al código propio.
 
+
+## Apariencia
+
+El menú HondoPaseo incluye **Apariencia**, con el diseño original y doce propuestas: Cuaderno de escapadas, Sobremesa, Entre pinos, Noche en ruta, Diario de viaje, Guía de bolsillo, Ventana al paisaje, Mapa de recuerdos, Cartel de pueblo, Kilómetro cero, Fanzine viajero y Sello de aventura.
+
+Cada tarjeta contiene una miniatura del estilo, un selector **Claro / Oscuro** y **Aplicar estilo**. Cambiar la versión de una tarjeta permite previsualizarla sin aplicar otro diseño; si es el estilo actual, el cambio es inmediato. Se recuerda la versión de cada diseño y la selección en este navegador, también al cambiar de ruta. Las preferencias de apariencia no guardan el progreso del paseo.
+
+`appearance.js` restaura la elección antes de mostrar la página y comparte el catálogo, las paletas y las familias de iconos. `appearance.css` define composiciones, controles, miniaturas y superficies claras/oscuras; se conservan los mismos contenidos y acciones. Las tipografías se alojan en `assets/fonts/`, con sus licencias OFL, y se incluyen en la caché sin conexión y en la exportación autónoma. La cartografía mantiene sus colores originales para conservar la legibilidad geográfica.
