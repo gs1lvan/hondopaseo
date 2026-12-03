@@ -16,8 +16,8 @@
     busy = true;
     try {
       const current = target.animate([
-        { transform: `translateX(${direction * 100}%)`, opacity: 0.65 },
-        { transform: 'translateX(0)', opacity: 1 }
+        { transform: `translateX(${direction * 100}%)` },
+        { transform: 'translateX(0)' }
       ], { duration: 260, easing: 'cubic-bezier(.22,.61,.36,1)' });
       animation = current;
       current.finished.catch(() => {}).finally(() => {

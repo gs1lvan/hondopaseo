@@ -42,5 +42,9 @@
 .stop-body>.route-distance{margin:0 0 16px}
 .list-dialog .dialog-header,.credits-dialog .dialog-header{position:sticky;top:0;z-index:1;background:var(--white);border-bottom:1px solid var(--line)}
 
-/* Evita el desplazamiento horizontal durante las transiciones de las vistas. */
-#main{overflow-x:clip}
+/* Fondo negro bajo las fotos y las vistas mientras se deslizan. */
+#main{overflow-x:clip;background:#000}
+#homeView,#guideView{background:var(--white)}
+.hero,.stop-figure{background:#000}
+.hero-photo,#stopPhoto{opacity:1;transition:opacity 180ms ease-out}
+.hero-photo[data-photo-loading="true"],#stopPhoto[data-photo-loading="true"]{opacity:0}
