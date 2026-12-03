@@ -23,12 +23,12 @@ def main():
         '<link rel="icon" href="assets/icon.svg?v=hp-menu-1" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest">',
         '<link rel="icon" href="data:image/svg+xml;base64,' + encode_file(ROOT / 'assets/icon.svg') + '" type="image/svg+xml">')
     page = page.replace(
-        '<link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="rutas.css?v=hp-menu-1">',
+        '<link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css?v=hero-tools-1"><link rel="stylesheet" href="rutas.css?v=hp-menu-1">',
         '<style>' + (ROOT / 'assets/leaflet.css').read_text(encoding='utf-8') + '\n' +
         (ROOT / 'styles.css').read_text(encoding='utf-8') + '\n' +
         (ROOT / 'rutas.css').read_text(encoding='utf-8') + '</style>')
     page = page.replace('href="ricote.html"', 'href="https://gs1lvan.github.io/hondopaseo/ricote.html"')
-    page = page.replace('<script src="assets/leaflet.js" defer></script><script src="app.js?v=start-label-1" defer></script><script src="menu.js" defer></script><script src="swipe.js?v=1" defer></script>', '')
+    page = page.replace('<script src="assets/leaflet.js" defer></script><script src="app.js?v=hero-tools-1" defer></script><script src="menu.js" defer></script><script src="swipe.js?v=1" defer></script>', '')
     app = app.replace("function setHash(hash){history.replaceState(null,'',hash);}",
                       "function setHash(hash){try{history.replaceState(null,'',hash);}catch{}}")
     fetch_source = "const [a,b]=await Promise.all([fetch('data.json'),fetch('photos.json')]);if(!a.ok||!b.ok)throw Error('Missing data');guide=await a.json();let photoData=await b.json();"
