@@ -48,17 +48,25 @@ Genera `descargas/HondoPaseo_Cartagena.html`, con estilos, código, textos y fot
 
 ## Valle de Ricote
 
-La segunda guía es **Valle de Ricote**, con 34 propuestas para combinar coche y paseos a pie sin fijar un número de días. El selector superior permite pasar de una guía a otra.
+La segunda guía es **Valle de Ricote**: una ruta definida de **8 paradas ordenadas**, de Archena a Cieza, en coche entre localidades y a pie dentro de ellas. Cada parada reúne sus lugares y actividades; se conservan las 34 propuestas originales y sus fuentes. No hay filtros ni selector de planes.
 
-- Seis pueblos del valle, con Archena como puerta de entrada y Cieza como ampliación al norte.
-- Filtros combinables por localidad, tipo de plan y búsqueda sin distinguir tildes.
-- Pueblos, patrimonio, miradores, naturaleza, gastronomía y actividades.
-- Fichas con acceso, estacionalidad, fuentes oficiales y búsquedas en Google Maps.
-- Mapa de localidades y dos enlaces de orientación en coche; no se presenta un trazado GPS de senderismo.
-- Fotografías de contexto con autor y licencia. Sin recomendaciones de restaurantes ni alojamientos.
-- Enlaces compartibles que conservan filtros y ficha abierta.
+El orden es Archena, Villanueva del Río Segura, Ulea, Ojós, Ricote, Blanca, Abarán y Cieza. Las caminatas largas, actividades y visitas con reserva se identifican en su parada. No se fija un número de días. Los marcadores y el KML sitúan las localidades; no contienen un trazado GPS por carretera ni de senderismo.
 
-`ricote.html`, `ricote.js`, `ricote.json` y `ricote-photos.json` contienen la nueva guía. `rutas.css` contiene el selector compartido y los estilos de Ricote. La exportación autónoma sigue siendo la de Cartagena; desde ella se enlaza a Ricote en la web.
+`ricote.html`, `ricote.json` y `ricote-photos.json` contienen la guía. Usa el mismo `app.js`, navegación, estilos y controles que Cartagena. La exportación autónoma sigue siendo la de Cartagena; desde ella se enlaza a Ricote en la web.
+
+## Comportamiento común de todas las rutas
+
+Cartagena es el modelo de todas las rutas: recorridos definidos con paradas numeradas, lista, mapa y navegación Anterior/Siguiente. Las nuevas rutas reutilizan `app.js` y la estructura de `index.html`; cambian el contenido y los archivos indicados en `data-route`, `data-guide` y `data-photos`, sin crear navegadores ni filtros propios.
+
+Estos ajustes son generales de HondoPaseo y también deben usarse al añadir nuevas rutas:
+
+- Menú HP mediante `menu.js`, con Rutas guardadas y las ideas de ejemplo.
+- Accesos destacados **Paradas** y **Mapa** inmediatamente después de las etiquetas informativas de la portada, con las clases compartidas `hero-route-actions` y `hero-route-button`.
+- Botón **Iniciar paseo** al abrir la aplicación; **Continuar el paseo** después de visitar una parada en esa sesión.
+- Progreso independiente para cada ruta mediante `route-progress.js`. Recuperar el último punto al reabrir sin un destino explícito; los enlaces a una parada concreta tienen prioridad. `#inicio` muestra la portada y el botón permite iniciar desde el punto guardado.
+- Avance a la siguiente parada deslizando de derecha a izquierda con `swipe.js`, sin interferir con el desplazamiento vertical ni con los controles. Todas usan `guideView` y `nextButton`.
+
+Las guías cargan `route-progress.js` antes de `app.js`, que crea el progreso con un identificador de ruta único. Los datos comparten el esquema `stops`, `highlights`, `circular` y `travelMode`; una parada puede reunir varios lugares en `places`. La guía de Cartagena conserva el progreso anterior a este módulo. Al añadir una guía, registrar también sus enlaces en el menú, el selector y los recursos de `sw.js`.
 
 ## Publicación actual
 

@@ -3,7 +3,7 @@
   const trigger = document.getElementById('hpMenuButton');
   if (!trigger) return;
   const shell = trigger.parentElement;
-  const isCartagena = Boolean(document.getElementById('homeView'));
+  const routeId = document.body.dataset.route || 'cartagena';
   const dropdown = document.createElement('nav');
   dropdown.id = 'hpMenu';
   dropdown.className = 'hp-dropdown';
@@ -17,9 +17,9 @@
     </button>
     <div id="hpSavedRoutes" class="hp-saved-routes" hidden>
       <a href="index.html#inicio" data-hp-route="cartagena"><strong>Cartagena a pie</strong><small>Puerto, patrimonio y calles con historia</small></a>
-      <a href="ricote.html" data-hp-route="ricote"><strong>Valle de Ricote</strong><small>Pueblos, huerta y miradores</small></a>
+      <a href="ricote.html#inicio" data-hp-route="ricote"><strong>Valle de Ricote</strong><small>Pueblos, huerta y miradores</small></a>
     </div>
-    <a class="hp-menu-item hp-home-link" href="${isCartagena ? '#inicio' : 'ricote.html'}" id="hpRouteHome">
+    <a class="hp-menu-item hp-home-link" href="#inicio" id="hpRouteHome">
       <span class="hp-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 11 9-8 9 8M5 10v11h14V10M9 21v-8h6v8"/></svg></span><span class="hp-menu-label"><strong>Inicio de esta ruta</strong></span>
     </a>
     <p class="hp-ideas-heading">Ideas para más adelante</p>
@@ -32,7 +32,7 @@
   const savedToggle = document.getElementById('hpSavedToggle');
   const savedRoutes = document.getElementById('hpSavedRoutes');
   const ideaNote = document.getElementById('hpIdeaNote');
-  const current = dropdown.querySelector(`[data-hp-route="${isCartagena ? 'cartagena' : 'ricote'}"]`);
+  const current = dropdown.querySelector(`[data-hp-route="${routeId}"]`);
   current.setAttribute('aria-current', 'page');
   function closeMenu({ focus = false } = {}) {
     dropdown.hidden = true;
@@ -59,13 +59,12 @@
     if (opening) ideaNote.scrollIntoView({ block: 'nearest', behavior: 'instant' });
   }));
   function routeHome(event) {
-    if (!isCartagena) return;
     event.preventDefault();
     closeMenu();
     document.dispatchEvent(new Event('hondopaseo:home'));
   }
   document.getElementById('hpRouteHome').addEventListener('click', routeHome);
-  if (isCartagena) dropdown.querySelector('[data-hp-route="cartagena"]').addEventListener('click', routeHome);
+  current.addEventListener('click', routeHome);
   document.addEventListener('pointerdown', event => { if (!shell.contains(event.target)) closeMenu(); });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && !dropdown.hidden) { event.preventDefault(); closeMenu({ focus: true }); }

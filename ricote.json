@@ -1,173 +1,114 @@
 {
   "title": "Valle de Ricote",
+  "slug": "ricote",
+  "distance": "Coche y paseos",
+  "circular": false,
+  "travelMode": "driving",
   "reviewed": "3 de diciembre de 2026",
-  "towns": [
+  "mapNote": "8 paradas ordenadas de Archena a Cieza. Los marcadores sitúan las localidades; Google Maps calcula los traslados por carretera. El mapa de calles necesita conexión.",
+  "stops": [
     {
-      "name": "Archena",
-      "slug": "archena",
-      "scope": "Puerta del valle",
-      "lat": 38.115,
-      "lon": -1.29916667
-    },
-    {
-      "name": "Villanueva del Río Segura",
-      "slug": "villanueva",
-      "scope": "Valle de Ricote",
-      "lat": 38.13555556,
-      "lon": -1.32416667
-    },
-    {
-      "name": "Ulea",
-      "slug": "ulea",
-      "scope": "Valle de Ricote",
-      "lat": 38.14083333,
-      "lon": -1.32972222
-    },
-    {
-      "name": "Ojós",
-      "slug": "ojos",
-      "scope": "Valle de Ricote",
-      "lat": 38.14777778,
-      "lon": -1.34222222
-    },
-    {
-      "name": "Ricote",
-      "slug": "ricote",
-      "scope": "Valle de Ricote",
-      "lat": 38.15,
-      "lon": -1.36666667
-    },
-    {
-      "name": "Blanca",
-      "slug": "blanca",
-      "scope": "Valle de Ricote",
-      "lat": 38.17916667,
-      "lon": -1.37611111
-    },
-    {
-      "name": "Abarán",
-      "slug": "abaran",
-      "scope": "Valle de Ricote",
-      "lat": 38.20305556,
-      "lon": -1.40027778
-    },
-    {
-      "name": "Cieza",
-      "slug": "cieza",
-      "scope": "Ampliación al norte",
-      "lat": 38.2391225,
-      "lon": -1.4189731
-    }
-  ],
-  "plans": [
-    {
-      "id": "archena-rio",
-      "town": "Archena",
-      "title": "El Segura a su paso por Archena",
-      "types": [
-        "Naturaleza",
-        "Pueblos"
-      ],
-      "summary": "Un primer paseo para entrar en el paisaje del valle.",
-      "history": "El río atraviesa esta puerta meridional del valle, entre cultivos y montañas.",
+      "id": 1,
+      "key": "archena",
+      "title": "Archena · puerta del valle",
+      "category": "El Segura abre el viaje",
+      "time": "PARADA 1 · Archena",
+      "summary": "Comienza junto al Segura, recorre el centro de Archena y acércate al entorno del balneario antes de seguir hacia Villanueva.",
+      "history": "El río atraviesa esta puerta meridional del valle, entre cultivos y montañas. La iglesia barroca recuerda el vínculo histórico de Archena con la Orden de San Juan.",
       "look": "El contraste entre la ribera verde y las laderas secas.",
-      "visit": "Elige un tramo urbano de ribera y vuelve por el mismo camino. No hay un recorrido obligatorio.",
-      "effort": "Paseo",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Paseo del río Segura Archena",
+      "visit": "Aparca en una zona permitida y recorre los lugares de esta parada a pie. Las visitas interiores, las actividades y las caminatas largas se preparan según las indicaciones de cada lugar. Después, continúa en coche a la siguiente localidad.",
+      "lat": 38.115,
+      "lon": -1.29916667,
       "sources": [
         {
           "label": "Turismo Región de Murcia",
           "url": "https://www.turismoregiondemurcia.es/es/archena/"
         }
-      ]
-    },
-    {
-      "id": "archena-centro",
-      "town": "Archena",
-      "title": "Casco urbano e iglesia de San Juan Bautista",
-      "types": [
-        "Pueblos",
-        "Patrimonio"
       ],
-      "summary": "Calles y patrimonio antes de continuar hacia los pueblos pequeños.",
-      "history": "La iglesia barroca recuerda el vínculo histórico de Archena con la Orden de San Juan.",
-      "look": "La fachada y el ambiente de las plazas del centro.",
-      "visit": "Visita exterior; consulta la apertura del templo si quieres entrar.",
-      "effort": "Paseo",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Iglesia San Juan Bautista Archena",
-      "sources": [
+      "places": [
         {
-          "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/archena/"
+          "id": "archena-rio",
+          "town": "Archena",
+          "title": "El Segura a su paso por Archena",
+          "types": [
+            "Naturaleza",
+            "Pueblos"
+          ],
+          "summary": "Un primer paseo para entrar en el paisaje del valle.",
+          "history": "El río atraviesa esta puerta meridional del valle, entre cultivos y montañas.",
+          "look": "El contraste entre la ribera verde y las laderas secas.",
+          "visit": "Elige un tramo urbano de ribera y vuelve por el mismo camino. No hay un recorrido obligatorio.",
+          "effort": "Paseo",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Paseo del río Segura Archena",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/archena/"
+            }
+          ]
+        },
+        {
+          "id": "archena-centro",
+          "town": "Archena",
+          "title": "Casco urbano e iglesia de San Juan Bautista",
+          "types": [
+            "Pueblos",
+            "Patrimonio"
+          ],
+          "summary": "Calles y patrimonio antes de continuar hacia los pueblos pequeños.",
+          "history": "La iglesia barroca recuerda el vínculo histórico de Archena con la Orden de San Juan.",
+          "look": "La fachada y el ambiente de las plazas del centro.",
+          "visit": "Visita exterior; consulta la apertura del templo si quieres entrar.",
+          "effort": "Paseo",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Iglesia San Juan Bautista Archena",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/archena/"
+            }
+          ]
+        },
+        {
+          "id": "archena-termas",
+          "town": "Archena",
+          "title": "Una pausa en las termas",
+          "types": [
+            "Actividades",
+            "Patrimonio"
+          ],
+          "summary": "Un plan de agua caliente para combinar con los paseos.",
+          "history": "Las aguas de Archena se conocen desde época romana. El conjunto termal continúa esa tradición.",
+          "look": "La relación entre el complejo y el paisaje del río.",
+          "visit": "Los circuitos termales requieren entrada. Comprueba modalidades, edades y disponibilidad en la información oficial.",
+          "effort": "Actividad",
+          "cost": "Entrada / reserva",
+          "season": "Todo el año",
+          "mapsQuery": "Balneario de Archena",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/archena/"
+            }
+          ]
         }
       ]
     },
     {
-      "id": "archena-termas",
-      "town": "Archena",
-      "title": "Una pausa en las termas",
-      "types": [
-        "Actividades",
-        "Patrimonio"
-      ],
-      "summary": "Un plan de agua caliente para combinar con los paseos.",
-      "history": "Las aguas de Archena se conocen desde época romana. El conjunto termal continúa esa tradición.",
-      "look": "La relación entre el complejo y el paisaje del río.",
-      "visit": "Los circuitos termales requieren entrada. Comprueba modalidades, edades y disponibilidad en la información oficial.",
-      "effort": "Actividad",
-      "cost": "Entrada / reserva",
-      "season": "Todo el año",
-      "mapsQuery": "Balneario de Archena",
-      "sources": [
-        {
-          "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/archena/"
-        }
-      ]
-    },
-    {
-      "id": "villanueva-centro",
-      "town": "Villanueva del Río Segura",
-      "title": "Plaza de la Constitución y Casa de Doña Isabel",
-      "types": [
-        "Pueblos",
-        "Patrimonio"
-      ],
-      "summary": "Una plaza para comenzar a descubrir Villanueva.",
+      "id": 2,
+      "key": "villanueva",
+      "title": "Villanueva del Río Segura · plaza, mirador y huerta",
+      "category": "La huerta y el agua",
+      "time": "PARADA 2 · Villanueva del Río Segura",
+      "summary": "Continúa por la plaza de la Constitución, el mirador de San Roque y los caminos públicos de la huerta y El Golgo.",
       "history": "La iglesia de la Asunción es un ejemplo neoclásico. La Casa de Doña Isabel forma parte del patrimonio local.",
       "look": "La fachada del templo y los edificios de la plaza.",
-      "visit": "Pasea por el centro; la propuesta incluye exteriores. Consulta acceso a edificios.",
-      "effort": "Paseo",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Plaza Constitución Villanueva del Río Segura",
-      "sources": [
-        {
-          "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/villanueva_del_rio_segura/"
-        }
-      ]
-    },
-    {
-      "id": "villanueva-san-roque",
-      "town": "Villanueva del Río Segura",
-      "title": "Ermita y mirador de San Roque",
-      "types": [
-        "Miradores",
-        "Patrimonio"
-      ],
-      "summary": "La huerta se entiende mejor desde arriba.",
-      "history": "Este enclave combina patrimonio religioso y una panorámica del paisaje agrícola.",
-      "look": "Los cítricos y palmerales junto a las laderas.",
-      "visit": "La subida puede incluir pendientes. Escoge el acceso según tu movilidad.",
-      "effort": "Con subida",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Ermita San Roque Villanueva del Río Segura",
+      "visit": "Aparca en una zona permitida y recorre los lugares de esta parada a pie. Las visitas interiores, las actividades y las caminatas largas se preparan según las indicaciones de cada lugar. Después, continúa en coche a la siguiente localidad.",
+      "lat": 38.13555556,
+      "lon": -1.32416667,
       "sources": [
         {
           "label": "Turismo Región de Murcia",
@@ -176,191 +117,230 @@
         {
           "label": "Turismo Región de Murcia",
           "url": "https://www.turismoregiondemurcia.es/es/ruta/ruta-de-miradores-15682/"
-        }
-      ]
-    },
-    {
-      "id": "villanueva-huerta",
-      "town": "Villanueva del Río Segura",
-      "title": "Pasear entre cítricos",
-      "types": [
-        "Naturaleza",
-        "Actividades"
-      ],
-      "summary": "Los caminos de la huerta, a ritmo lento.",
-      "history": "La agricultura y el agua explican buena parte de la vida del municipio.",
-      "look": "Los limoneros y la red de acequias, sin entrar en las parcelas.",
-      "visit": "Utiliza caminos públicos. El azahar es un atractivo estacional; los paseos se pueden plantear en otras fechas.",
-      "effort": "Paseo",
-      "cost": "Exterior libre",
-      "season": "Paseo anual; azahar en primavera",
-      "mapsQuery": "Villanueva del Río Segura Murcia",
-      "sources": [
-        {
-          "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/villanueva_del_rio_segura/"
-        }
-      ]
-    },
-    {
-      "id": "villanueva-golgo",
-      "town": "Villanueva del Río Segura",
-      "title": "El Golgo y la memoria del agua",
-      "types": [
-        "Naturaleza",
-        "Patrimonio"
-      ],
-      "summary": "Ribera y paisaje hidráulico cerca de Villanueva.",
-      "history": "El Golgo conserva la memoria del aprovechamiento del río y de su antigua central.",
-      "look": "La vegetación y los cambios de aspecto del cauce.",
-      "visit": "Contempla el paisaje desde los caminos públicos y los accesos habilitados del entorno.",
-      "effort": "Paseo",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Paraje del Golgo Villanueva del Río Segura",
-      "sources": [
+        },
         {
           "label": "Turismo Región de Murcia",
           "url": "https://vallericote.turismoregiondemurcia.es/vallericote/que-hacer/rutas/ruta-del-agua-del-valle-de-ricote-15684"
         }
+      ],
+      "places": [
+        {
+          "id": "villanueva-centro",
+          "town": "Villanueva del Río Segura",
+          "title": "Plaza de la Constitución y Casa de Doña Isabel",
+          "types": [
+            "Pueblos",
+            "Patrimonio"
+          ],
+          "summary": "Una plaza para comenzar a descubrir Villanueva.",
+          "history": "La iglesia de la Asunción es un ejemplo neoclásico. La Casa de Doña Isabel forma parte del patrimonio local.",
+          "look": "La fachada del templo y los edificios de la plaza.",
+          "visit": "Pasea por el centro; la propuesta incluye exteriores. Consulta acceso a edificios.",
+          "effort": "Paseo",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Plaza Constitución Villanueva del Río Segura",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/villanueva_del_rio_segura/"
+            }
+          ]
+        },
+        {
+          "id": "villanueva-san-roque",
+          "town": "Villanueva del Río Segura",
+          "title": "Ermita y mirador de San Roque",
+          "types": [
+            "Miradores",
+            "Patrimonio"
+          ],
+          "summary": "La huerta se entiende mejor desde arriba.",
+          "history": "Este enclave combina patrimonio religioso y una panorámica del paisaje agrícola.",
+          "look": "Los cítricos y palmerales junto a las laderas.",
+          "visit": "La subida puede incluir pendientes. Escoge el acceso según tu movilidad.",
+          "effort": "Con subida",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Ermita San Roque Villanueva del Río Segura",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/villanueva_del_rio_segura/"
+            },
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/ruta/ruta-de-miradores-15682/"
+            }
+          ]
+        },
+        {
+          "id": "villanueva-huerta",
+          "town": "Villanueva del Río Segura",
+          "title": "Pasear entre cítricos",
+          "types": [
+            "Naturaleza",
+            "Actividades"
+          ],
+          "summary": "Los caminos de la huerta, a ritmo lento.",
+          "history": "La agricultura y el agua explican buena parte de la vida del municipio.",
+          "look": "Los limoneros y la red de acequias, sin entrar en las parcelas.",
+          "visit": "Utiliza caminos públicos. El azahar es un atractivo estacional; los paseos se pueden plantear en otras fechas.",
+          "effort": "Paseo",
+          "cost": "Exterior libre",
+          "season": "Paseo anual; azahar en primavera",
+          "mapsQuery": "Villanueva del Río Segura Murcia",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/villanueva_del_rio_segura/"
+            }
+          ]
+        },
+        {
+          "id": "villanueva-golgo",
+          "town": "Villanueva del Río Segura",
+          "title": "El Golgo y la memoria del agua",
+          "types": [
+            "Naturaleza",
+            "Patrimonio"
+          ],
+          "summary": "Ribera y paisaje hidráulico cerca de Villanueva.",
+          "history": "El Golgo conserva la memoria del aprovechamiento del río y de su antigua central.",
+          "look": "La vegetación y los cambios de aspecto del cauce.",
+          "visit": "Contempla el paisaje desde los caminos públicos y los accesos habilitados del entorno.",
+          "effort": "Paseo",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Paraje del Golgo Villanueva del Río Segura",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://vallericote.turismoregiondemurcia.es/vallericote/que-hacer/rutas/ruta-del-agua-del-valle-de-ricote-15684"
+            }
+          ]
+        }
       ]
     },
     {
-      "id": "ulea-centro",
-      "town": "Ulea",
-      "title": "San Bartolomé y la Casa del Cura",
-      "types": [
-        "Pueblos",
-        "Patrimonio"
-      ],
-      "summary": "Un pequeño centro con detalles que merecen detenerse.",
-      "history": "La iglesia de San Bartolomé y la singular Casa del Cura, también llamada Casa Eiffel, son referentes locales.",
+      "id": 3,
+      "key": "ulea",
+      "title": "Ulea · patrimonio y miradores",
+      "category": "Dos orillas del valle",
+      "time": "PARADA 3 · Ulea",
+      "summary": "La siguiente parada reúne el centro de Ulea, El Henchidor y las vistas del Gurugú.",
+      "history": "La iglesia de San Bartolomé y la singular Casa del Cura, también llamada Casa Eiffel, son referentes locales. En el Henchidor se celebra el baño de la Santísima Vera Cruz cada 3 de mayo.",
       "look": "Los colores y las torrecillas del edificio civil.",
-      "visit": "Recorre los exteriores. Consulta las aperturas por separado; no se presupone visita interior.",
-      "effort": "Paseo",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Casa del Cura Ulea",
+      "visit": "Aparca en una zona permitida y recorre los lugares de esta parada a pie. Las visitas interiores, las actividades y las caminatas largas se preparan según las indicaciones de cada lugar. Después, continúa en coche a la siguiente localidad.",
+      "lat": 38.14083333,
+      "lon": -1.32972222,
       "sources": [
         {
           "label": "Turismo Región de Murcia",
           "url": "https://www.turismoregiondemurcia.es/es/ulea/"
-        }
-      ]
-    },
-    {
-      "id": "ulea-henchidor",
-      "town": "Ulea",
-      "title": "El Henchidor y la Vera Cruz",
-      "types": [
-        "Patrimonio",
-        "Pueblos"
-      ],
-      "summary": "Un lugar vinculado a una tradición de agua.",
-      "history": "En el Henchidor se celebra el baño de la Santísima Vera Cruz cada 3 de mayo.",
-      "look": "El templete y su relación con el agua y el pueblo.",
-      "visit": "Puedes conocer el lugar en otras fechas; la celebración tiene su propia programación.",
-      "effort": "Paseo",
-      "cost": "Exterior libre",
-      "season": "Todo el año; tradición el 3 de mayo",
-      "mapsQuery": "El Henchidor Ulea",
-      "sources": [
-        {
-          "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/ulea/"
-        }
-      ]
-    },
-    {
-      "id": "ulea-gurugu",
-      "town": "Ulea",
-      "title": "Mirador del Gurugú",
-      "types": [
-        "Miradores",
-        "Naturaleza"
-      ],
-      "summary": "Una panorámica para comparar los dos lados del río.",
-      "history": "El Gurugú forma parte de la red de miradores del valle.",
-      "look": "Ulea, Villanueva y las huertas que ocupan el fondo del valle.",
-      "visit": "Acércate de día y comprueba el acceso local. Lleva calzado adecuado para los tramos con pendiente.",
-      "effort": "Con subida",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Mirador del Gurugú Ulea",
-      "sources": [
-        {
-          "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/ruta/ruta-de-miradores-15682/"
         },
         {
           "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/ulea/"
+          "url": "https://www.turismoregiondemurcia.es/es/ruta/ruta-de-miradores-15682/"
+        }
+      ],
+      "places": [
+        {
+          "id": "ulea-centro",
+          "town": "Ulea",
+          "title": "San Bartolomé y la Casa del Cura",
+          "types": [
+            "Pueblos",
+            "Patrimonio"
+          ],
+          "summary": "Un pequeño centro con detalles que merecen detenerse.",
+          "history": "La iglesia de San Bartolomé y la singular Casa del Cura, también llamada Casa Eiffel, son referentes locales.",
+          "look": "Los colores y las torrecillas del edificio civil.",
+          "visit": "Recorre los exteriores. Consulta las aperturas por separado; no se presupone visita interior.",
+          "effort": "Paseo",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Casa del Cura Ulea",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/ulea/"
+            }
+          ]
+        },
+        {
+          "id": "ulea-henchidor",
+          "town": "Ulea",
+          "title": "El Henchidor y la Vera Cruz",
+          "types": [
+            "Patrimonio",
+            "Pueblos"
+          ],
+          "summary": "Un lugar vinculado a una tradición de agua.",
+          "history": "En el Henchidor se celebra el baño de la Santísima Vera Cruz cada 3 de mayo.",
+          "look": "El templete y su relación con el agua y el pueblo.",
+          "visit": "Puedes conocer el lugar en otras fechas; la celebración tiene su propia programación.",
+          "effort": "Paseo",
+          "cost": "Exterior libre",
+          "season": "Todo el año; tradición el 3 de mayo",
+          "mapsQuery": "El Henchidor Ulea",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/ulea/"
+            }
+          ]
+        },
+        {
+          "id": "ulea-gurugu",
+          "town": "Ulea",
+          "title": "Mirador del Gurugú",
+          "types": [
+            "Miradores",
+            "Naturaleza"
+          ],
+          "summary": "Una panorámica para comparar los dos lados del río.",
+          "history": "El Gurugú forma parte de la red de miradores del valle.",
+          "look": "Ulea, Villanueva y las huertas que ocupan el fondo del valle.",
+          "visit": "Acércate de día y comprueba el acceso local. Lleva calzado adecuado para los tramos con pendiente.",
+          "effort": "Con subida",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Mirador del Gurugú Ulea",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/ruta/ruta-de-miradores-15682/"
+            },
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/ulea/"
+            }
+          ]
         }
       ]
     },
     {
-      "id": "ojos-centro",
-      "town": "Ojós",
-      "title": "El casco de Ojós",
-      "types": [
-        "Pueblos",
-        "Patrimonio"
-      ],
-      "summary": "Calles pequeñas entre la montaña y la huerta.",
+      "id": 4,
+      "key": "ojos",
+      "title": "Ojós · calles, puentes y tradición",
+      "category": "Entre roca y río",
+      "time": "PARADA 4 · Ojós",
+      "summary": "Sigue hacia Ojós para recorrer su casco, el Museo de Belenes y el paisaje de puentes del Segura. La parada incluye su tradición repostera.",
       "history": "El pueblo creció ligado al agua, los cultivos y la herencia andalusí.",
       "look": "Los pasos estrechos y cómo se adapta el caserío al relieve.",
-      "visit": "Aparca en una zona permitida y entra andando al casco. No hace falta seguir un orden fijo.",
-      "effort": "Paseo",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Ayuntamiento de Ojós Murcia",
+      "visit": "Aparca en una zona permitida y recorre los lugares de esta parada a pie. Las visitas interiores, las actividades y las caminatas largas se preparan según las indicaciones de cada lugar. Después, continúa en coche a la siguiente localidad.",
+      "lat": 38.14777778,
+      "lon": -1.34222222,
       "sources": [
         {
           "label": "Turismo Región de Murcia",
           "url": "https://www.turismoregiondemurcia.es/es/ojos/"
-        }
-      ]
-    },
-    {
-      "id": "ojos-belenes",
-      "town": "Ojós",
-      "title": "Museo de Belenes del Mundo",
-      "types": [
-        "Patrimonio",
-        "Actividades"
-      ],
-      "summary": "Una visita cultural que sirve en cualquier estación.",
-      "history": "La colección se instaló en una casa señorial del siglo XVIII, con escudo de los Marín y Melgarejo.",
-      "look": "Las distintas maneras de representar el belén y la arquitectura de la casa.",
-      "visit": "Confirma horario, acceso y tarifa antes de desplazarte.",
-      "effort": "Visita interior",
-      "cost": "Consultar acceso",
-      "season": "Todo el año",
-      "mapsQuery": "Museo de Belenes del Mundo Ojós",
-      "sources": [
+        },
         {
           "label": "Turismo Región de Murcia",
           "url": "https://www.turismoregiondemurcia.es/es/museo/museo-de-belenes-del-mundo-5183/"
-        }
-      ]
-    },
-    {
-      "id": "ojos-puentes",
-      "town": "Ojós",
-      "title": "Paseo de las Palmeras y puentes",
-      "types": [
-        "Naturaleza",
-        "Patrimonio"
-      ],
-      "summary": "El río marca el ritmo de esta caminata.",
-      "history": "Los puentes conectan caminos y huertas; el Colgante de La Cuna es uno de sus hitos.",
-      "look": "El agua, las acequias y las vistas desde las pasarelas.",
-      "visit": "Elige un tramo señalizado. Comprueba el estado de cada puente y respeta los cierres.",
-      "effort": "Paseo",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Puente Colgante La Cuna Ojós",
-      "sources": [
+        },
         {
           "label": "Turismo Región de Murcia",
           "url": "https://vallericote.turismoregiondemurcia.es/vallericote/que-hacer/rutas/rutas-de-los-puentes-de-ojos-15879"
@@ -368,176 +348,343 @@
         {
           "label": "Turismo Región de Murcia",
           "url": "https://vallericote.turismoregiondemurcia.es/vallericote/que-hacer/rutas/ruta-del-agua-del-valle-de-ricote-15684"
+        },
+        {
+          "label": "Turismo Región de Murcia",
+          "url": "https://itrem.carm.es/es/top_ten/valle-de-ricote-y-cieza-43/"
+        },
+        {
+          "label": "Turismo Región de Murcia",
+          "url": "https://www.turismoregiondemurcia.es/es/blog/?articulo=imprescindibles-gastro-del-valle-de-ricote-668&seccion=post"
+        }
+      ],
+      "places": [
+        {
+          "id": "ojos-centro",
+          "town": "Ojós",
+          "title": "El casco de Ojós",
+          "types": [
+            "Pueblos",
+            "Patrimonio"
+          ],
+          "summary": "Calles pequeñas entre la montaña y la huerta.",
+          "history": "El pueblo creció ligado al agua, los cultivos y la herencia andalusí.",
+          "look": "Los pasos estrechos y cómo se adapta el caserío al relieve.",
+          "visit": "Aparca en una zona permitida y entra andando al casco. No hace falta seguir un orden fijo.",
+          "effort": "Paseo",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Ayuntamiento de Ojós Murcia",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/ojos/"
+            }
+          ]
+        },
+        {
+          "id": "ojos-belenes",
+          "town": "Ojós",
+          "title": "Museo de Belenes del Mundo",
+          "types": [
+            "Patrimonio",
+            "Actividades"
+          ],
+          "summary": "Una visita cultural que sirve en cualquier estación.",
+          "history": "La colección se instaló en una casa señorial del siglo XVIII, con escudo de los Marín y Melgarejo.",
+          "look": "Las distintas maneras de representar el belén y la arquitectura de la casa.",
+          "visit": "Confirma horario, acceso y tarifa antes de desplazarte.",
+          "effort": "Visita interior",
+          "cost": "Consultar acceso",
+          "season": "Todo el año",
+          "mapsQuery": "Museo de Belenes del Mundo Ojós",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/museo/museo-de-belenes-del-mundo-5183/"
+            }
+          ]
+        },
+        {
+          "id": "ojos-puentes",
+          "town": "Ojós",
+          "title": "Paseo de las Palmeras y puentes",
+          "types": [
+            "Naturaleza",
+            "Patrimonio"
+          ],
+          "summary": "El río marca el ritmo de esta caminata.",
+          "history": "Los puentes conectan caminos y huertas; el Colgante de La Cuna es uno de sus hitos.",
+          "look": "El agua, las acequias y las vistas desde las pasarelas.",
+          "visit": "Elige un tramo señalizado. Comprueba el estado de cada puente y respeta los cierres.",
+          "effort": "Paseo",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Puente Colgante La Cuna Ojós",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://vallericote.turismoregiondemurcia.es/vallericote/que-hacer/rutas/rutas-de-los-puentes-de-ojos-15879"
+            },
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://vallericote.turismoregiondemurcia.es/vallericote/que-hacer/rutas/ruta-del-agua-del-valle-de-ricote-15684"
+            }
+          ]
+        },
+        {
+          "id": "ojos-salto",
+          "town": "Ojós",
+          "title": "Salto de la Novia",
+          "types": [
+            "Miradores",
+            "Naturaleza"
+          ],
+          "summary": "Un paisaje de roca y río compartido con Ulea.",
+          "history": "El paraje da nombre a una leyenda de amor. Una pasarela forma parte del corredor verde del Segura.",
+          "look": "Cómo se estrecha el valle junto al río.",
+          "visit": "Sigue accesos habilitados del entorno Ulea–Ojós; no te detengas en el túnel ni en la calzada.",
+          "effort": "Paseo",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Puente Salto de la Novia Ulea Ojós",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://vallericote.turismoregiondemurcia.es/vallericote/que-hacer/rutas/ruta-del-agua-del-valle-de-ricote-15684"
+            },
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://itrem.carm.es/es/top_ten/valle-de-ricote-y-cieza-43/"
+            }
+          ]
+        },
+        {
+          "id": "gastro-borrachos",
+          "town": "Ojós",
+          "title": "Bizcochos borrachos de Ojós",
+          "types": [
+            "Gastronomía"
+          ],
+          "summary": "La tradición dulce también forma parte del paisaje.",
+          "history": "Son bizcochos empapados en almíbar y vino, vinculados a la repostería del valle.",
+          "look": "Su textura y la elaboración local.",
+          "visit": "Contienen o pueden incorporar alcohol: pregunta por ingredientes y alternativas si lo necesitas.",
+          "effort": "Parada libre",
+          "cost": "Compra opcional",
+          "season": "Todo el año",
+          "mapsQuery": "Ojós Murcia",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/blog/?articulo=imprescindibles-gastro-del-valle-de-ricote-668&seccion=post"
+            },
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://itrem.carm.es/es/top_ten/valle-de-ricote-y-cieza-43/"
+            }
+          ]
         }
       ]
     },
     {
-      "id": "ojos-salto",
-      "town": "Ojós",
-      "title": "Salto de la Novia",
-      "types": [
-        "Miradores",
-        "Naturaleza"
-      ],
-      "summary": "Un paisaje de roca y río compartido con Ulea.",
-      "history": "El paraje da nombre a una leyenda de amor. Una pasarela forma parte del corredor verde del Segura.",
-      "look": "Cómo se estrecha el valle junto al río.",
-      "visit": "Sigue accesos habilitados del entorno Ulea–Ojós; no te detengas en el túnel ni en la calzada.",
-      "effort": "Paseo",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Puente Salto de la Novia Ulea Ojós",
+      "id": 5,
+      "key": "ricote",
+      "title": "Ricote · el corazón del valle",
+      "category": "Calles e historia",
+      "time": "PARADA 5 · Ricote",
+      "summary": "Sube a Ricote para conocer sus calles, la huerta y sus miradores. En esta parada quedan reunidas también las caminatas de sierra y los sabores locales.",
+      "history": "San Sebastián, el Palacio Llamas y la Casa de la Encomienda ayudan a leer su pasado.",
+      "look": "Las fachadas y la escala recogida de sus calles.",
+      "visit": "Aparca en una zona permitida y recorre los lugares de esta parada a pie. Las visitas interiores, las actividades y las caminatas largas se preparan según las indicaciones de cada lugar. Después, continúa en coche a la siguiente localidad.",
+      "lat": 38.15,
+      "lon": -1.36666667,
       "sources": [
         {
           "label": "Turismo Región de Murcia",
-          "url": "https://vallericote.turismoregiondemurcia.es/vallericote/que-hacer/rutas/ruta-del-agua-del-valle-de-ricote-15684"
+          "url": "https://www.turismoregiondemurcia.es/es/ricote/"
+        },
+        {
+          "label": "Ayuntamiento de Ricote",
+          "url": "https://www.ricote.es/culturayturismo/rutas-por-el-valle/"
+        },
+        {
+          "label": "Turismo Región de Murcia",
+          "url": "https://www.turismoregiondemurcia.es/es/ruta/ruta-de-miradores-15682/"
+        },
+        {
+          "label": "Turismo Región de Murcia",
+          "url": "https://vallericote.turismoregiondemurcia.es/vallericote/que-hacer/rutas/pr-mu-8-senda-de-los-moriscos-umbria-de-ricote-15824"
         },
         {
           "label": "Turismo Región de Murcia",
           "url": "https://itrem.carm.es/es/top_ten/valle-de-ricote-y-cieza-43/"
         }
-      ]
-    },
-    {
-      "id": "ricote-centro",
-      "town": "Ricote",
-      "title": "Ricote: calles, palacios e historia",
-      "types": [
-        "Pueblos",
-        "Patrimonio"
       ],
-      "summary": "El núcleo histórico que da nombre al valle.",
-      "history": "San Sebastián, el Palacio Llamas y la Casa de la Encomienda ayudan a leer su pasado.",
-      "look": "Las fachadas y la escala recogida de sus calles.",
-      "visit": "Paseo exterior por el centro; para interiores y centros de interpretación, comprueba aperturas.",
-      "effort": "Paseo",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Iglesia San Sebastián Ricote",
-      "sources": [
+      "places": [
         {
-          "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/ricote/"
-        }
-      ]
-    },
-    {
-      "id": "ricote-huerta",
-      "town": "Ricote",
-      "title": "La huerta y la Olivera Gorda",
-      "types": [
-        "Naturaleza",
-        "Patrimonio"
-      ],
-      "summary": "El paisaje agrícola como parte de la visita.",
-      "history": "La Olivera Gorda es uno de los árboles históricos del municipio.",
-      "look": "Los bancales y la convivencia de cultivos y caminos.",
-      "visit": "Consulta el folleto municipal de la Ruta de la Huerta y mantente en caminos públicos.",
-      "effort": "Paseo",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Olivera Gorda Ricote",
-      "sources": [
-        {
-          "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/ricote/"
+          "id": "ricote-centro",
+          "town": "Ricote",
+          "title": "Ricote: calles, palacios e historia",
+          "types": [
+            "Pueblos",
+            "Patrimonio"
+          ],
+          "summary": "El núcleo histórico que da nombre al valle.",
+          "history": "San Sebastián, el Palacio Llamas y la Casa de la Encomienda ayudan a leer su pasado.",
+          "look": "Las fachadas y la escala recogida de sus calles.",
+          "visit": "Paseo exterior por el centro; para interiores y centros de interpretación, comprueba aperturas.",
+          "effort": "Paseo",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Iglesia San Sebastián Ricote",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/ricote/"
+            }
+          ]
         },
         {
-          "label": "Ayuntamiento de Ricote",
-          "url": "https://www.ricote.es/culturayturismo/rutas-por-el-valle/"
-        }
-      ]
-    },
-    {
-      "id": "ricote-miradores",
-      "town": "Ricote",
-      "title": "Fuente Buena, La Calera y el Solvente",
-      "types": [
-        "Miradores",
-        "Naturaleza"
-      ],
-      "summary": "Varias miradas sobre un mismo valle.",
-      "history": "Estos enclaves permiten observar sierras, huertas y el paso del Segura.",
-      "look": "La diferencia entre las vistas de barranco y las del paisaje cultivado.",
-      "visit": "Elige los miradores según el acceso y tiempo disponible. La ficha oficial permite preparar cada parada.",
-      "effort": "Acceso variable",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Mirador Fuente Buena Ricote",
-      "sources": [
-        {
-          "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/ricote/"
+          "id": "ricote-huerta",
+          "town": "Ricote",
+          "title": "La huerta y la Olivera Gorda",
+          "types": [
+            "Naturaleza",
+            "Patrimonio"
+          ],
+          "summary": "El paisaje agrícola como parte de la visita.",
+          "history": "La Olivera Gorda es uno de los árboles históricos del municipio.",
+          "look": "Los bancales y la convivencia de cultivos y caminos.",
+          "visit": "Consulta el folleto municipal de la Ruta de la Huerta y mantente en caminos públicos.",
+          "effort": "Paseo",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Olivera Gorda Ricote",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/ricote/"
+            },
+            {
+              "label": "Ayuntamiento de Ricote",
+              "url": "https://www.ricote.es/culturayturismo/rutas-por-el-valle/"
+            }
+          ]
         },
         {
-          "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/ruta/ruta-de-miradores-15682/"
-        }
-      ]
-    },
-    {
-      "id": "ricote-moriscos",
-      "town": "Ricote",
-      "title": "Senda de los Moriscos · PR-MU 8",
-      "types": [
-        "Naturaleza",
-        "Actividades"
-      ],
-      "summary": "Una caminata para dedicarle su propio espacio.",
-      "history": "La senda combina huerta, pinares y miradores en el entorno de Ricote.",
-      "look": "El cambio del paisaje agrícola al forestal.",
-      "visit": "Consulta la ficha y el trazado oficial antes de salir; adapta el recorrido al calor, al terreno y a tu forma física.",
-      "effort": "Senderismo",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Senda de los Moriscos Ricote",
-      "sources": [
+          "id": "ricote-miradores",
+          "town": "Ricote",
+          "title": "Fuente Buena, La Calera y el Solvente",
+          "types": [
+            "Miradores",
+            "Naturaleza"
+          ],
+          "summary": "Varias miradas sobre un mismo valle.",
+          "history": "Estos enclaves permiten observar sierras, huertas y el paso del Segura.",
+          "look": "La diferencia entre las vistas de barranco y las del paisaje cultivado.",
+          "visit": "Elige los miradores según el acceso y tiempo disponible. La ficha oficial permite preparar cada parada.",
+          "effort": "Acceso variable",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Mirador Fuente Buena Ricote",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/ricote/"
+            },
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/ruta/ruta-de-miradores-15682/"
+            }
+          ]
+        },
         {
-          "label": "Turismo Región de Murcia",
-          "url": "https://vallericote.turismoregiondemurcia.es/vallericote/que-hacer/rutas/pr-mu-8-senda-de-los-moriscos-umbria-de-ricote-15824"
-        }
-      ]
-    },
-    {
-      "id": "ricote-collado",
-      "town": "Ricote",
-      "title": "Collado de la Madera",
-      "types": [
-        "Naturaleza",
-        "Actividades"
-      ],
-      "summary": "Otra posibilidad para explorar la sierra a pie.",
-      "history": "El ayuntamiento publica este sendero entre sus recorridos circulares desde Ricote.",
-      "look": "Los pinares y las vistas durante el ascenso.",
-      "visit": "Descarga el folleto municipal para conocer distancia, desnivel e inicio. Resérvalo para una salida de senderismo.",
-      "effort": "Senderismo",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Sendero Collado de la Madera Ricote",
-      "sources": [
+          "id": "ricote-moriscos",
+          "town": "Ricote",
+          "title": "Senda de los Moriscos · PR-MU 8",
+          "types": [
+            "Naturaleza",
+            "Actividades"
+          ],
+          "summary": "Una caminata para dedicarle su propio espacio.",
+          "history": "La senda combina huerta, pinares y miradores en el entorno de Ricote.",
+          "look": "El cambio del paisaje agrícola al forestal.",
+          "visit": "Consulta la ficha y el trazado oficial antes de salir; adapta el recorrido al calor, al terreno y a tu forma física.",
+          "effort": "Senderismo",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Senda de los Moriscos Ricote",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://vallericote.turismoregiondemurcia.es/vallericote/que-hacer/rutas/pr-mu-8-senda-de-los-moriscos-umbria-de-ricote-15824"
+            }
+          ]
+        },
         {
-          "label": "Ayuntamiento de Ricote",
-          "url": "https://www.ricote.es/culturayturismo/rutas-por-el-valle/"
+          "id": "ricote-collado",
+          "town": "Ricote",
+          "title": "Collado de la Madera",
+          "types": [
+            "Naturaleza",
+            "Actividades"
+          ],
+          "summary": "Otra posibilidad para explorar la sierra a pie.",
+          "history": "El ayuntamiento publica este sendero entre sus recorridos circulares desde Ricote.",
+          "look": "Los pinares y las vistas durante el ascenso.",
+          "visit": "Descarga el folleto municipal para conocer distancia, desnivel e inicio. Resérvalo para una salida de senderismo.",
+          "effort": "Senderismo",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Sendero Collado de la Madera Ricote",
+          "sources": [
+            {
+              "label": "Ayuntamiento de Ricote",
+              "url": "https://www.ricote.es/culturayturismo/rutas-por-el-valle/"
+            }
+          ]
+        },
+        {
+          "id": "gastro-huerta",
+          "town": "Ricote",
+          "title": "Sabores de huerta y vino de Ricote",
+          "types": [
+            "Gastronomía"
+          ],
+          "summary": "Cítricos, almendras y vino con identidad local.",
+          "history": "Cítricos, almendras y vino local forman parte de la cultura gastronómica del valle.",
+          "look": "El vínculo de cada elaboración con los cultivos.",
+          "visit": "Consulta disponibilidad con productores locales. No se presupone una cata ni una bodega abierta.",
+          "effort": "Parada libre",
+          "cost": "Compra / actividad opcional",
+          "season": "Todo el año",
+          "mapsQuery": "Ricote Murcia",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/ricote/"
+            },
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://itrem.carm.es/es/top_ten/valle-de-ricote-y-cieza-43/"
+            }
+          ]
         }
       ]
     },
     {
-      "id": "blanca-castillo",
-      "town": "Blanca",
-      "title": "Casco antiguo y castillo",
-      "types": [
-        "Pueblos",
-        "Patrimonio",
-        "Miradores"
-      ],
-      "summary": "Calles que suben hacia la silueta de la fortaleza.",
-      "history": "El castillo de origen medieval domina el caserío y la huerta.",
+      "id": 6,
+      "key": "blanca",
+      "title": "Blanca · castillo, arte y ribera",
+      "category": "El pueblo y su reflejo",
+      "time": "PARADA 6 · Blanca",
+      "summary": "Continúa por Blanca: casco antiguo, Fundación Pedro Cano, Alto de Bayna y paseo junto al río. La actividad fluvial se prepara con reserva.",
+      "history": "El castillo de origen medieval domina el caserío y la huerta. El Segura acompaña al pueblo entre huertas y montañas.",
       "look": "Los cambios de vista conforme ganas altura.",
-      "visit": "La subida incluye escaleras. Consulta el acceso al recinto; no presupone entrada a sus estructuras.",
-      "effort": "Con subida",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Castillo de Blanca Murcia",
+      "visit": "Aparca en una zona permitida y recorre los lugares de esta parada a pie. Las visitas interiores, las actividades y las caminatas largas se preparan según las indicaciones de cada lugar. Después, continúa en coche a la siguiente localidad.",
+      "lat": 38.17916667,
+      "lon": -1.37611111,
       "sources": [
         {
           "label": "Turismo Región de Murcia",
@@ -546,341 +693,403 @@
         {
           "label": "Turismo Región de Murcia",
           "url": "https://www.turismoregiondemurcia.es/es/blanca/"
-        }
-      ]
-    },
-    {
-      "id": "blanca-cano",
-      "town": "Blanca",
-      "title": "Fundación Pedro Cano",
-      "types": [
-        "Patrimonio",
-        "Actividades"
-      ],
-      "summary": "Arte junto al Segura, con identidad local.",
-      "history": "La fundación reúne obra del pintor blanqueño Pedro Cano en un edificio situado junto al río.",
-      "look": "La pintura y la relación de las salas con su entorno.",
-      "visit": "Consulta horario, exposiciones y tarifa antes de ir.",
-      "effort": "Visita interior",
-      "cost": "Consultar acceso",
-      "season": "Todo el año",
-      "mapsQuery": "Fundación Pedro Cano Blanca Murcia",
-      "sources": [
-        {
-          "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/blanca/"
-        }
-      ]
-    },
-    {
-      "id": "blanca-bayna",
-      "town": "Blanca",
-      "title": "Alto de Bayna",
-      "types": [
-        "Miradores",
-        "Naturaleza"
-      ],
-      "summary": "Una de las paradas panorámicas más claras del viaje.",
-      "history": "La plataforma se asoma sobre el Segura, con Blanca y el embalse del azud de Ojós a ambos lados.",
-      "look": "Los meandros, la huerta y las aves sobre el agua.",
-      "visit": "La ficha oficial indica explanada para vehículos y acceso gratuito. Mantente dentro de la plataforma.",
-      "effort": "Parada breve",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Mirador Alto de Bayna Blanca",
-      "sources": [
+        },
         {
           "label": "Turismo Región de Murcia",
           "url": "https://www.turismoregiondemurcia.es/es/lugar_de_interes/mirador-alto-de-bayna-8984/"
-        }
-      ]
-    },
-    {
-      "id": "blanca-ribera",
-      "town": "Blanca",
-      "title": "Un paseo junto al río",
-      "types": [
-        "Naturaleza",
-        "Pueblos"
-      ],
-      "summary": "La otra perspectiva de Blanca, desde abajo.",
-      "history": "El Segura acompaña al pueblo entre huertas y montañas.",
-      "look": "El reflejo del caserío y los contrastes de luz en la ribera.",
-      "visit": "Recorre las zonas públicas del paseo. La propuesta es caminar y observar, sin programar baño.",
-      "effort": "Paseo",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Fundación Pedro Cano paseo río Blanca Murcia",
-      "sources": [
+        },
         {
           "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/blanca/"
+          "url": "https://itrem.carm.es/es/top_ten/valle-de-ricote-y-cieza-43/"
+        }
+      ],
+      "places": [
+        {
+          "id": "blanca-castillo",
+          "town": "Blanca",
+          "title": "Casco antiguo y castillo",
+          "types": [
+            "Pueblos",
+            "Patrimonio",
+            "Miradores"
+          ],
+          "summary": "Calles que suben hacia la silueta de la fortaleza.",
+          "history": "El castillo de origen medieval domina el caserío y la huerta.",
+          "look": "Los cambios de vista conforme ganas altura.",
+          "visit": "La subida incluye escaleras. Consulta el acceso al recinto; no presupone entrada a sus estructuras.",
+          "effort": "Con subida",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Castillo de Blanca Murcia",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/miradores/?buscar=si&localidad=blanca"
+            },
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/blanca/"
+            }
+          ]
+        },
+        {
+          "id": "blanca-cano",
+          "town": "Blanca",
+          "title": "Fundación Pedro Cano",
+          "types": [
+            "Patrimonio",
+            "Actividades"
+          ],
+          "summary": "Arte junto al Segura, con identidad local.",
+          "history": "La fundación reúne obra del pintor blanqueño Pedro Cano en un edificio situado junto al río.",
+          "look": "La pintura y la relación de las salas con su entorno.",
+          "visit": "Consulta horario, exposiciones y tarifa antes de ir.",
+          "effort": "Visita interior",
+          "cost": "Consultar acceso",
+          "season": "Todo el año",
+          "mapsQuery": "Fundación Pedro Cano Blanca Murcia",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/blanca/"
+            }
+          ]
+        },
+        {
+          "id": "blanca-bayna",
+          "town": "Blanca",
+          "title": "Alto de Bayna",
+          "types": [
+            "Miradores",
+            "Naturaleza"
+          ],
+          "summary": "Una de las paradas panorámicas más claras del viaje.",
+          "history": "La plataforma se asoma sobre el Segura, con Blanca y el embalse del azud de Ojós a ambos lados.",
+          "look": "Los meandros, la huerta y las aves sobre el agua.",
+          "visit": "La ficha oficial indica explanada para vehículos y acceso gratuito. Mantente dentro de la plataforma.",
+          "effort": "Parada breve",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Mirador Alto de Bayna Blanca",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/lugar_de_interes/mirador-alto-de-bayna-8984/"
+            }
+          ]
+        },
+        {
+          "id": "blanca-ribera",
+          "town": "Blanca",
+          "title": "Un paseo junto al río",
+          "types": [
+            "Naturaleza",
+            "Pueblos"
+          ],
+          "summary": "La otra perspectiva de Blanca, desde abajo.",
+          "history": "El Segura acompaña al pueblo entre huertas y montañas.",
+          "look": "El reflejo del caserío y los contrastes de luz en la ribera.",
+          "visit": "Recorre las zonas públicas del paseo. La propuesta es caminar y observar, sin programar baño.",
+          "effort": "Paseo",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Fundación Pedro Cano paseo río Blanca Murcia",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/blanca/"
+            }
+          ]
+        },
+        {
+          "id": "actividad-rio",
+          "town": "Blanca",
+          "title": "Piragua o rafting en el Segura",
+          "types": [
+            "Actividades",
+            "Naturaleza"
+          ],
+          "summary": "Otra forma de conocer el río, desde el agua.",
+          "history": "El turismo activo aprovecha distintos tramos del Segura en el valle y su entorno.",
+          "look": "La ribera desde una perspectiva diferente.",
+          "visit": "Reserva con un operador autorizado y confirma tramo, caudal, edad mínima y punto de encuentro.",
+          "effort": "Actividad organizada",
+          "cost": "Reserva",
+          "season": "Según caudal y operador",
+          "mapsQuery": "Blanca Murcia",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://itrem.carm.es/es/top_ten/valle-de-ricote-y-cieza-43/"
+            }
+          ]
         }
       ]
     },
     {
-      "id": "abaran-norias",
-      "town": "Abarán",
-      "title": "Ruta de las Norias",
-      "types": [
-        "Patrimonio",
-        "Naturaleza"
-      ],
-      "summary": "Ingenios que explican cómo se riega la huerta.",
-      "history": "La Grande, Hoya de Don García, Candelón y La Ñorica muestran distintas formas de elevar agua.",
+      "id": 7,
+      "key": "abaran",
+      "title": "Abarán · norias, vistas y dulces",
+      "category": "La memoria del riego",
+      "time": "PARADA 7 · Abarán",
+      "summary": "La penúltima parada reúne las norias, el paseo de los Santos Médicos, el centro de Abarán y sus dulces tradicionales.",
+      "history": "La iglesia de San Pablo figura entre los principales edificios históricos de Abarán.",
       "look": "Los cangilones y el paso del agua desde la acequia al canal superior.",
-      "visit": "Consulta el folleto oficial y elige cuánto caminar. Respeta las instalaciones y los cultivos.",
-      "effort": "Paseo",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Noria Grande Abarán",
+      "visit": "Aparca en una zona permitida y recorre los lugares de esta parada a pie. Las visitas interiores, las actividades y las caminatas largas se preparan según las indicaciones de cada lugar. Después, continúa en coche a la siguiente localidad.",
+      "lat": 38.20305556,
+      "lon": -1.40027778,
       "sources": [
         {
           "label": "Turismo Región de Murcia",
           "url": "https://www.turismoregiondemurcia.es/es/ruta_de_las_norias/"
-        }
-      ]
-    },
-    {
-      "id": "abaran-ermita",
-      "town": "Abarán",
-      "title": "Paseo de la Ermita de los Santos Médicos",
-      "types": [
-        "Miradores",
-        "Patrimonio"
-      ],
-      "summary": "Una vista del valle desde el propio pueblo.",
-      "history": "La ermita está vinculada a los patronos de Abarán y su paseo permite contemplar el entorno.",
-      "look": "El perfil del valle y la Sierra del Oro.",
-      "visit": "Visita el paseo exterior; consulta el acceso al templo. Ten en cuenta las pendientes.",
-      "effort": "Con subida",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Ermita Santos Médicos Abarán",
-      "sources": [
+        },
         {
           "label": "Turismo Región de Murcia",
           "url": "https://www.turismoregiondemurcia.es/es/abaran/"
-        }
-      ]
-    },
-    {
-      "id": "abaran-centro",
-      "town": "Abarán",
-      "title": "Centro de Abarán y San Pablo",
-      "types": [
-        "Pueblos",
-        "Patrimonio"
-      ],
-      "summary": "Una vuelta urbana para completar las norias.",
-      "history": "La iglesia de San Pablo figura entre los principales edificios históricos de Abarán.",
-      "look": "La vida de sus calles y las vistas entre edificios.",
-      "visit": "Aparca fuera de los pasos más estrechos y continúa a pie. El interior del templo depende de su apertura.",
-      "effort": "Paseo",
-      "cost": "Exterior libre",
-      "season": "Todo el año",
-      "mapsQuery": "Iglesia San Pablo Abarán",
-      "sources": [
+        },
         {
           "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/abaran/"
+          "url": "https://www.turismoregiondemurcia.es/es/blog/?articulo=imprescindibles-gastro-del-valle-de-ricote-668&seccion=post"
+        }
+      ],
+      "places": [
+        {
+          "id": "abaran-norias",
+          "town": "Abarán",
+          "title": "Ruta de las Norias",
+          "types": [
+            "Patrimonio",
+            "Naturaleza"
+          ],
+          "summary": "Ingenios que explican cómo se riega la huerta.",
+          "history": "La Grande, Hoya de Don García, Candelón y La Ñorica muestran distintas formas de elevar agua.",
+          "look": "Los cangilones y el paso del agua desde la acequia al canal superior.",
+          "visit": "Consulta el folleto oficial y elige cuánto caminar. Respeta las instalaciones y los cultivos.",
+          "effort": "Paseo",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Noria Grande Abarán",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/ruta_de_las_norias/"
+            }
+          ]
+        },
+        {
+          "id": "abaran-ermita",
+          "town": "Abarán",
+          "title": "Paseo de la Ermita de los Santos Médicos",
+          "types": [
+            "Miradores",
+            "Patrimonio"
+          ],
+          "summary": "Una vista del valle desde el propio pueblo.",
+          "history": "La ermita está vinculada a los patronos de Abarán y su paseo permite contemplar el entorno.",
+          "look": "El perfil del valle y la Sierra del Oro.",
+          "visit": "Visita el paseo exterior; consulta el acceso al templo. Ten en cuenta las pendientes.",
+          "effort": "Con subida",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Ermita Santos Médicos Abarán",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/abaran/"
+            }
+          ]
+        },
+        {
+          "id": "abaran-centro",
+          "town": "Abarán",
+          "title": "Centro de Abarán y San Pablo",
+          "types": [
+            "Pueblos",
+            "Patrimonio"
+          ],
+          "summary": "Una vuelta urbana para completar las norias.",
+          "history": "La iglesia de San Pablo figura entre los principales edificios históricos de Abarán.",
+          "look": "La vida de sus calles y las vistas entre edificios.",
+          "visit": "Aparca fuera de los pasos más estrechos y continúa a pie. El interior del templo depende de su apertura.",
+          "effort": "Paseo",
+          "cost": "Exterior libre",
+          "season": "Todo el año",
+          "mapsQuery": "Iglesia San Pablo Abarán",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/abaran/"
+            }
+          ]
+        },
+        {
+          "id": "gastro-picardias",
+          "town": "Abarán",
+          "title": "Picardías y dulces de Abarán",
+          "types": [
+            "Gastronomía"
+          ],
+          "summary": "Un recuerdo comestible del viaje.",
+          "history": "Las picardías son caramelos con avellana; también aparecen toñas y otros dulces tradicionales.",
+          "look": "La repostería artesana local.",
+          "visit": "Pregunta por elaboraciones y alérgenos en el comercio que elijas.",
+          "effort": "Parada libre",
+          "cost": "Compra opcional",
+          "season": "Todo el año",
+          "mapsQuery": "Abarán Murcia",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/blog/?articulo=imprescindibles-gastro-del-valle-de-ricote-668&seccion=post"
+            }
+          ]
         }
       ]
     },
     {
-      "id": "cieza-centro",
-      "town": "Cieza",
-      "title": "Balcón del Muro y Museo de Siyasa",
-      "types": [
-        "Pueblos",
-        "Patrimonio",
-        "Miradores"
-      ],
-      "summary": "Una ampliación al norte: historia y vistas de la vega.",
+      "id": 8,
+      "key": "cieza",
+      "title": "Cieza · historia y paisaje de la vega",
+      "category": "Final del recorrido",
+      "time": "PARADA 8 · Cieza",
+      "summary": "Termina en Cieza con el centro y el Museo de Siyasa. Esta parada incluye el yacimiento, Almadenes y la floración, según el acceso, las reservas y la época.",
       "history": "El museo conserva reproducciones de viviendas de Siyasa; el Balcón del Muro abre la ciudad al paisaje.",
       "look": "La forma de las casas andalusíes y la huerta desde el mirador.",
-      "visit": "Consulta horarios del museo; puedes hacer el paseo exterior independientemente.",
-      "effort": "Paseo",
-      "cost": "Exterior libre; museo a consultar",
-      "season": "Todo el año",
-      "mapsQuery": "Museo de Siyasa Cieza",
+      "visit": "Aquí termina la ruta. Prepara por separado las visitas con reserva y las excursiones del entorno; la floración solo se ve en su temporada.",
+      "lat": 38.2391225,
+      "lon": -1.4189731,
       "sources": [
         {
           "label": "Turismo Región de Murcia",
           "url": "https://www.turismoregiondemurcia.es/es/cieza/"
-        }
-      ]
-    },
-    {
-      "id": "cieza-siyasa",
-      "town": "Cieza",
-      "title": "Yacimiento de Medina Siyasa",
-      "types": [
-        "Patrimonio",
-        "Actividades"
-      ],
-      "summary": "La ciudad andalusí, en su propio emplazamiento.",
-      "history": "El yacimiento permite acercarse a la organización de una población medieval.",
-      "look": "La distribución de las viviendas y su posición sobre la vega.",
-      "visit": "Prepara el acceso y la visita con turismo local; no lo confundas con el museo del centro.",
-      "effort": "Visita con desplazamiento",
-      "cost": "Consultar visita",
-      "season": "Todo el año",
-      "mapsQuery": "Yacimiento Medina Siyasa Cieza",
-      "sources": [
+        },
         {
           "label": "Turismo Región de Murcia",
           "url": "https://www.turismoregiondemurcia.es/es/ruta_cieza_arqueologia/"
-        }
-      ]
-    },
-    {
-      "id": "cieza-almadenes",
-      "town": "Cieza",
-      "title": "Cañón de Almadenes y Cueva de la Serreta",
-      "types": [
-        "Naturaleza",
-        "Patrimonio",
-        "Actividades"
-      ],
-      "summary": "Una excursión propia en el entorno Cieza–Calasparra.",
-      "history": "El cañón del Segura combina un relieve abrupto con patrimonio prehistórico en la Serreta.",
-      "look": "La relación entre los cortados y el cauce.",
-      "visit": "La cueva requiere organizar una visita autorizada. Para descensos fluviales, contrata una actividad con operador.",
-      "effort": "Actividad organizada",
-      "cost": "Reserva / condiciones a consultar",
-      "season": "Todo el año",
-      "mapsQuery": "Cueva Sima de la Serreta Cieza",
-      "sources": [
+        },
         {
           "label": "Turismo Región de Murcia",
           "url": "https://www.turismoregiondemurcia.es/es/arte_rupestre_detalle/cueva-sima-de-la-serreta-4487/"
+        }
+      ],
+      "places": [
+        {
+          "id": "cieza-centro",
+          "town": "Cieza",
+          "title": "Balcón del Muro y Museo de Siyasa",
+          "types": [
+            "Pueblos",
+            "Patrimonio",
+            "Miradores"
+          ],
+          "summary": "Una ampliación al norte: historia y vistas de la vega.",
+          "history": "El museo conserva reproducciones de viviendas de Siyasa; el Balcón del Muro abre la ciudad al paisaje.",
+          "look": "La forma de las casas andalusíes y la huerta desde el mirador.",
+          "visit": "Consulta horarios del museo; puedes hacer el paseo exterior independientemente.",
+          "effort": "Paseo",
+          "cost": "Exterior libre; museo a consultar",
+          "season": "Todo el año",
+          "mapsQuery": "Museo de Siyasa Cieza",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/cieza/"
+            }
+          ]
         },
         {
-          "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/cieza/"
-        }
-      ]
-    },
-    {
-      "id": "cieza-floracion",
-      "town": "Cieza",
-      "title": "La floración de los frutales",
-      "types": [
-        "Naturaleza",
-        "Actividades"
-      ],
-      "summary": "Un extra estacional para volver a la zona.",
-      "history": "La floración de los melocotoneros transforma las huertas de Cieza.",
-      "look": "Los cambios de color entre parcelas y variedades.",
-      "visit": "Consulta la campaña anual y su evolución. Las fechas dependen del tiempo; no es una propuesta para cualquier mes.",
-      "effort": "Paseo",
-      "cost": "Exterior libre",
-      "season": "Estacional: final de invierno / primavera",
-      "mapsQuery": "Cieza Murcia floración",
-      "sources": [
-        {
-          "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/cieza/"
-        }
-      ]
-    },
-    {
-      "id": "gastro-picardias",
-      "town": "Abarán",
-      "title": "Picardías y dulces de Abarán",
-      "types": [
-        "Gastronomía"
-      ],
-      "summary": "Un recuerdo comestible del viaje.",
-      "history": "Las picardías son caramelos con avellana; también aparecen toñas y otros dulces tradicionales.",
-      "look": "La repostería artesana local.",
-      "visit": "Pregunta por elaboraciones y alérgenos en el comercio que elijas.",
-      "effort": "Parada libre",
-      "cost": "Compra opcional",
-      "season": "Todo el año",
-      "mapsQuery": "Abarán Murcia",
-      "sources": [
-        {
-          "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/blog/?articulo=imprescindibles-gastro-del-valle-de-ricote-668&seccion=post"
-        }
-      ]
-    },
-    {
-      "id": "gastro-borrachos",
-      "town": "Ojós",
-      "title": "Bizcochos borrachos de Ojós",
-      "types": [
-        "Gastronomía"
-      ],
-      "summary": "La tradición dulce también forma parte del paisaje.",
-      "history": "Son bizcochos empapados en almíbar y vino, vinculados a la repostería del valle.",
-      "look": "Su textura y la elaboración local.",
-      "visit": "Contienen o pueden incorporar alcohol: pregunta por ingredientes y alternativas si lo necesitas.",
-      "effort": "Parada libre",
-      "cost": "Compra opcional",
-      "season": "Todo el año",
-      "mapsQuery": "Ojós Murcia",
-      "sources": [
-        {
-          "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/blog/?articulo=imprescindibles-gastro-del-valle-de-ricote-668&seccion=post"
+          "id": "cieza-siyasa",
+          "town": "Cieza",
+          "title": "Yacimiento de Medina Siyasa",
+          "types": [
+            "Patrimonio",
+            "Actividades"
+          ],
+          "summary": "La ciudad andalusí, en su propio emplazamiento.",
+          "history": "El yacimiento permite acercarse a la organización de una población medieval.",
+          "look": "La distribución de las viviendas y su posición sobre la vega.",
+          "visit": "Prepara el acceso y la visita con turismo local; no lo confundas con el museo del centro.",
+          "effort": "Visita con desplazamiento",
+          "cost": "Consultar visita",
+          "season": "Todo el año",
+          "mapsQuery": "Yacimiento Medina Siyasa Cieza",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/ruta_cieza_arqueologia/"
+            }
+          ]
         },
         {
-          "label": "Turismo Región de Murcia",
-          "url": "https://itrem.carm.es/es/top_ten/valle-de-ricote-y-cieza-43/"
-        }
-      ]
-    },
-    {
-      "id": "gastro-huerta",
-      "town": "Ricote",
-      "title": "Sabores de huerta y vino de Ricote",
-      "types": [
-        "Gastronomía"
-      ],
-      "summary": "Cítricos, almendras y vino con identidad local.",
-      "history": "Cítricos, almendras y vino local forman parte de la cultura gastronómica del valle.",
-      "look": "El vínculo de cada elaboración con los cultivos.",
-      "visit": "Consulta disponibilidad con productores locales. No se presupone una cata ni una bodega abierta.",
-      "effort": "Parada libre",
-      "cost": "Compra / actividad opcional",
-      "season": "Todo el año",
-      "mapsQuery": "Ricote Murcia",
-      "sources": [
-        {
-          "label": "Turismo Región de Murcia",
-          "url": "https://www.turismoregiondemurcia.es/es/ricote/"
+          "id": "cieza-almadenes",
+          "town": "Cieza",
+          "title": "Cañón de Almadenes y Cueva de la Serreta",
+          "types": [
+            "Naturaleza",
+            "Patrimonio",
+            "Actividades"
+          ],
+          "summary": "Una excursión propia en el entorno Cieza–Calasparra.",
+          "history": "El cañón del Segura combina un relieve abrupto con patrimonio prehistórico en la Serreta.",
+          "look": "La relación entre los cortados y el cauce.",
+          "visit": "La cueva requiere organizar una visita autorizada. Para descensos fluviales, contrata una actividad con operador.",
+          "effort": "Actividad organizada",
+          "cost": "Reserva / condiciones a consultar",
+          "season": "Todo el año",
+          "mapsQuery": "Cueva Sima de la Serreta Cieza",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/arte_rupestre_detalle/cueva-sima-de-la-serreta-4487/"
+            },
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/cieza/"
+            }
+          ]
         },
         {
-          "label": "Turismo Región de Murcia",
-          "url": "https://itrem.carm.es/es/top_ten/valle-de-ricote-y-cieza-43/"
+          "id": "cieza-floracion",
+          "town": "Cieza",
+          "title": "La floración de los frutales",
+          "types": [
+            "Naturaleza",
+            "Actividades"
+          ],
+          "summary": "Un extra estacional para volver a la zona.",
+          "history": "La floración de los melocotoneros transforma las huertas de Cieza.",
+          "look": "Los cambios de color entre parcelas y variedades.",
+          "visit": "Consulta la campaña anual y su evolución. Las fechas dependen del tiempo; no es una propuesta para cualquier mes.",
+          "effort": "Paseo",
+          "cost": "Exterior libre",
+          "season": "Estacional: final de invierno / primavera",
+          "mapsQuery": "Cieza Murcia floración",
+          "sources": [
+            {
+              "label": "Turismo Región de Murcia",
+              "url": "https://www.turismoregiondemurcia.es/es/cieza/"
+            }
+          ]
         }
       ]
+    }
+  ],
+  "route": [],
+  "highlights": [
+    {
+      "id": 1,
+      "title": "El agua abre el viaje",
+      "copy": "Archena, patrimonio y paisaje del Segura."
     },
     {
-      "id": "actividad-rio",
-      "town": "Blanca",
-      "title": "Piragua o rafting en el Segura",
-      "types": [
-        "Actividades",
-        "Naturaleza"
-      ],
-      "summary": "Otra forma de conocer el río, desde el agua.",
-      "history": "El turismo activo aprovecha distintos tramos del Segura en el valle y su entorno.",
-      "look": "La ribera desde una perspectiva diferente.",
-      "visit": "Reserva con un operador autorizado y confirma tramo, caudal, edad mínima y punto de encuentro.",
-      "effort": "Actividad organizada",
-      "cost": "Reserva",
-      "season": "Según caudal y operador",
-      "mapsQuery": "Blanca Murcia",
-      "sources": [
-        {
-          "label": "Turismo Región de Murcia",
-          "url": "https://itrem.carm.es/es/top_ten/valle-de-ricote-y-cieza-43/"
-        }
-      ]
+      "id": 5,
+      "title": "El corazón del valle",
+      "copy": "Ricote, sus calles, su huerta y sus miradores."
+    },
+    {
+      "id": 7,
+      "title": "La memoria del riego",
+      "copy": "Abarán y las norias que explican la huerta."
     }
   ]
 }

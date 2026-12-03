@@ -1,27 +1,34 @@
 'use strict';
 const $=id=>document.getElementById(id);
-let guide=null,photos={},index=0,mode='home',hasStarted=false,map=null,markers=[],mapSelected=0,userMarker=null;
-const categories=['El mar','Patrimonio marítimo','Cartagena romana','Plazas e historia','Cartagena romana','Una vida extraordinaria','Modernismo','Calles con vida','Calles con vida','Memoria de los oficios','Escultura e historia','Modernismo','Arquitectura y comercio','Patrimonio','Memoria naval'];
-const highlights=[{id:3,title:'Roma, bajo tus pies',copy:'Dos edificios de espectáculos, separados por siglos.'},{id:6,title:'Una casa. Una gran idea.',copy:'La historia de Isaac Peral comienza en este callejón.'},{id:14,title:'La ciudad que miraba al mar',copy:'Cúpulas, mármol y una plaza que se ilumina en Navidad.'}];
-function remember(value){try{localStorage.setItem('cartagena-stop',String(value));}catch{}}
-function readSavedIndex(){
-  try{
-    const value=localStorage.getItem('cartagena-stop');
-    if(value===null||value.trim()==='')return null;
-    const saved=Number(value);
-    return Number.isInteger(saved)&&saved>=0&&saved<(guide?.stops.length||15)?saved:null;
-  }catch{return null;}
-}
+const routeId=document.body.dataset.route||'cartagena';
+const homeTitle=document.title;
+const dataFile=document.body.dataset.guide||'data.json';
+const photosFile=document.body.dataset.photos||'photos.json';
+let guide=null,photos={},index=0,mode='home',map=null,markers=[],mapSelected=0,userMarker=null;
+const progress=HondoPaseo.createProgress(routeId,{
+  validate:value=>Number.isInteger(value)&&value>=0&&value<(guide?.stops.length||0),
+  legacyKey:routeId==='cartagena'?'cartagena-stop':undefined,decodeLegacy:Number
+});
+function remember(value){progress.save(value);}
+function readSavedIndex(){return progress.read();}
 function savedIndex(){return readSavedIndex()??0;}
-function restoreProgress(){
+function stopFromHash(){
   const match=location.hash.match(/^#parada-(\d+)$/);
-  if(match&&Number(match[1])>=1&&Number(match[1])<=guide.stops.length){
-    openStop(Number(match[1])-1,{scroll:false,hash:false});
-  }else if(!location.hash){
-    const saved=readSavedIndex();
-    if(saved!==null)openStop(saved,{scroll:false});
+  if(match&&Number(match[1])>=1&&Number(match[1])<=guide.stops.length)return Number(match[1])-1;
+  if(location.hash.startsWith('#plan-')){
+    const oldId=location.hash.slice(6);
+    const position=guide.stops.findIndex(stop=>stop.places?.some(place=>place.id===oldId));
+    if(position>=0)return position;
   }
+  return null;
 }
+function restoreProgress(){
+  const linked=stopFromHash();
+  if(linked!==null)openStop(linked,{scroll:false});
+  else if(!location.hash){const saved=readSavedIndex();if(saved!==null)openStop(saved,{scroll:false});}
+}
+function categoryAt(i){return guide.stops[i].category||'Descubrir';}
+function isCircular(){return guide.circular!==false;}
 function photoAt(i){return photos[String(guide.stops[i].id)]||null;}
 function imageFor(i){return photoAt(i)?.file||photoAt(0)?.file||'';}
 function simpleTitle(i){return guide.stops[i].title.split(' · ')[0];}
@@ -32,24 +39,63 @@ function closeDialogs(){document.querySelectorAll('dialog[open]').forEach(d=>d.c
 function externalLink(label,url){const a=document.createElement('a');a.textContent=label;a.href=url;a.target='_blank';a.rel='noopener';return a;}
 function renderSources(i){const target=$('stopSources');target.replaceChildren();const p=photoAt(i);if(p){const credit=document.createElement('p');credit.textContent=`Fotografía: ${p.author||'Wikimedia Commons'} · ${p.license||'consulta la fuente'}`;target.append(credit);if(p.caption){const caption=document.createElement('p');caption.textContent=p.caption;target.append(caption);}if(p.source)target.append(externalLink('Foto original y licencia',p.source));if(p.licenseUrl)target.append(externalLink(p.license||'Licencia de la foto',p.licenseUrl));if(p.adaptation){const note=document.createElement('p');note.textContent=p.adaptation;target.append(note);}}const heading=document.createElement('p');heading.textContent='Para saber más:';target.append(heading);for(const source of guide.stops[i].sources){if(/^https?:\/\//.test(source.url))target.append(externalLink(source.label?.trim()||new URL(source.url).hostname,source.url));}}
 function setHash(hash){history.replaceState(null,'',hash);}
-function openStop(i,{scroll=true,hash=true}={}){if(!guide)return;index=(i+15)%15;mode='guide';hasStarted=true;remember(index);closeDialogs();$('homeView').hidden=true;$('guideView').hidden=false;$('stepNav').hidden=false;$('guideTools').hidden=false;const s=guide.stops[index],name=cleanTitle(index);$('stepCount').textContent=`PARADA ${String(index+1).padStart(2,'0')} DE 15`;$('navCount').textContent=String(index+1).padStart(2,'0');$('progressFill').style.width=`${(index+1)/15*100}%`;$('stopTitle').textContent=name.title;$('stopSubtitle').textContent=name.subtitle;$('stopCategory').textContent=categories[index];$('stopTime').textContent=s.time;$('stopHistory').textContent=s.history;$('stopLook').textContent=s.look;$('stopVisit').textContent=s.visit;setPhoto($('stopPhoto'),index);$('photoCaption').textContent=photoAt(index)?.caption||name.title;const next=guide.stops[(index+1)%15];$('nextStopName').textContent=`${String(next.id).padStart(2,'0')}. ${next.title}`;$('walkingLink').href=`https://www.google.com/maps/dir/?api=1&destination=${next.lat},${next.lon}&travelmode=walking`;renderSources(index);$('guideView').querySelector('details').open=false;document.title=`${name.title} · Cartagena a pie`;if(hash)setHash(`#parada-${index+1}`);if(scroll)window.scrollTo({top:0,behavior:'instant'});}
+function renderPlaces(stop){
+  const target=$('stopPlaces');target.replaceChildren();target.hidden=!stop.places?.length;
+  if(target.hidden)return;
+  const heading=document.createElement('h2');heading.textContent='En esta parada';target.append(heading);
+  for(const place of stop.places){
+    const section=document.createElement('section');section.className='place-detail';
+    const title=document.createElement('h3');title.textContent=place.title;
+    const summary=document.createElement('p');summary.className='place-summary';summary.textContent=place.summary;
+    const history=document.createElement('p');history.textContent=place.history;
+    const tags=document.createElement('p');tags.className='place-meta';tags.textContent=[place.effort,place.cost,place.season].join(' · ');
+    const look=document.createElement('p'),lookLabel=document.createElement('strong');lookLabel.textContent='Fíjate en… ';look.append(lookLabel,place.look);
+    const visit=document.createElement('p');visit.textContent=place.visit;
+    const directions=externalLink('Ver este lugar en Google Maps',`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.mapsQuery)}`);directions.className='text-button';
+    section.append(title,summary,history,tags,look,visit,directions);target.append(section);
+  }
+}
+function openStop(i,{scroll=true,hash=true}={}){
+  if(!guide)return;
+  const total=guide.stops.length;
+  index=isCircular()?(i+total)%total:Math.max(0,Math.min(i,total-1));
+  mode='guide';remember(index);closeDialogs();
+  $('homeView').hidden=true;$('guideView').hidden=false;$('stepNav').hidden=false;$('guideTools').hidden=false;
+  const stop=guide.stops[index],name=cleanTitle(index);
+  $('stepCount').textContent=`PARADA ${String(index+1).padStart(2,'0')} DE ${total}`;
+  $('navCount').textContent=String(index+1).padStart(2,'0');
+  $('progressFill').style.width=`${(index+1)/total*100}%`;
+  $('stopTitle').textContent=name.title;$('stopSubtitle').textContent=name.subtitle;
+  $('stopCategory').textContent=categoryAt(index);$('stopTime').textContent=stop.time||'';
+  $('stopHistory').textContent=stop.history;$('stopLook').textContent=stop.look;$('stopVisit').textContent=stop.visit;
+  setPhoto($('stopPhoto'),index);$('photoCaption').textContent=photoAt(index)?.caption||name.title;
+  const next=guide.stops[(index+1)%total];
+  const finished=!isCircular()&&index===total-1;
+  $('prevButton').disabled=!isCircular()&&index===0;$('nextButton').disabled=finished;
+  $('walkingLink').hidden=finished;
+  $('nextStopName').textContent=`${String(next.id).padStart(2,'0')}. ${next.title}`;
+  $('walkingLink').href=`https://www.google.com/maps/dir/?api=1&destination=${next.lat},${next.lon}&travelmode=${guide.travelMode||'walking'}`;
+  renderPlaces(stop);renderSources(index);$('guideView').querySelector('details').open=false;
+  document.title=`${name.title} · ${guide.title}`;
+  if(hash)setHash(`#parada-${index+1}`);
+  if(scroll)window.scrollTo({top:0,behavior:'instant'});
+}
 function updateStartButton(){
   const saved=readSavedIndex();
-  $('startButton').textContent=hasStarted?'Continuar el paseo':'Iniciar paseo';
-  $('startButton').title=saved!==null?`${hasStarted?'Continuar':'Iniciar'} por ${simpleTitle(saved)}`:'';
+  progress.updateButton($('startButton'),saved!==null?simpleTitle(saved):'');
 }
-function showHome(){closeDialogs();mode='home';$('homeView').hidden=false;$('guideView').hidden=true;$('stepNav').hidden=true;$('guideTools').hidden=true;updateStartButton();document.title='Cartagena a pie · Quince historias junto al mar';setHash('#inicio');window.scrollTo({top:0,behavior:'instant'});}
-function renderList(){const term=$('stopSearch').value.toLocaleLowerCase('es');const root=$('stopList');root.replaceChildren();guide.stops.forEach((s,i)=>{if(!s.title.toLocaleLowerCase('es').includes(term))return;const b=document.createElement('button');b.className='list-stop'+(mode==='guide'&&i===index?' selected':'');const n=document.createElement('span');n.className='number';n.textContent=String(i+1).padStart(2,'0');const img=document.createElement('img');img.loading='lazy';setPhoto(img,i);const text=document.createElement('span'),title=document.createElement('b'),sub=document.createElement('small');title.textContent=simpleTitle(i);sub.textContent=categories[i];text.append(title,sub);b.append(n,img,text);b.onclick=()=>openStop(i);root.append(b);});if(!root.children.length){const p=document.createElement('p');p.className='empty-list';p.textContent='No hay paradas con ese nombre.';root.append(p);}}
+function showHome(){closeDialogs();mode='home';$('homeView').hidden=false;$('guideView').hidden=true;$('stepNav').hidden=true;$('guideTools').hidden=true;updateStartButton();document.title=homeTitle;setHash('#inicio');window.scrollTo({top:0,behavior:'instant'});}
+function renderList(){const term=$('stopSearch').value.toLocaleLowerCase('es');const root=$('stopList');root.replaceChildren();guide.stops.forEach((s,i)=>{if(!s.title.toLocaleLowerCase('es').includes(term))return;const b=document.createElement('button');b.className='list-stop'+(mode==='guide'&&i===index?' selected':'');const n=document.createElement('span');n.className='number';n.textContent=String(i+1).padStart(2,'0');const img=document.createElement('img');img.loading='lazy';setPhoto(img,i);const text=document.createElement('span'),title=document.createElement('b'),sub=document.createElement('small');title.textContent=simpleTitle(i);sub.textContent=categoryAt(i);text.append(title,sub);b.append(n,img,text);b.onclick=()=>openStop(i);root.append(b);});if(!root.children.length){const p=document.createElement('p');p.className='empty-list';p.textContent='No hay paradas con ese nombre.';root.append(p);}}
 function openList(){if(!guide)return;$('stopSearch').value='';renderList();$('listDialog').showModal();}
-function selectMap(i){mapSelected=i;$('mapStopCount').textContent=`PARADA ${String(i+1).padStart(2,'0')} DE 15`;$('mapStopTitle').textContent=guide.stops[i].title;markers.forEach((m,j)=>{const e=m.getElement()?.querySelector('.route-pin');if(e)e.classList.toggle('active',i===j);});}
-function openMap(selected=mode==='guide'?index:0){if(!guide)return;$('mapDialog').showModal();selectMap(selected);if(!window.L){$('map').textContent='El mapa no se ha podido cargar. Puedes seguir la ruta con las fichas y los enlaces para caminar.';return;}if(!map){map=L.map('map',{zoomControl:true,scrollWheelZoom:true}).setView([37.6014,-.9847],16);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(map);L.polyline(guide.route,{color:'#166bb3',weight:5,opacity:.9}).addTo(map);guide.stops.forEach((s,i)=>{const icon=L.divIcon({className:'marker-holder',html:`<span class="route-pin${i===selected?' active':''}">${i+1}</span>`,iconSize:[29,29],iconAnchor:[14,14]});const m=L.marker([s.lat,s.lon],{icon,title:`${i+1}. ${s.title}`,keyboard:true}).addTo(map);m.bindTooltip(s.title,{direction:'top',offset:[0,-13]});m.on('click',()=>selectMap(i));markers.push(m);});}setTimeout(()=>{map.invalidateSize();if(mode==='guide'){const s=guide.stops[selected];map.setView([s.lat,s.lon],17);}else fitMap();},80);}
-function fitMap(){if(map)map.fitBounds(L.latLngBounds(guide.route),{padding:[24,24]});}
-function locate(){if(!navigator.geolocation){$('mapMessage').textContent='Este navegador no permite consultar la ubicación.';return;}$('locateButton').disabled=true;$('mapMessage').textContent='Buscando tu ubicación…';navigator.geolocation.getCurrentPosition(p=>{$('locateButton').disabled=false;const point=[p.coords.latitude,p.coords.longitude];if(userMarker)userMarker.remove();userMarker=L.circleMarker(point,{radius:8,color:'white',weight:3,fillColor:'#147dc0',fillOpacity:1}).addTo(map);if(Math.abs(point[0]-37.601)>0.1||Math.abs(point[1]+.985)>0.1){$('mapMessage').textContent='Tu ubicación está lejos de Cartagena. El mapa sigue mostrando el recorrido.';}else{map.setView(point,17);$('mapMessage').textContent='Ubicación aproximada. Sigue las calles y la señalización local.';}},()=>{$('locateButton').disabled=false;$('mapMessage').textContent='No se ha podido obtener tu ubicación. Puedes usar el mapa sin compartirla.';},{enableHighAccuracy:true,timeout:12000,maximumAge:60000});}
-function buildHome(){setPhoto($('heroPhoto'),0);const h=$('highlights');highlights.forEach(item=>{const b=document.createElement('button');b.className='highlight';const img=document.createElement('img');img.className='highlight-image';img.loading='lazy';setPhoto(img,item.id-1);const tag=document.createElement('span');tag.className='eyebrow';tag.textContent=categories[item.id-1];const title=document.createElement('h3');title.textContent=item.title;const copy=document.createElement('p');copy.textContent=item.copy;b.append(img,tag,title,copy);b.onclick=()=>openStop(item.id-1);h.append(b);});updateStartButton();}
+function selectMap(i){mapSelected=i;$('mapStopCount').textContent=`PARADA ${String(i+1).padStart(2,'0')} DE ${guide.stops.length}`;$('mapStopTitle').textContent=guide.stops[i].title;markers.forEach((m,j)=>{const e=m.getElement()?.querySelector('.route-pin');if(e)e.classList.toggle('active',i===j);});}
+function openMap(selected=mode==='guide'?index:0){if(!guide)return;$('mapDialog').showModal();selectMap(selected);if(!window.L){$('map').textContent='El mapa no se ha podido cargar. Puedes seguir la ruta con las fichas y los enlaces de Google Maps.';return;}if(!map){map=L.map('map',{zoomControl:true,scrollWheelZoom:true});L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(map);if(guide.route?.length)L.polyline(guide.route,{color:'#166bb3',weight:5,opacity:.9}).addTo(map);guide.stops.forEach((s,i)=>{const icon=L.divIcon({className:'marker-holder',html:`<span class="route-pin${i===selected?' active':''}">${i+1}</span>`,iconSize:[29,29],iconAnchor:[14,14]});const m=L.marker([s.lat,s.lon],{icon,title:`${i+1}. ${s.title}`,keyboard:true}).addTo(map);m.bindTooltip(s.title,{direction:'top',offset:[0,-13]});m.on('click',()=>selectMap(i));markers.push(m);});}setTimeout(()=>{map.invalidateSize();if(mode==='guide'){const s=guide.stops[selected];map.setView([s.lat,s.lon],17);}else fitMap();},80);}
+function fitMap(){if(map)map.fitBounds(L.latLngBounds(guide.route?.length?guide.route:guide.stops.map(stop=>[stop.lat,stop.lon])),{padding:[24,24]});}
+function locate(){if(!navigator.geolocation){$('mapMessage').textContent='Este navegador no permite consultar la ubicación.';return;}$('locateButton').disabled=true;$('mapMessage').textContent='Buscando tu ubicación…';navigator.geolocation.getCurrentPosition(p=>{$('locateButton').disabled=false;const point=[p.coords.latitude,p.coords.longitude];if(userMarker)userMarker.remove();userMarker=L.circleMarker(point,{radius:8,color:'white',weight:3,fillColor:'#147dc0',fillOpacity:1}).addTo(map);if(!L.latLngBounds(guide.stops.map(stop=>[stop.lat,stop.lon])).pad(0.5).contains(point)){$('mapMessage').textContent='Tu ubicación está lejos de esta ruta. El mapa sigue mostrando el recorrido.';}else{map.setView(point,17);$('mapMessage').textContent='Ubicación aproximada. Sigue las calles y la señalización local.';}},()=>{$('locateButton').disabled=false;$('mapMessage').textContent='No se ha podido obtener tu ubicación. Puedes usar el mapa sin compartirla.';},{enableHighAccuracy:true,timeout:12000,maximumAge:60000});}
+function buildHome(){setPhoto($('heroPhoto'),0);const h=$('highlights');(guide.highlights||[]).forEach(item=>{const b=document.createElement('button');b.className='highlight';const img=document.createElement('img');img.className='highlight-image';img.loading='lazy';setPhoto(img,item.id-1);const tag=document.createElement('span');tag.className='eyebrow';tag.textContent=categoryAt(item.id-1);const title=document.createElement('h3');title.textContent=item.title;const copy=document.createElement('p');copy.textContent=item.copy;b.append(img,tag,title,copy);b.onclick=()=>openStop(item.id-1);h.append(b);});updateStartButton();}
 function buildCredits(){const root=$('creditsList');root.replaceChildren();guide.stops.forEach((s,i)=>{const p=photoAt(i);if(!p)return;const d=document.createElement('div');d.className='credits-item';const h=document.createElement('h3');h.textContent=`${String(i+1).padStart(2,'0')}. ${simpleTitle(i)}`;const c=document.createElement('p');c.textContent=`${p.title||p.caption||simpleTitle(i)} · ${p.author||'Wikimedia Commons'} · ${p.license||'Consulta la fuente'}`;d.append(h,c);if(p.caption){const c2=document.createElement('p');c2.textContent=p.caption;d.append(c2);}if(p.source)d.append(externalLink('Ver fotografía original y licencia',p.source));if(p.licenseUrl)d.append(externalLink(p.license||'Licencia',p.licenseUrl));if(p.adaptation){const note=document.createElement('p');note.textContent=p.adaptation;d.append(note);}root.append(d);});}
-async function start(){try{const [a,b]=await Promise.all([fetch('data.json'),fetch('photos.json')]);if(!a.ok||!b.ok)throw Error('Missing data');guide=await a.json();let photoData=await b.json();if(Array.isArray(photoData))for(const p of photoData)photos[String(p.id)]=p;else photos=photoData;buildHome();buildCredits();restoreProgress();}catch(e){$('loadingError').hidden=false;console.error(e);}}
+async function start(){try{const [a,b]=await Promise.all([fetch(dataFile),fetch(photosFile)]);if(!a.ok||!b.ok)throw Error('Missing data');guide=await a.json();let photoData=await b.json();if(Array.isArray(photoData))for(const p of photoData)photos[String(p.id)]=p;else photos=photoData;buildHome();buildCredits();restoreProgress();}catch(e){$('loadingError').hidden=false;console.error(e);}}
 document.querySelectorAll('[data-open-stops]').forEach(button=>button.onclick=openList);
 document.querySelectorAll('[data-open-map]').forEach(button=>button.onclick=()=>openMap());
-document.addEventListener('hondopaseo:home',showHome);$('listButton').onclick=openList;$('allStopsButton').onclick=openList;$('counterButton').onclick=openList;$('stopSearch').oninput=renderList;$('mapButton').onclick=()=>openMap();$('homeMapButton').onclick=()=>openMap(0);$('stopMapButton').onclick=()=>openMap(index);$('startButton').onclick=()=>openStop(savedIndex());$('prevButton').onclick=()=>openStop(index-1);$('nextButton').onclick=()=>openStop(index+1);$('mapReadButton').onclick=()=>openStop(mapSelected);$('fitMapButton').onclick=fitMap;$('locateButton').onclick=locate;$('creditsButton').onclick=()=>$('creditsDialog').showModal();document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d&&e.clientX>=0){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}}));window.addEventListener('hashchange',()=>{const m=location.hash.match(/^#parada-(\d+)$/);if(m&&Number(m[1])>=1&&Number(m[1])<=15)openStop(Number(m[1])-1,{hash:false});else if(location.hash==='#inicio')showHome();});
+document.addEventListener('hondopaseo:home',showHome);$('listButton').onclick=openList;$('allStopsButton').onclick=openList;$('counterButton').onclick=openList;$('stopSearch').oninput=renderList;$('mapButton').onclick=()=>openMap();$('homeMapButton').onclick=()=>openMap(0);$('stopMapButton').onclick=()=>openMap(index);$('startButton').onclick=()=>openStop(savedIndex());$('prevButton').onclick=()=>openStop(index-1);$('nextButton').onclick=()=>openStop(index+1);$('mapReadButton').onclick=()=>openStop(mapSelected);$('fitMapButton').onclick=fitMap;$('locateButton').onclick=locate;$('creditsButton').onclick=()=>$('creditsDialog').showModal();document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d&&e.clientX>=0){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}}));window.addEventListener('hashchange',()=>{if(!guide)return;const linked=stopFromHash();if(linked!==null)openStop(linked,{hash:false});else if(location.hash==='#inicio')showHome();});
 start();
 if('serviceWorker'in navigator)window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{$('offlineStatus').textContent='Las fotos y las historias quedan guardadas para abrir esta guía sin conexión. El mapa de calles necesita internet.';}).catch(()=>{});});
