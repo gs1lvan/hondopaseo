@@ -35,6 +35,26 @@ function simpleTitle(i){return guide.stops[i].title.split(' · ')[0];}
 function cleanTitle(i){const a=guide.stops[i].title.split(' · ');return {title:a[0],subtitle:a.slice(1).join(' · ')};}
 function setPhoto(img,i){img.src=imageFor(i);img.alt=photoAt(i)?.caption||simpleTitle(i);img.onerror=()=>{img.onerror=null;if(i!==0&&imageFor(0))img.src=imageFor(0);};}
 function showToast(message){$('toast').textContent=message;$('toast').hidden=false;clearTimeout(showToast.timer);showToast.timer=setTimeout(()=>$('toast').hidden=true,3500);}
+function copyWithSelection(text){
+  const field=document.createElement('textarea');
+  field.value=text;field.readOnly=true;field.tabIndex=-1;
+  field.style.cssText='position:fixed;top:0;left:-9999px;font-size:16px;';
+  const focused=document.activeElement,selection=window.getSelection();
+  const ranges=selection?Array.from({length:selection.rangeCount},(_,i)=>selection.getRangeAt(i).cloneRange()):[];
+  document.body.append(field);
+  try{field.focus({preventScroll:true});field.select();field.setSelectionRange(0,text.length);return document.execCommand('copy');}
+  finally{field.remove();focused?.focus({preventScroll:true});if(selection){selection.removeAllRanges();ranges.forEach(range=>selection.addRange(range));}}
+}
+async function copyStopName(){
+  if(!guide)return;
+  const name=simpleTitle(index);
+  try{
+    let copied=false;
+    if(navigator.clipboard?.writeText){try{await navigator.clipboard.writeText(name);copied=true;}catch{}}
+    if(!copied)copied=copyWithSelection(name);
+    showToast(copied?'Nombre copiado':'No se ha podido copiar. Mantén pulsado el nombre para seleccionarlo.');
+  }catch{showToast('No se ha podido copiar. Mantén pulsado el nombre para seleccionarlo.');}
+}
 function closeDialogs(){document.querySelectorAll('dialog[open]').forEach(d=>d.close());}
 function externalLink(label,url){const a=document.createElement('a');a.textContent=label;a.href=url;a.target='_blank';a.rel='noopener';return a;}
 function renderSources(i){const target=$('stopSources');target.replaceChildren();const p=photoAt(i);if(p){const credit=document.createElement('p');credit.textContent=`Fotografía: ${p.author||'Wikimedia Commons'} · ${p.license||'consulta la fuente'}`;target.append(credit);if(p.caption){const caption=document.createElement('p');caption.textContent=p.caption;target.append(caption);}if(p.source)target.append(externalLink('Foto original y licencia',p.source));if(p.licenseUrl)target.append(externalLink(p.license||'Licencia de la foto',p.licenseUrl));if(p.adaptation){const note=document.createElement('p');note.textContent=p.adaptation;target.append(note);}}const heading=document.createElement('p');heading.textContent='Para saber más:';target.append(heading);for(const source of guide.stops[i].sources){if(/^https?:\/\//.test(source.url))target.append(externalLink(source.label?.trim()||new URL(source.url).hostname,source.url));}}
@@ -96,6 +116,7 @@ function buildCredits(){const root=$('creditsList');root.replaceChildren();guide
 async function start(){try{const [a,b]=await Promise.all([fetch(dataFile),fetch(photosFile)]);if(!a.ok||!b.ok)throw Error('Missing data');guide=await a.json();let photoData=await b.json();if(Array.isArray(photoData))for(const p of photoData)photos[String(p.id)]=p;else photos=photoData;buildHome();buildCredits();restoreProgress();}catch(e){$('loadingError').hidden=false;console.error(e);}}
 document.querySelectorAll('[data-open-stops]').forEach(button=>button.onclick=openList);
 document.querySelectorAll('[data-open-map]').forEach(button=>button.onclick=()=>openMap());
+$('copyStopName').onclick=copyStopName;
 document.addEventListener('hondopaseo:home',showHome);$('listButton').onclick=openList;$('allStopsButton').onclick=openList;$('counterButton').onclick=openList;$('stopSearch').oninput=renderList;$('mapButton').onclick=()=>openMap();$('homeMapButton').onclick=()=>openMap(0);$('stopMapButton').onclick=()=>openMap(index);$('startButton').onclick=()=>openStop(savedIndex());$('prevButton').onclick=()=>openStop(index-1);$('nextButton').onclick=()=>openStop(index+1);$('mapReadButton').onclick=()=>openStop(mapSelected);$('fitMapButton').onclick=fitMap;$('locateButton').onclick=locate;$('creditsButton').onclick=()=>$('creditsDialog').showModal();document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d&&e.clientX>=0){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}}));window.addEventListener('hashchange',()=>{if(!guide)return;const linked=stopFromHash();if(linked!==null)openStop(linked,{hash:false});else if(location.hash==='#inicio')showHome();});
 start();
 if('serviceWorker'in navigator)window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{$('offlineStatus').textContent='Las fotos y las historias quedan guardadas para abrir esta guía sin conexión. El mapa de calles necesita internet.';}).catch(()=>{});});

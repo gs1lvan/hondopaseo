@@ -20,6 +20,12 @@
 @media(max-width:350px){.hero-route-button{font-size:16px;padding:13px 10px;gap:8px}.hero-route-button svg{width:21px;height:21px}}
 
 /* Lugares incluidos en una parada de una ruta con varias localidades. */
+.stop-title-row{display:flex;align-items:flex-start;gap:12px}
+.stop-title-row h1{flex:1;min-width:0;overflow-wrap:anywhere}
+.copy-stop-name{display:inline-flex;align-items:center;justify-content:center;flex:0 0 44px;width:44px;height:44px;margin-top:4px;padding:10px;border:1px solid var(--line);border-radius:8px;color:var(--blue);background:var(--pale)}
+.copy-stop-name svg{width:24px;height:24px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.copy-stop-name:hover{background:#e2eef7}
+.copy-stop-name:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .stop-places{margin:34px 0}
 .stop-places>h2{font-size:24px;margin:0 0 20px}
 .place-detail{padding:24px 0;border-top:1px solid var(--line)}

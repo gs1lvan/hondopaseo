@@ -60,6 +60,7 @@ Cartagena es el modelo de todas las rutas: recorridos definidos con paradas nume
 
 Estos ajustes son generales de HondoPaseo y también deben usarse al añadir nuevas rutas:
 
+- Icono de copiar junto al nombre de cada parada, con confirmación «Nombre copiado». Copia el nombre sin el subtítulo para pegarlo en Google u otra aplicación.
 - Menú HP mediante `menu.js`, con Rutas guardadas y las ideas de ejemplo.
 - Accesos destacados **Paradas** y **Mapa** inmediatamente después de las etiquetas informativas de la portada, con las clases compartidas `hero-route-actions` y `hero-route-button`.
 - Botón **Iniciar paseo** al abrir la aplicación; **Continuar el paseo** después de visitar una parada en esa sesión.
