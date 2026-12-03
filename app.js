@@ -95,7 +95,7 @@ function openStop(i,{scroll=true,hash=true}={}){
   mode='guide';remember(index);closeDialogs();
   $('homeView').hidden=true;$('guideView').hidden=false;$('stepNav').hidden=false;$('guideTools').hidden=false;
   const stop=guide.stops[index],name=cleanTitle(index);
-  $('stepCount').textContent=`PARADA ${String(index+1).padStart(2,'0')} DE ${total}`;
+  $('photoStepNumber').textContent=String(index+1);$('photoStepTotal').textContent=String(total);
   $('navCount').textContent=String(index+1).padStart(2,'0');
   $('progressFill').style.width=`${(index+1)/total*100}%`;
   $('stopTitle').textContent=name.title;$('stopSubtitle').textContent=name.subtitle;
