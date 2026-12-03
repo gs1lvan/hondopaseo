@@ -35,3 +35,6 @@
 .place-detail .place-meta{font-size:14px;color:var(--muted);background:var(--pale);padding:10px 12px;border-radius:8px}
 .place-detail .text-button{display:inline-block;font-size:15px}
 .step-nav button:disabled{opacity:.4;cursor:default}
+
+/* Distancia del recorrido a pie bajo el título del mapa. */
+.map-header .map-distance{font-size:16px;font-weight:650;line-height:1.4;color:var(--blue);margin:8px 0 0}
