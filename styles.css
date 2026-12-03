@@ -46,11 +46,14 @@
 #main{overflow-x:clip;background:#000}
 #homeView,#guideView{background:var(--white)}
 .hero,.stop-figure{background:#000}
-.hero-photo,#stopPhoto{opacity:1;transition:opacity 180ms ease-out}
+.hero-photo{opacity:1;transition:opacity 180ms ease-out}
+#stopPhoto{position:relative;z-index:1;opacity:1}
+.stop-figure .stop-photo-previous{position:absolute;inset:0;z-index:0;opacity:1;pointer-events:none}
+.stop-figure figcaption{z-index:2}
 .hero-photo[data-photo-loading="true"],#stopPhoto[data-photo-loading="true"]{opacity:0}
 
 /* Contador compacto sobre la fotografía de cada parada. */
-.stop-progress-badge{position:absolute;top:16px;left:16px;z-index:2;display:inline-flex;align-items:center;max-width:calc(100% - 32px);padding:10px 14px;border:1px solid #ffffffb3;border-radius:12px;background:var(--ink);color:#fff;box-shadow:0 3px 14px #0005;pointer-events:none}
+.stop-progress-badge{position:absolute;top:16px;left:16px;z-index:3;display:inline-flex;align-items:center;max-width:calc(100% - 32px);padding:10px 14px;border:1px solid #ffffffb3;border-radius:12px;background:var(--ink);color:#fff;box-shadow:0 3px 14px #0005;pointer-events:none}
 
 .stop-progress-count{display:flex;align-items:baseline;gap:6px;margin:0;font-size:19px;font-weight:650;line-height:1.1;font-variant-numeric:tabular-nums}
 .stop-progress-count strong{font-size:32px;font-weight:800}

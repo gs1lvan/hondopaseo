@@ -104,7 +104,7 @@
       const button = direction === 1 ? next : previous;
       if (!button || button.disabled) return;
       button.click();
-      slideIn(surface, direction);
+      slideIn(surface.querySelector('.stop-body') || surface, direction);
     });
   }
   restoreArrival();
