@@ -41,3 +41,6 @@
 .brand-route-distance{display:block;font:650 12px/1.3 var(--sans);color:var(--blue);letter-spacing:normal;margin-top:5px}
 .stop-body>.route-distance{margin:0 0 16px}
 .list-dialog .dialog-header,.credits-dialog .dialog-header{position:sticky;top:0;z-index:1;background:var(--white);border-bottom:1px solid var(--line)}
+
+/* Evita el desplazamiento horizontal durante las transiciones de las vistas. */
+#main{overflow-x:clip}
