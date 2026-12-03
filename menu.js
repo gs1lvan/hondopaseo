@@ -63,6 +63,7 @@
     closeMenu();
     document.dispatchEvent(new Event('hondopaseo:home'));
   }
+  document.getElementById('hpHomeButton')?.addEventListener('click', routeHome);
   document.getElementById('hpRouteHome').addEventListener('click', routeHome);
   current.addEventListener('click', routeHome);
   document.addEventListener('pointerdown', event => { if (!shell.contains(event.target)) closeMenu(); });
