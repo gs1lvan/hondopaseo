@@ -67,7 +67,7 @@
 @media(max-width:350px){.stop-progress-badge{top:12px;left:12px;padding:9px 12px}.stop-progress-count strong{font-size:28px}.stop-progress-count{font-size:17px}}
 
 /* Esquema de posición en la esquina opuesta al contador; acompaña al fundido. */
-.route-position{position:absolute;top:16px;right:16px;z-index:3;width:112px;height:96px;pointer-events:none;color:var(--blue);background:var(--hp-surface,var(--white));background:color-mix(in srgb,var(--hp-surface,var(--white)) 65%,transparent);border:1px solid var(--line);border-radius:var(--hp-radius,12px);box-shadow:0 2px 10px #0001}
+.route-position{position:absolute;top:16px;right:16px;z-index:3;width:112px;height:96px;padding:0;cursor:pointer;color:var(--blue);background:var(--hp-surface,var(--white));background:color-mix(in srgb,var(--hp-surface,var(--white)) 65%,transparent);border:1px solid var(--line);border-radius:var(--hp-radius,12px);box-shadow:0 2px 10px #0001}
 .route-position svg{display:block;width:100%;height:100%;overflow:visible}
 .route-position-line{fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;opacity:.4}
 .route-position-dot{fill:var(--hp-surface,var(--white));stroke:currentColor;stroke-width:1.2}

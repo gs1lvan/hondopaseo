@@ -85,7 +85,7 @@ function updateRoutePosition(){
   });
   const dot=routePositionDots[index];
   routePositionMarker.setAttribute('transform',`translate(${dot.getAttribute('cx')} ${dot.getAttribute('cy')})`);
-  $('routePosition').setAttribute('aria-label',`Posición en el recorrido: ${simpleTitle(index)}, parada ${index+1} de ${guide.stops.length}`);
+  $('routePosition').setAttribute('aria-label',`Abrir mapa: ${simpleTitle(index)}, parada ${index+1} de ${guide.stops.length}`);
 }
 const photoTransitions=new WeakMap();
 function setTransitionPhoto(img,i){
@@ -296,6 +296,7 @@ async function start(){try{const [a,b]=await Promise.all([fetch(dataFile),fetch(
 document.querySelectorAll('[data-open-stops]').forEach(button=>button.onclick=openList);
 document.querySelectorAll('[data-open-map]').forEach(button=>button.onclick=()=>openMap());
 $('copyStopName').onclick=copyStopName;
+$('routePosition').onclick=()=>openMap();
 document.addEventListener('hondopaseo:home',showHome);$('listButton').onclick=openList;$('allStopsButton').onclick=openList;$('counterButton').onclick=openList;$('mapButton').onclick=()=>openMap();$('homeMapButton').onclick=()=>openMap(0);$('startButton').onclick=()=>openStop(savedIndex());$('prevButton').onclick=()=>moveStop(-1);$('nextButton').onclick=()=>moveStop(1);$('mapReadButton').onclick=()=>openStop(mapSelected);$('fitMapButton').onclick=fitMap;$('locateButton').onclick=locate;$('creditsButton').onclick=()=>$('creditsDialog').showModal();document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d&&e.clientX>=0){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}}));window.addEventListener('hashchange',()=>{if(!guide)return;const linked=stopFromHash();if(linked!==null)openStop(linked,{hash:false});else if(location.hash==='#inicio')showHome();});
 window.addEventListener('pageshow',event=>{if(event.persisted&&guide)resetRoute();});
 document.addEventListener('click',rememberRoutePhoto);
