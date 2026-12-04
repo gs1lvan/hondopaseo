@@ -75,3 +75,7 @@
   font-display: swap;
   src: url(font-10.woff) format('woff');
 }
+
+@font-face {font-family:'HP Essential';font-style:normal;font-weight:100 900;font-display:swap;src:url(essential.woff) format('woff');}
+@font-face {font-family:'HP Heritage';font-style:normal;font-weight:300 700;font-display:swap;src:url(heritage.woff) format('woff');}
+@font-face {font-family:'HP Reading';font-style:normal;font-weight:200 900;font-display:swap;src:url(reading.woff) format('woff');}

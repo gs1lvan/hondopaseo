@@ -30,6 +30,7 @@
     <button class="hp-menu-item hp-example" data-hp-idea="Aquí podrías elegir el tamaño del texto, el aspecto de la guía y otras preferencias." aria-expanded="false" aria-controls="hpIdeaNote"><span class="hp-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/><circle cx="8" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></svg></span><span class="hp-menu-label"><strong>Ajustes</strong><small>La guía a tu gusto</small></span><span class="hp-example-badge">Ejemplo</span></button>
     <div id="hpIdeaNote" class="hp-idea-note" role="status" hidden></div>`;
   shell.append(dropdown);
+  document.dispatchEvent(new Event('hondopaseo:menu-ready'));
   const savedToggle = document.getElementById('hpSavedToggle');
   const savedRoutes = document.getElementById('hpSavedRoutes');
   const ideaNote = document.getElementById('hpIdeaNote');

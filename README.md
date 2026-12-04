@@ -95,8 +95,14 @@ Las fotos históricas y las imágenes de contexto están identificadas en sus pi
 
 ## Apariencia
 
-El menú HondoPaseo incluye **Apariencia**, con el diseño original y doce propuestas: Cuaderno de escapadas, Sobremesa, Entre pinos, Noche en ruta, Diario de viaje, Guía de bolsillo, Ventana al paisaje, Mapa de recuerdos, Cartel de pueblo, Kilómetro cero, Fanzine viajero y Sello de aventura.
+El menú HondoPaseo incluye **Apariencia**, con tres estilos completos:
+
+- **Esencial:** sans serif ligera, títulos grandes y finos, contrastes suaves, iconos sintéticos y fotos limpias.
+- **Cuaderno prestado:** papel, fotografías pegadas, títulos manuscritos, iconos dibujados y anotaciones cercanas. No inventa experiencias de visitantes: adapta los rótulos, conservando los datos y recomendaciones de las fuentes.
+- **Patrimonio:** diseño institucional limpio, grandes espacios en blanco, títulos serif finos en azul oscuro y cuerpo serif casi negro. Sustituye por completo cualquier propuesta anterior con dorados, marcos o adornos barrocos.
 
 Cada tarjeta contiene una miniatura del estilo, un selector **Claro / Oscuro** y **Aplicar estilo**. Cambiar la versión de una tarjeta permite previsualizarla sin aplicar otro diseño; si es el estilo actual, el cambio es inmediato. Se recuerda la versión de cada diseño y la selección en este navegador, también al cambiar de ruta. Las preferencias de apariencia no guardan el progreso del paseo.
 
-`appearance.js` restaura la elección antes de mostrar la página y comparte el catálogo, las paletas y las familias de iconos. `appearance.css` define composiciones, controles, miniaturas y superficies claras/oscuras; se conservan los mismos contenidos y acciones. Las tipografías se alojan en `assets/fonts/`, con sus licencias OFL, y se incluyen en la caché sin conexión y en la exportación autónoma. La cartografía mantiene sus colores originales para conservar la legibilidad geográfica.
+Los estilos afectan a portadas, fotografías, fichas, comentarios, menús, listas, créditos, controles, miniaturas y marcadores y líneas del mapa. La cartografía conserva sus colores originales. Los estilos anteriores migran a Esencial o Cuaderno prestado, manteniendo el modo elegido cuando existe; el catálogo solo muestra los tres estilos definitivos.
+
+`appearance.js` restaura la elección antes de mostrar la página y comparte el catálogo, las paletas, los rótulos y las familias de iconos. `appearance.css` define las composiciones, controles y superficies de cada diseño. Las fuentes DM Sans, Cormorant Garamond, Source Serif 4 y Patrick Hand se alojan en `assets/fonts/`, con sus licencias OFL. Incluidas en la caché y en la exportación autónoma, permiten usar los estilos sin conexión tras la primera carga.

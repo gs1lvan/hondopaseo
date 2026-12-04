@@ -12,6 +12,7 @@ window.HondoPaseo = Object.freeze({
       },
       reset() { current = null; started = false; },
       updateButton(button, place = '') {
+        button.dataset.hpStarted = String(started);
         button.textContent = started ? 'Continuar el paseo' : 'Iniciar paseo';
         button.title = place ? `${started ? 'Continuar' : 'Iniciar'} por ${place}` : '';
       }
