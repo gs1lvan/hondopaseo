@@ -64,7 +64,7 @@
 
   // Both screens use the same thresholds and cancellation rules.
   function bindSwipe(surface, available, navigate) {
-    let gesture = null, suppressClickUntil = 0;
+    let gesture = null;
     surface.style.touchAction = 'pan-y pinch-zoom';
 
     function cancel() { gesture = null; }
@@ -93,15 +93,10 @@
       const left = start.x - touch.clientX, vertical = Math.abs(touch.clientY - start.y);
       if (Math.abs(left) >= 60 && Math.abs(left) > vertical * 1.5) {
         navigate(left > 0 ? 1 : -1);
-        suppressClickUntil = Date.now() + 400;
       }
     }, { passive: true });
 
     surface.addEventListener('touchcancel', cancel, { passive: true });
-    // A completed swipe must not also tap the new stop's photograph.
-    surface.addEventListener('click', event => {
-      if (Date.now() < suppressClickUntil) { event.preventDefault(); event.stopImmediatePropagation(); }
-    }, true);
   }
 })();
 
