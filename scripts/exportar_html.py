@@ -17,6 +17,10 @@ def main():
     photos = json.loads((ROOT / 'photos.json').read_text(encoding='utf-8'))
     for photo in photos:
         photo['file'] = 'data:image/webp;base64,' + encode_file(ROOT / photo['file'])
+        for extra in photo.get('gallery', []):
+            extra['file'] = 'data:image/webp;base64,' + encode_file(ROOT / extra['file'])
+            if extra.get('thumbnail'):
+                extra['thumbnail'] = 'data:image/webp;base64,' + encode_file(ROOT / extra['thumbnail'])
     payload = json.dumps({'guide': data, 'photos': photos}, ensure_ascii=False,
                          separators=(',', ':')).replace('</', '<\\/')
     page = page.replace(

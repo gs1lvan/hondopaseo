@@ -7,7 +7,35 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:BALNEARIO_ARCHENA.jpg",
     "adaptation": "Redimensionada y convertida a WebP. Recorte de presentación mediante CSS.",
-    "id": 1
+    "id": 1,
+    "gallery": [
+      {
+        "title": "Rio Segura a su paso por Archena.jpg",
+        "author": "Juan José Abenza Moreno",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Rio_Segura_a_su_paso_por_Archena.jpg",
+        "file": "assets/gallery/ricote-1-1.webp",
+        "bytes": 197280,
+        "label": "El río",
+        "caption": "El río Segura a su paso por Archena.",
+        "thumbnail": "assets/gallery/ricote-1-1-thumb.webp",
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+      },
+      {
+        "title": "Plaza1demayo.jpg",
+        "author": "Chocolatelover4",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plaza1demayo.jpg",
+        "file": "assets/gallery/ricote-1-2.webp",
+        "bytes": 140808,
+        "label": "Una plaza",
+        "caption": "Plaza 1 de Mayo de Archena.",
+        "thumbnail": "assets/gallery/ricote-1-2-thumb.webp",
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+      }
+    ]
   },
   {
     "file": "assets/ricote-villanueva.webp",
@@ -17,7 +45,35 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Constituci%C3%B3n_(Villanueva_del_Segura).JPG",
     "adaptation": "Redimensionada y convertida a WebP. Recorte de presentación mediante CSS.",
-    "id": 2
+    "id": 2,
+    "gallery": [
+      {
+        "title": "Villanueva del Rio Segura.jpg",
+        "author": "No se ha podido leer automáticamente información sobre el autor; se asume que es Lionni (según los derechos de autor reclamados).",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Villanueva_del_Rio_Segura.jpg",
+        "file": "assets/gallery/ricote-2-1.webp",
+        "bytes": 70990,
+        "label": "El pueblo",
+        "caption": "Vista de Villanueva del Río Segura y su entorno.",
+        "thumbnail": "assets/gallery/ricote-2-1-thumb.webp",
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+      },
+      {
+        "title": "Plaza Constitucione, Villanueva, 1907.jpg",
+        "author": "Peter Lars Elfelt (før Petersen)",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Plaza_Constitucione,_Villanueva,_1907.jpg",
+        "file": "assets/gallery/ricote-2-2.webp",
+        "bytes": 79530,
+        "label": "La plaza en 1907",
+        "caption": "La plaza de la Constitución de Villanueva en 1907. Imagen histórica de archivo.",
+        "thumbnail": "assets/gallery/ricote-2-2-thumb.webp",
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+      }
+    ]
   },
   {
     "file": "assets/ricote-ulea.webp",
@@ -27,7 +83,35 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Ulea.jpg",
     "adaptation": "Redimensionada y convertida a WebP. Recorte de presentación mediante CSS.",
-    "id": 3
+    "id": 3,
+    "gallery": [
+      {
+        "title": "Casa del cura (Ulea).jpg",
+        "author": "Sebasgs",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Casa_del_cura_(Ulea).jpg",
+        "file": "assets/gallery/ricote-3-1.webp",
+        "bytes": 47892,
+        "label": "Casa del Cura",
+        "caption": "La Casa del Cura de Ulea.",
+        "thumbnail": "assets/gallery/ricote-3-1-thumb.webp",
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+      },
+      {
+        "title": "Iglesia de san Bartolomé (Ulea).jpg",
+        "author": "Sebasgs",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_san_Bartolom%C3%A9_(Ulea).jpg",
+        "file": "assets/gallery/ricote-3-2.webp",
+        "bytes": 48580,
+        "label": "San Bartolomé",
+        "caption": "Iglesia de San Bartolomé, en Ulea.",
+        "thumbnail": "assets/gallery/ricote-3-2-thumb.webp",
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+      }
+    ]
   },
   {
     "file": "assets/ricote-ojos.webp",
@@ -37,7 +121,35 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Segura_y_Azud_de_Oj%C3%B3s_(Autor-_A._Molina).jpg",
     "adaptation": "Redimensionada y convertida a WebP. Recorte de presentación mediante CSS.",
-    "id": 4
+    "id": 4,
+    "gallery": [
+      {
+        "title": "Rio Segura en las proximidades de Ojos.jpg",
+        "author": "No se ha podido leer automáticamente información sobre el autor; se asume que es Lionni (según los derechos de autor reclamados).",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Rio_Segura_en_las_proximidades_de_Ojos.jpg",
+        "file": "assets/gallery/ricote-4-1.webp",
+        "bytes": 36270,
+        "label": "La ribera",
+        "caption": "El río Segura en las proximidades de Ojós, después del azud.",
+        "thumbnail": "assets/gallery/ricote-4-1-thumb.webp",
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+      },
+      {
+        "title": "Murcia, Región (1985) 11.jpg",
+        "author": "LBM1948",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Murcia,_Regi%C3%B3n_(1985)_11.jpg",
+        "file": "assets/gallery/ricote-4-2.webp",
+        "bytes": 108638,
+        "label": "Paisaje de archivo",
+        "caption": "Campos y cerros de Ojós en una fotografía de archivo de 1985.",
+        "thumbnail": "assets/gallery/ricote-4-2-thumb.webp",
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+      }
+    ]
   },
   {
     "file": "assets/ricote-ricote.webp",
@@ -47,7 +159,35 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Ricote_(Murcia).jpg",
     "adaptation": "Redimensionada y convertida a WebP. Recorte de presentación mediante CSS.",
-    "id": 5
+    "id": 5,
+    "gallery": [
+      {
+        "title": "Ricoteysuhuerta.jpg",
+        "author": "Gregorico",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ricoteysuhuerta.jpg",
+        "file": "assets/gallery/ricote-5-1.webp",
+        "bytes": 139560,
+        "label": "La huerta",
+        "caption": "Ricote y su huerta vistos desde la sierra.",
+        "thumbnail": "assets/gallery/ricote-5-1-thumb.webp",
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+      },
+      {
+        "title": "IglesiaSanSebastianRicote.jpg",
+        "author": "Gregorico",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:IglesiaSanSebastianRicote.jpg",
+        "file": "assets/gallery/ricote-5-2.webp",
+        "bytes": 72780,
+        "label": "San Sebastián",
+        "caption": "Detalle de la iglesia barroca de San Sebastián, en Ricote.",
+        "thumbnail": "assets/gallery/ricote-5-2-thumb.webp",
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+      }
+    ]
   },
   {
     "file": "assets/ricote-blanca.webp",
@@ -57,7 +197,35 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Vista_municipio_Blanca_desde_Virgen_Blanca.jpg",
     "adaptation": "Redimensionada y convertida a WebP. Recorte de presentación mediante CSS.",
-    "id": 6
+    "id": 6,
+    "gallery": [
+      {
+        "title": "Der Fluss Segura des Dorfes Blanca.JPG",
+        "author": "Moriscoricote",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Der_Fluss_Segura_des_Dorfes_Blanca.JPG",
+        "file": "assets/gallery/ricote-6-1.webp",
+        "bytes": 124888,
+        "label": "El río",
+        "caption": "El río Segura a su paso por Blanca.",
+        "thumbnail": "assets/gallery/ricote-6-1-thumb.webp",
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+      },
+      {
+        "title": "Huerta de Arriba-Geranios rojos entre limoneros.jpg",
+        "author": "Serdnaserdna",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Huerta_de_Arriba-Geranios_rojos_entre_limoneros.jpg",
+        "file": "assets/gallery/ricote-6-2.webp",
+        "bytes": 149060,
+        "label": "La huerta",
+        "caption": "Limoneros y geranios en la Huerta de Arriba de Blanca.",
+        "thumbnail": "assets/gallery/ricote-6-2-thumb.webp",
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+      }
+    ]
   },
   {
     "file": "assets/ricote-abaran.webp",
@@ -67,7 +235,35 @@
     "licenseUrl": "",
     "source": "https://commons.wikimedia.org/wiki/File:Abaran_vista_general.jpg",
     "adaptation": "Redimensionada y convertida a WebP. Recorte de presentación mediante CSS.",
-    "id": 7
+    "id": 7,
+    "gallery": [
+      {
+        "title": "Noria grande de Abaran.jpg",
+        "author": "No se ha podido leer automáticamente información sobre el autor; se asume que es Lionni (según los derechos de autor reclamados).",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Noria_grande_de_Abaran.jpg",
+        "file": "assets/gallery/ricote-7-1.webp",
+        "bytes": 79076,
+        "label": "Noria Grande",
+        "caption": "La Noria Grande de Abarán.",
+        "thumbnail": "assets/gallery/ricote-7-1-thumb.webp",
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+      },
+      {
+        "title": "NORIA HOYA D. GARCIA.jpg",
+        "author": "INFOABARAN",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:NORIA_HOYA_D._GARCIA.jpg",
+        "file": "assets/gallery/ricote-7-2.webp",
+        "bytes": 171278,
+        "label": "Hoya de Don García",
+        "caption": "Noria de la Hoya de Don García, en la Ruta de las Norias de Abarán.",
+        "thumbnail": "assets/gallery/ricote-7-2-thumb.webp",
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+      }
+    ]
   },
   {
     "file": "assets/ricote-cieza.webp",
@@ -77,6 +273,34 @@
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Cieza_-_Ayuntamiento_y_Bas%C3%ADlica_de_la_Asunci%C3%B3n.jpg",
     "adaptation": "Redimensionada y convertida a WebP. Recorte de presentación mediante CSS.",
-    "id": 8
+    "id": 8,
+    "gallery": [
+      {
+        "title": "Cieza Almorchon y melocotoneros.jpg",
+        "author": "Lionni",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Cieza_Almorchon_y_melocotoneros.jpg",
+        "file": "assets/gallery/ricote-8-1.webp",
+        "bytes": 192076,
+        "label": "En flor",
+        "caption": "Melocotoneros en flor con el Almorchón al fondo, en el entorno de Cieza. Paisaje estacional.",
+        "thumbnail": "assets/gallery/ricote-8-1-thumb.webp",
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+      },
+      {
+        "title": "Torredelaasuncion.jpg",
+        "author": "Gregorico",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Torredelaasuncion.jpg",
+        "file": "assets/gallery/ricote-8-2.webp",
+        "bytes": 72026,
+        "label": "La torre",
+        "caption": "Detalle de la torre de la Basílica de la Asunción de Cieza.",
+        "thumbnail": "assets/gallery/ricote-8-2-thumb.webp",
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+      }
+    ]
   }
 ]

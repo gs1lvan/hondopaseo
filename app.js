@@ -30,6 +30,7 @@ function moveStop(direction){
 function categoryAt(i){return guide.stops[i].category||'Descubrir';}
 function isCircular(){return guide.circular!==false;}
 function photoAt(i){return photos[String(guide.stops[i].id)]||null;}
+function photosFor(i){const main=photoAt(i);return main?[main,...(main.gallery||[])].filter(photo=>photo.file):[];}
 function imageFor(i){return photoAt(i)?.file||photoAt(0)?.file||'';}
 function simpleTitle(i){return guide.stops[i].title.split(' · ')[0];}
 function cleanTitle(i){const a=guide.stops[i].title.split(' · ');return {title:a[0],subtitle:a.slice(1).join(' · ')};}
@@ -98,7 +99,7 @@ function setTransitionPhoto(img,i){
   if(img.complete&&img.naturalWidth>0&&img.getAttribute('src')){
     retained?.remove();
     const previous=img.cloneNode(false);
-    previous.removeAttribute('id');previous.removeAttribute('data-photo-loading');
+    ['id','data-photo-loading','role','tabindex','aria-label','aria-haspopup','aria-controls'].forEach(name=>previous.removeAttribute(name));
     previous.className=img.id==='heroPhoto'?'hero-photo-previous':'stop-photo-previous';previous.alt='';
     previous.setAttribute('aria-hidden','true');
     img.before(previous);state.previous=previous;
@@ -222,7 +223,60 @@ async function copyStopName(){
 }
 function closeDialogs(){document.querySelectorAll('dialog[open]').forEach(d=>d.close());}
 function externalLink(label,url){const a=document.createElement('a');a.textContent=label;a.href=url;a.target='_blank';a.rel='noopener';return a;}
-function renderSources(i){const target=$('stopSources');target.replaceChildren();const p=photoAt(i);if(p){const credit=document.createElement('p');credit.textContent=`Fotografía: ${p.author||'Wikimedia Commons'} · ${p.license||'consulta la fuente'}`;target.append(credit);if(p.caption){const caption=document.createElement('p');caption.textContent=p.caption;target.append(caption);}if(p.source)target.append(externalLink('Foto original y licencia',p.source));if(p.licenseUrl)target.append(externalLink(p.license||'Licencia de la foto',p.licenseUrl));if(p.adaptation){const note=document.createElement('p');note.textContent=p.adaptation;target.append(note);}}const heading=document.createElement('p');heading.textContent='Para saber más:';target.append(heading);for(const source of guide.stops[i].sources){if(/^https?:\/\//.test(source.url))target.append(externalLink(source.label?.trim()||new URL(source.url).hostname,source.url));}}
+function appendPhotoCredit(target,photo){
+  const credit=document.createElement('p');credit.textContent=`${photo.title?photo.title+' · ':''}${photo.author||'Consulta la fuente'} · ${photo.license||'Consulta la licencia'}`;target.append(credit);
+  if(/^https?:\/\//.test(photo.source||''))target.append(externalLink('Ver fuente original',photo.source));
+  if(/^https?:\/\//.test(photo.licenseUrl||''))target.append(externalLink(photo.license||'Licencia',photo.licenseUrl));
+  if(photo.adaptation){const note=document.createElement('p');note.className='photo-adaptation';note.textContent=photo.adaptation;target.append(note);}
+}
+function renderSources(i){
+  const target=$('stopSources');target.replaceChildren();
+  photosFor(i).forEach(photo=>{const section=document.createElement('section'),caption=document.createElement('p');caption.textContent=photo.caption||photo.label||simpleTitle(i);section.append(caption);appendPhotoCredit(section,photo);target.append(section);});
+  const heading=document.createElement('p');heading.textContent='Para saber más:';target.append(heading);
+  for(const source of guide.stops[i].sources)if(/^https?:\/\//.test(source.url))target.append(externalLink(source.label?.trim()||new URL(source.url).hostname,source.url));
+}
+let galleryStopIndex=0,galleryIndex=0,galleryPhotos=[];
+function makePhotoThumbnail(photo,i,onClick,className){
+  const button=document.createElement('button');button.type='button';button.className=className;
+  button.setAttribute('aria-label',`Ampliar foto ${i+1}: ${photo.caption||photo.label||'Vista de la parada'}`);
+  const image=document.createElement('img');image.src=photo.thumbnail||photo.file;image.alt='';image.loading='lazy';image.decoding='async';button.append(image);
+  const label=document.createElement('span');label.textContent=photo.label||(i===0?'Vista principal':`Otra mirada ${i}`);button.append(label);
+  button.onclick=onClick;return button;
+}
+function renderStopPhotos(){
+  const list=photosFor(index),target=$('stopPhotoThumbnails');target.replaceChildren();target.hidden=list.length<2;
+  list.forEach((photo,i)=>target.append(makePhotoThumbnail(photo,i,()=>openGallery(i),'stop-photo-thumbnail')));
+  $('openPhotoGallery').hidden=!list.length;
+  $('openPhotoGalleryLabel').textContent=list.length===1?'Ver fotografía':`Ver ${list.length} fotos`;
+  $('stopPhoto').setAttribute('aria-label',`Abrir fotografías de ${simpleTitle(index)}`);
+}
+function renderGalleryPhoto(){
+  const photo=galleryPhotos[galleryIndex];if(!photo)return;
+  const image=$('galleryPhoto'),loading=$('galleryLoading');
+  image.hidden=true;loading.hidden=false;loading.textContent='Cargando fotografía…';
+  image.onload=()=>{image.hidden=false;loading.hidden=true;};
+  image.onerror=()=>{image.hidden=true;loading.hidden=false;loading.textContent='No se ha podido cargar esta fotografía. Puedes abrir su fuente o pasar a la siguiente.';};
+  image.alt=photo.caption||simpleTitle(galleryStopIndex);image.src=photo.file;
+  if(image.complete&&image.naturalWidth>0){image.hidden=false;loading.hidden=true;}
+  $('galleryPhotoCount').textContent=`${galleryIndex+1} de ${galleryPhotos.length}`;
+  $('galleryPhotoCaption').textContent=photo.caption||simpleTitle(galleryStopIndex);
+  const credit=$('galleryPhotoCredit');credit.replaceChildren();appendPhotoCredit(credit,photo);
+  $('prevPhotoButton').disabled=galleryIndex===0;$('nextPhotoButton').disabled=galleryIndex===galleryPhotos.length-1;
+  Array.from($('galleryThumbnails').children).forEach((button,i)=>{
+    if(i===galleryIndex)button.setAttribute('aria-current','true');else button.removeAttribute('aria-current');
+  });
+  $('galleryThumbnails').children[galleryIndex]?.scrollIntoView?.({block:'nearest',inline:'nearest',behavior:'instant'});
+}
+function moveGalleryPhoto(direction){const next=Math.max(0,Math.min(galleryIndex+direction,galleryPhotos.length-1));if(next!==galleryIndex){galleryIndex=next;renderGalleryPhoto();}}
+function openGallery(selected=0){
+  if(!guide)return;
+  galleryStopIndex=index;galleryPhotos=photosFor(index);if(!galleryPhotos.length)return;
+  galleryIndex=Math.max(0,Math.min(selected,galleryPhotos.length-1));
+  $('photoDialogTitle').textContent=`${simpleTitle(index)} · Fotografías`;
+  const thumbnails=$('galleryThumbnails');thumbnails.replaceChildren();
+  galleryPhotos.forEach((photo,i)=>thumbnails.append(makePhotoThumbnail(photo,i,()=>{galleryIndex=i;renderGalleryPhoto();},'gallery-thumbnail')));
+  $('photoDialog').showModal();document.documentElement.classList.add('hp-gallery-open');renderGalleryPhoto();
+}
 function setHash(hash){history.replaceState(null,'',hash);}
 function renderPlaces(stop){
   const target=$('stopPlaces');target.replaceChildren();target.hidden=!stop.places?.length;
@@ -254,6 +308,7 @@ function openStop(i,{scroll=true,hash=true}={}){
   $('stopTime').textContent=stop.time||'';
   $('stopHistory').textContent=stop.history;$('stopLook').textContent=stop.look;$('stopVisit').textContent=stop.visit;
   setPhoto($('stopPhoto'),index);$('photoCaption').textContent=photoAt(index)?.caption||name.title;
+  renderStopPhotos();
   const next=guide.stops[(index+1)%total];
   const finished=!isCircular()&&index===total-1;
   $('prevButton').disabled=total<2;$('nextButton').disabled=total<2;
@@ -291,12 +346,23 @@ function mapLineStyle(){const skin=document.documentElement.dataset.hpSkin;retur
 document.addEventListener('hondopaseo:appearance-changed',()=>{if(routeLine)routeLine.setStyle(mapLineStyle());});
 function locate(){if(!navigator.geolocation){$('mapMessage').textContent='Este navegador no permite consultar la ubicación.';return;}$('locateButton').disabled=true;$('mapMessage').textContent='Buscando tu ubicación…';navigator.geolocation.getCurrentPosition(p=>{$('locateButton').disabled=false;const point=[p.coords.latitude,p.coords.longitude];if(userMarker)userMarker.remove();userMarker=L.circleMarker(point,{radius:8,color:'white',weight:3,fillColor:'#147dc0',fillOpacity:1}).addTo(map);if(!L.latLngBounds(guide.stops.map(stop=>[stop.lat,stop.lon])).pad(0.5).contains(point)){$('mapMessage').textContent='Tu ubicación está lejos de esta ruta. El mapa sigue mostrando el recorrido.';}else{map.setView(point,17);$('mapMessage').textContent='Ubicación aproximada. Sigue las calles y la señalización local.';}},()=>{$('locateButton').disabled=false;$('mapMessage').textContent='No se ha podido obtener tu ubicación. Puedes usar el mapa sin compartirla.';},{enableHighAccuracy:true,timeout:12000,maximumAge:60000});}
 function buildHome(){updateRouteDistances();setPhoto($('heroPhoto'),0);const h=$('highlights');(guide.highlights||[]).forEach(item=>{const b=document.createElement('button');b.className='highlight';const img=document.createElement('img');img.className='highlight-image';img.loading='lazy';setPhoto(img,item.id-1);const tag=document.createElement('span');tag.className='eyebrow';tag.textContent=categoryAt(item.id-1);const title=document.createElement('h3');title.textContent=item.title;const copy=document.createElement('p');copy.textContent=item.copy;b.append(img,tag,title,copy);b.onclick=()=>openStop(item.id-1);h.append(b);});updateStartButton();}
-function buildCredits(){const root=$('creditsList');root.replaceChildren();guide.stops.forEach((s,i)=>{const p=photoAt(i);if(!p)return;const d=document.createElement('div');d.className='credits-item';const h=document.createElement('h3');h.textContent=`${String(i+1).padStart(2,'0')}. ${simpleTitle(i)}`;const c=document.createElement('p');c.textContent=`${p.title||p.caption||simpleTitle(i)} · ${p.author||'Wikimedia Commons'} · ${p.license||'Consulta la fuente'}`;d.append(h,c);if(p.caption){const c2=document.createElement('p');c2.textContent=p.caption;d.append(c2);}if(p.source)d.append(externalLink('Ver fotografía original y licencia',p.source));if(p.licenseUrl)d.append(externalLink(p.license||'Licencia',p.licenseUrl));if(p.adaptation){const note=document.createElement('p');note.textContent=p.adaptation;d.append(note);}root.append(d);});}
+function buildCredits(){const root=$('creditsList');root.replaceChildren();guide.stops.forEach((s,i)=>{const list=photosFor(i);if(!list.length)return;const section=document.createElement('section');section.className='credits-item';const heading=document.createElement('h3');heading.textContent=`${String(i+1).padStart(2,'0')}. ${simpleTitle(i)}`;section.append(heading);list.forEach(photo=>{const block=document.createElement('div'),caption=document.createElement('p');caption.textContent=photo.caption||photo.title||simpleTitle(i);block.append(caption);appendPhotoCredit(block,photo);section.append(block);});root.append(section);});}
 async function start(){try{const [a,b]=await Promise.all([fetch(dataFile),fetch(photosFile)]);if(!a.ok||!b.ok)throw Error('Missing data');guide=await a.json();let photoData=await b.json();if(Array.isArray(photoData))for(const p of photoData)photos[String(p.id)]=p;else photos=photoData;buildHome();buildCredits();buildRoutePosition();resetRoute();}catch(e){$('loadingError').hidden=false;console.error(e);}finally{document.documentElement.dataset.hpReady='true';document.dispatchEvent(new Event('hondopaseo:ready'));}}
 document.querySelectorAll('[data-open-stops]').forEach(button=>button.onclick=openList);
 document.querySelectorAll('[data-open-map]').forEach(button=>button.onclick=()=>openMap());
 $('copyStopName').onclick=copyStopName;
 $('routePosition').onclick=()=>openMap();
+$('openPhotoGallery').onclick=()=>openGallery();$('stopPhoto').onclick=()=>openGallery();
+$('stopPhoto').addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openGallery();}});
+$('prevPhotoButton').onclick=()=>moveGalleryPhoto(-1);$('nextPhotoButton').onclick=()=>moveGalleryPhoto(1);
+$('photoDialog').addEventListener('close',()=>document.documentElement.classList.remove('hp-gallery-open'));
+$('photoDialog').addEventListener('keydown',event=>{if(event.key==='ArrowRight'||event.key==='ArrowLeft'){event.preventDefault();moveGalleryPhoto(event.key==='ArrowRight'?1:-1);}});
+// Photo swipes belong to the open gallery; route swipes remain on the stop view.
+let photoGesture=null;
+$('galleryPhotoStage').addEventListener('touchstart',event=>{photoGesture=event.touches.length===1?{id:event.touches[0].identifier,x:event.touches[0].clientX,y:event.touches[0].clientY,time:Date.now()}:null;},{passive:true});
+$('galleryPhotoStage').addEventListener('touchmove',event=>{if(!photoGesture)return;if(event.touches.length!==1||event.touches[0].identifier!==photoGesture.id||Math.abs(event.touches[0].clientY-photoGesture.y)>Math.abs(event.touches[0].clientX-photoGesture.x)+12)photoGesture=null;},{passive:true});
+$('galleryPhotoStage').addEventListener('touchend',event=>{const start=photoGesture;photoGesture=null;if(!start||event.touches.length||Date.now()-start.time>1200)return;const touch=Array.from(event.changedTouches).find(item=>item.identifier===start.id);if(!touch)return;const dx=start.x-touch.clientX,dy=Math.abs(start.y-touch.clientY);if(Math.abs(dx)>=50&&Math.abs(dx)>dy*1.5)moveGalleryPhoto(dx>0?1:-1);},{passive:true});
+$('galleryPhotoStage').addEventListener('touchcancel',()=>{photoGesture=null;},{passive:true});
 document.addEventListener('hondopaseo:home',showHome);$('listButton').onclick=openList;$('allStopsButton').onclick=openList;$('counterButton').onclick=openList;$('mapButton').onclick=()=>openMap();$('homeMapButton').onclick=()=>openMap(0);$('startButton').onclick=()=>openStop(savedIndex());$('prevButton').onclick=()=>moveStop(-1);$('nextButton').onclick=()=>moveStop(1);$('mapReadButton').onclick=()=>openStop(mapSelected);$('fitMapButton').onclick=fitMap;$('locateButton').onclick=locate;$('creditsButton').onclick=()=>$('creditsDialog').showModal();document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d&&e.clientX>=0){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}}));window.addEventListener('hashchange',()=>{if(!guide)return;const linked=stopFromHash();if(linked!==null)openStop(linked,{hash:false});else if(location.hash==='#inicio')showHome();});
 window.addEventListener('pageshow',event=>{if(event.persisted&&guide)resetRoute();});
 document.addEventListener('click',rememberRoutePhoto);

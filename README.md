@@ -79,6 +79,14 @@ Estos ajustes son generales de HondoPaseo y también deben usarse al añadir nue
 
 Las guías cargan `route-progress.js` antes de `app.js`, que crea el progreso con un identificador de ruta único. Los datos comparten el esquema `stops`, `highlights`, `circular` y `travelMode`; una parada puede reunir varios lugares en `places`. El progreso previo guardado por versiones antiguas se ignora. Al añadir una guía, registrar también sus enlaces en el menú, el selector y los recursos de `sw.js`.
 
+## Fotografías de cada parada
+
+Cada parada tiene una fotografía principal y una galería de miradas complementarias en `gallery`, dentro de su registro de `photos.json` o `ricote-photos.json`. La ficha muestra el botón **Ver N fotos** y miniaturas con títulos breves; tanto estas como la foto principal abren la galería en la imagen elegida. El contador de paradas y el esquema de posicionamiento permanecen sobre la foto principal; tocar el esquema sigue abriendo el mapa.
+
+La galería usa un diálogo a pantalla completa con descripción, autor, título original, licencia, enlace a la fuente e indicación de las adaptaciones de **cada** imagen. Tiene miniaturas, botones Foto anterior / Foto siguiente, teclas izquierda/derecha y swipe horizontal sobre la fotografía. Escape o Cerrar fotografías vuelve a la misma parada. La navegación de fotografías se limita a esa parada y no cambia su progreso. La foto principal también puede abrirse con Enter o Espacio. Un swipe entre paradas evita que el clic táctil posterior abra una galería accidentalmente.
+
+Las imágenes complementarias son fotografías o documentos históricos de Wikimedia Commons con licencias de reutilización comprobadas; las imágenes de archivo, los interiores y las imágenes de contexto se identifican en sus pies. No se utilizan imágenes generadas para documentar lugares reales. Los archivos WebP optimizados y sus miniaturas están en `assets/gallery/`. Las imágenes se incluyen en la caché y la exportación autónoma de Cartagena conserva todas las fotografías y los créditos. El diseño de las miniaturas y los controles comparte los tres estilos y sus versiones clara y oscura.
+
 ## Publicación actual
 
 La web pública está en https://gs1lvan.github.io/hondopaseo/ mediante GitHub Pages. La nueva guía se abre en https://gs1lvan.github.io/hondopaseo/ricote.html.

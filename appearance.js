@@ -57,6 +57,7 @@
     institutional:{stops:'<path d="M8 5h13M8 12h13M8 19h13"/><path d="M3 4v2m0 5v2m0 5v2"/>',map:'<path d="M18 9c0 5-6 12-6 12S6 14 6 9a6 6 0 1 1 12 0Z"/><circle cx="12" cy="9" r="2"/>',copy:'<path d="M8 8h13v13H8ZM4 16H3V3h13v1"/>',eye:'<path d="M2 12c6-8 14-8 20 0-6 8-14 8-20 0Z"/><circle cx="12" cy="12" r="3"/>',walk:'<circle cx="13" cy="4" r="1.5"/><path d="m9 22 3-7-2-5 4-3 3 6h4M10 10l-6 4m8 1 6 7"/>'}
   };
   const common = {
+    photos:'<rect x="6" y="7" width="15" height="13" rx="1"/><path d="M17 7V3H2v13h4m2 1 4-4 3 3 2-2 2 3"/><circle cx="11" cy="11" r="1"/>',
     home:'<path d="m3 11 9-8 9 8M5 10v11h5v-7h4v7h5V10"/>',
     saved:'<path d="M4 4h16v17l-8-4-8 4Z"/>',
     appearance:'<circle cx="12" cy="12" r="9"/><path d="M12 3v18"/>',
@@ -78,7 +79,7 @@
     if (old) old.outerHTML = svg; else el.insertAdjacentHTML('afterbegin',svg);
   }
   function updateIcons(scope,style) {
-    const selectors = {'#listButton, [data-open-stops]':'stops','#mapButton, #homeMapButton, [data-open-map]':'map','#copyStopName':'copy','.look-box':'eye','#walkingLink':'walk'};
+    const selectors = {'#listButton, [data-open-stops]':'stops','#mapButton, #homeMapButton, [data-open-map]':'map','#copyStopName':'copy','.look-box':'eye','#walkingLink':'walk','#openPhotoGallery':'photos'};
     for (const [selector,type] of Object.entries(selectors)) scope.querySelectorAll(selector).forEach(el => replaceIcon(el,style,type));
     scope.querySelectorAll('.hp-menu-item').forEach(el => {
       const slot = el.querySelector('.hp-menu-icon'); if (!slot) return;
