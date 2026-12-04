@@ -40,7 +40,7 @@ function buildRoutePosition(){
   const stops=guide.stops;
   target.hidden=!stops.length||stops.some(stop=>!Number.isFinite(stop.lat)||!Number.isFinite(stop.lon));
   if(target.hidden)return;
-  // Keep north up and the route's proportions in a small, street-free diagram.
+  // Keep north up and the route's overall shape in a small, street-free diagram.
   const longitudeScale=Math.cos(stops.reduce((sum,stop)=>sum+stop.lat,0)/stops.length*Math.PI/180);
   const coordinates=stops.map(stop=>[stop.lon*longitudeScale,-stop.lat]);
   const xs=coordinates.map(point=>point[0]),ys=coordinates.map(point=>point[1]);
@@ -48,6 +48,16 @@ function buildRoutePosition(){
   const width=Math.max(...xs)-minX,height=Math.max(...ys)-minY;
   const scale=Math.min(88/(width||1e-9),72/(height||1e-9));
   const points=coordinates.map(([x,y])=>[56+(x-minX-width/2)*scale,48+(y-minY-height/2)*scale]);
+  // Open up close clusters so every stop remains visible beside the active halo.
+  for(let pass=0;pass<40;pass++){
+    for(let i=0;i<points.length;i++)for(let j=i+1;j<points.length;j++){
+      const a=points[i],b=points[j],dx=b[0]-a[0],dy=b[1]-a[1],distance=Math.hypot(dx,dy);
+      if(distance>=10)continue;
+      const ux=distance?dx/distance:1,uy=distance?dy/distance:0,push=(10-distance)/2;
+      a[0]-=ux*push;a[1]-=uy*push;b[0]+=ux*push;b[1]+=uy*push;
+    }
+    points.forEach(point=>{point[0]=Math.max(9,Math.min(103,point[0]));point[1]=Math.max(9,Math.min(87,point[1]));});
+  }
   const element=(name,attributes)=>{
     const node=document.createElementNS('http://www.w3.org/2000/svg',name);
     Object.entries(attributes).forEach(([key,value])=>node.setAttribute(key,String(value)));
