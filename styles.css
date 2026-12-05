@@ -104,7 +104,7 @@
 
 
 /* Shared cover action uses the existing route-start control and session progress. */
-.hero-start{position:absolute;bottom:26px;left:0;right:0;z-index:4;width:max-content;max-width:calc(100% - 32px);margin:0 auto;min-height:52px;padding:13px 26px;box-shadow:0 3px 14px #0003}
+.hero-start{position:absolute;top:50%;left:50%;bottom:auto;right:auto;transform:translate(-50%,-50%);z-index:4;width:max-content;max-width:calc(100% - 32px);margin:0;min-height:52px;padding:13px 26px;box-shadow:0 3px 14px #0003}
 
 /* Place each stop's identity before its photo, keeping the reading column alignment. */
 .stop-heading{max-width:740px;padding:26px 30px 0;margin:0 auto}

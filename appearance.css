@@ -335,9 +335,11 @@ body[data-route=cartagena] .skin-preview[data-hp-layout=journal] .mini-photo{bac
 body[data-route=ricote] .skin-preview[data-hp-layout=journal] .mini-photo{background-image:url('assets/watercolor/ricote-4-0.webp')!important}
 
 /* Overlay the same action on the photograph or journal watercolor in every skin. */
-html[data-hp-skin] #homeView .hero-start{position:relative;inset:auto;grid-area:photo;align-self:end;justify-self:center;margin:0 16px 22px;z-index:4}
+html[data-hp-skin] #homeView .hero-start{position:relative;inset:auto;grid-area:photo;align-self:center;justify-self:center;justify-content:center;margin:0 16px;z-index:4;transform:none;min-height:52px;padding:13px 26px;background:rgba(31,43,38,.64);color:#fff;border:1px solid #ffffff3d;border-radius:8px;box-shadow:0 2px 12px #0002;text-shadow:0 1px 2px #0003}
 html[data-hp-skin=cuaderno] #homeView .hero-start{font:400 23px/1.2 'HP Caveat',cursive}
-@media(max-width:600px){html[data-hp-skin] #homeView .hero-start{margin-bottom:18px}}
+html[data-hp-skin] #homeView .hero-start:hover{background:rgba(31,43,38,.76)}
+html[data-hp-skin] #homeView .hero-start:active{transform:scale(.98)}
+html[data-hp-skin] #homeView .hero-start:focus-visible{outline:3px solid #fff;outline-offset:4px}
 
 /* Map typography stays clear and consistent across skins and light/dark palettes. */
 #mapDialog{--hp-map-font:'Gill Sans','Gill Sans MT','HP Essential',system-ui,sans-serif;font-family:var(--hp-map-font);font-weight:500}
