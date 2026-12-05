@@ -11,7 +11,8 @@
   // Old styles migrate to their closest current family. No obsolete cards remain.
   const legacy = {original:'esencial',sobremesa:'cuaderno',pinos:'esencial',noche:'cuaderno',diario:'cuaderno',guia:'esencial',ventana:'esencial',recuerdos:'cuaderno',cartel:'cuaderno',cero:'esencial',fanzine:'cuaderno',sello:'cuaderno'};
   function readPreference(value) {
-    const result = {skin:'esencial',modes:{}};
+    // First visit: Cuaderno in light mode. Saved user choices take precedence.
+    const result = {skin:'cuaderno',modes:{}};
     if (!value || typeof value !== 'object') return result;
     const id = legacy[value.skin] || value.skin;
     if (skins.some(s => s.id === id)) result.skin = id;

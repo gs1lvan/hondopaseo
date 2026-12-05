@@ -110,6 +110,8 @@ El menú HondoPaseo incluye **Apariencia**, con tres estilos completos:
 - **Cuaderno prestado:** diario ilustrado con portadas propias de Cartagena y Ricote, acuarelas suaves, recortes de guía, fotografías pegadas y letra manuscrita fina. El cuerpo de lectura conserva una serif clara. Las miniaturas compactas siguen cambiando la imagen en la misma ficha. No inventa experiencias de visitantes: adapta los rótulos, conservando los datos y recomendaciones de las fuentes.
 - **Patrimonio:** diseño institucional limpio, grandes espacios en blanco, títulos serif finos en azul oscuro y cuerpo serif casi negro. Sustituye por completo cualquier propuesta anterior con dorados, marcos o adornos barrocos.
 
+En la primera visita, el tema predeterminado es **Cuaderno prestado · Claro**, independientemente del tema del dispositivo. Se mantiene al recargar y cambiar de ruta hasta que el usuario elige otro estilo o modo en Apariencia. Las elecciones ya guardadas se respetan.
+
 Cada tarjeta contiene una miniatura del estilo, un selector **Claro / Oscuro** y **Aplicar estilo**. Cambiar la versión de una tarjeta permite previsualizarla sin aplicar otro diseño; si es el estilo actual, el cambio es inmediato. Se recuerda la versión de cada diseño y la selección en este navegador, también al cambiar de ruta. Las preferencias de apariencia no guardan el progreso del paseo.
 
 Los estilos afectan a portadas, fotografías, fichas, comentarios, menús, listas, créditos, controles, miniaturas y marcadores y líneas del mapa. La cartografía conserva sus colores originales. Los estilos anteriores migran a Esencial o Cuaderno prestado, manteniendo el modo elegido cuando existe; el catálogo solo muestra los tres estilos definitivos.
