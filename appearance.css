@@ -329,6 +329,7 @@ body[data-route=ricote] .skin-preview[data-hp-layout=journal] .mini-photo{backgr
 }
 @media(prefers-reduced-motion:reduce){html[data-hp-skin=cuaderno] .journal-cover{animation:none}}
 
-/* Cartagena: one complete watercolor scene on the journal cover. */
+/* One complete watercolor scene on each journal cover. */
 html[data-hp-skin=cuaderno] .journal-cover.journal-cover-single{margin-inline:0;background:transparent;padding:0;border-radius:0;box-shadow:none}
 body[data-route=cartagena] .skin-preview[data-hp-layout=journal] .mini-photo{background-image:url('assets/watercolor/cartagena-1-0.webp')!important}
+body[data-route=ricote] .skin-preview[data-hp-layout=journal] .mini-photo{background-image:url('assets/watercolor/ricote-4-0.webp')!important}
