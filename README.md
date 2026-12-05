@@ -133,3 +133,8 @@ Los pies de imagen identifican las acuarelas como interpretaciones y conservan l
 ### Cabecera de las paradas
 
 Todas las fichas muestran `PARADA N · Nombre` sobre el título, tanto en paseos a pie como en rutas con coche. Las horas orientativas dejan de mostrarse en esa cabecera. Los kilómetros totales del paseo se mantienen en el inicio, la cabecera de la aplicación y los diálogos; no se repiten bajo el nombre de cada parada.
+
+
+### Icono de la aplicación
+
+La identidad de HondoPaseo es la acuarela del puerto de Cartagena elegida como logotipo. Se comparte en las dos rutas, el botón de inicio de la cabecera y las vistas de Apariencia. El manifiesto incluye PNG de 192 y 512 px y una variante de 512 px con margen para iconos adaptables de Android. Se añaden favicon, icono de inicio de iOS y una alternativa SVG con la misma ilustración. Los recursos se incluyen en la caché y el exportador los integra en el HTML autónomo.

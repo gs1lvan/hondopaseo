@@ -30,9 +30,12 @@ def main():
                 extra['thumbnail'] = 'data:image/webp;base64,' + encode_file(ROOT / extra['thumbnail'])
     payload = json.dumps({'guide': data, 'photos': photos}, ensure_ascii=False,
                          separators=(',', ':')).replace('</', '<\\/')
-    page = page.replace(
-        '<link rel="icon" href="assets/icon.svg?v=hp-menu-1" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest">',
-        '<link rel="icon" href="data:image/svg+xml;base64,' + encode_file(ROOT / 'assets/icon.svg') + '" type="image/svg+xml">')
+    # Inline the shared app logo everywhere, including appearance previews.
+    for icon in (ROOT / 'assets').glob('icon-port-*.png'):
+        page = page.replace('assets/' + icon.name, 'data:image/png;base64,' + encode_file(icon))
+    page = re.sub(r'<link rel="manifest" href="[^"]*">', '', page)
+    page = re.sub(r'assets/icon\.svg(?:\?[^"]*)?', lambda match:
+                  'data:image/svg+xml;base64,' + encode_file(ROOT / 'assets/icon.svg'), page)
     page = re.sub(
         r'<link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css(?:\?[^"]*)?"><link rel="stylesheet" href="rutas.css(?:\?[^"]*)?">',
         lambda match: '<style>' + (ROOT / 'assets/leaflet.css').read_text(encoding='utf-8') + '\n' +
@@ -44,6 +47,7 @@ def main():
     appearance_css = re.sub(r"@import url\('assets/fonts/fonts\.css(?:\?[^']*)?'\);", lambda match: fonts, (ROOT / 'appearance.css').read_text(encoding='utf-8'))
     page = re.sub(r'<link rel="stylesheet" href="appearance\.css(?:\?[^"]*)?">', lambda match: '<style>' + appearance_css + '</style>', page)
     appearance_js = (ROOT / 'appearance.js').read_text(encoding='utf-8')
+    appearance_js = appearance_js.replace('assets/icon-port-48.png', 'data:image/png;base64,' + encode_file(ROOT / 'assets/icon-port-48.png'))
     page = re.sub(r'<script src="appearance\.js(?:\?[^"]*)?"></script>', lambda match: '<script>' + appearance_js.replace('</script', '<\\/script') + '</script>', page)
     page = page.replace('href="ricote.html#inicio"' , 'href="https://gs1lvan.github.io/hondopaseo/ricote.html#inicio"')
     page = re.sub(r'<script src="(?:assets/leaflet|route-progress|app|menu|swipe)\.js(?:\?[^"]*)?" defer></script>', '', page)

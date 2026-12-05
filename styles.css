@@ -85,3 +85,7 @@
 .source-details section+section{margin-top:20px;padding-top:12px;border-top:1px solid var(--line)}
 .credits-item>div+div{margin-top:24px;padding-top:16px;border-top:1px solid var(--line)}
 @media(max-width:600px){.stop-photo-thumbnail{flex-basis:64px;width:64px}.stop-photo-thumbnail img{height:44px}}
+
+/* Shared watercolor identity, including the home button in every skin. */
+.hp-app-logo{display:block;object-fit:cover;border-radius:22%;overflow:hidden;flex-shrink:0}
+.mini-brand .mini-app-logo{display:block;width:28px;height:28px;object-fit:cover;border-radius:22%;flex-shrink:0}
