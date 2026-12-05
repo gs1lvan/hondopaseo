@@ -299,7 +299,7 @@ function openStop(i,{scroll=true,hash=true}={}){
   updateRoutePosition();
   $('navCount').textContent=String(index+1).padStart(2,'0');
   $('stopTitle').textContent=name.title;$('stopSubtitle').textContent=name.subtitle;
-  $('stopTime').textContent=stop.time||'';
+  $('stopTime').textContent=`PARADA ${index+1} · ${name.title}`;
   $('stopHistory').textContent=stop.history;$('stopLook').textContent=stop.look;$('stopVisit').textContent=stop.visit;
   renderStopPhotos();
   const next=guide.stops[(index+1)%total];

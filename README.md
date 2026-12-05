@@ -127,3 +127,7 @@ Las ilustraciones son decorativas y no añaden trazados o puntos al mapa de nave
 Las 69 fotografías de las 23 paradas de Cartagena y Ricote tienen una adaptación en acuarela generada a partir del original. Se muestran únicamente en Cuaderno prestado (claro y oscuro), incluyendo destacados, lista, fotografía seleccionada y miniaturas. Cambiar de estilo conserva la vista seleccionada y recupera las fotografías originales en Esencial y Patrimonio. Las acuarelas y sus miniaturas se guardan para uso sin conexión. El exportador incluye ambas versiones.
 
 Los pies de imagen identifican las acuarelas como interpretaciones y conservan la descripción del original, también en las imágenes de archivo. Cada versión mantiene la atribución y licencia de su fotografía de referencia, disponibles en las fuentes de la parada.
+
+### Cabecera de las paradas
+
+Todas las fichas muestran `PARADA N · Nombre` sobre el título, tanto en paseos a pie como en rutas con coche. Las horas orientativas dejan de mostrarse en esa cabecera. Los kilómetros totales del paseo se mantienen en el inicio, la cabecera de la aplicación y los diálogos; no se repiten bajo el nombre de cada parada.
