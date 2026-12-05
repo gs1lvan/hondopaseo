@@ -5,7 +5,7 @@
   const root = document.documentElement;
   const skins = [
     {id:'esencial',name:'Esencial',description:'Espacio, luz y lo esencial. Títulos finos e iconos sintéticos.',layout:'essential',font:'HP Essential',icons:'line',bg:'#fafbf9',ink:'#303630',accent:'#58684b'},
-    {id:'cuaderno',name:'Cuaderno prestado',description:'Un cuaderno que pasa de mano en mano. Fotos, tinta y anotaciones.',layout:'journal',font:'HP Hand',icons:'sketch',bg:'#f6f1e5',ink:'#382e25',accent:'#596137'},
+    {id:'cuaderno',name:'Cuaderno prestado',description:'Un diario ilustrado. Acuarelas, recortes y apuntes al margen.',layout:'journal',font:'HP Journal',icons:'sketch',bg:'#fbf8f2',ink:'#484741',accent:'#5b635b'},
     {id:'patrimonio',name:'Patrimonio',description:'Una guía institucional limpia. Serif fina, azul tinta y grandes blancos.',layout:'heritage',font:'HP Heritage',icons:'institutional',bg:'#ffffff',ink:'#292b2d',accent:'#203449'}
   ];
   // Old styles migrate to their closest current family. No obsolete cards remain.
@@ -31,12 +31,12 @@
     const dark = mode === 'dark';
     const colors = {
       esencial: dark ? ['#232824','#2b302b','#e2e6df','#bcc9af','#b8c0b5','#353d34','#4e594d'] : [skin.bg,'#ffffff',skin.ink,skin.accent,'#60685e','#eef1eb','#dce2d8'],
-      cuaderno: dark ? ['#302820','#3a3027','#eee4ce','#d1c48b','#d0c2aa','#453a2c','#6a5a43'] : [skin.bg,'#fffcf3',skin.ink,skin.accent,'#6a5a49','#eee6d0','#d3c7ac'],
+      cuaderno: dark ? ['#272b2a','#303534','#eee7da','#c4cdbd','#c3c0b3','#3c4038','#55594f'] : [skin.bg,'#fffdf7',skin.ink,skin.accent,'#747168','#f3ead7','#d9d1c1'],
       patrimonio: dark ? ['#20272f','#252d36','#e0e0dc','#c2cfdd','#bcc3c9','#2d3742','#47525e'] : [skin.bg,'#ffffff',skin.ink,skin.accent,'#53585d','#f3f5f7','#e0e5e9']
     }[skin.id];
     const [bg,surface,ink,accent,muted,pale,line] = colors;
     const body = skin.id === 'cuaderno' ? '"HP Reading", Georgia, serif' : skin.id === 'patrimonio' ? '"HP Reading", Georgia, serif' : '"HP Essential", system-ui, sans-serif';
-    return {'--hp-bg':bg,'--hp-surface':surface,'--ink':ink,'--hp-accent':accent,'--blue':accent,'--blue-dark':accent,'--muted':muted,'--pale':pale,'--line':line,'--white':bg,'--hp-on-accent':dark?'#202720':'#ffffff','--warm':accent,'--serif':`"${skin.font}", ${skin.id === 'esencial' ? 'sans-serif' : 'serif'}`,'--sans':body,'--hp-body':body,'--hp-radius':skin.id === 'cuaderno'?'3px':'0px'};
+    return {'--hp-bg':bg,'--hp-surface':surface,'--ink':ink,'--hp-accent':accent,'--blue':accent,'--blue-dark':accent,'--muted':muted,'--pale':pale,'--line':line,'--white':bg,'--hp-on-accent':dark?'#202720':'#ffffff','--warm':accent,'--serif':`"${skin.font}", ${skin.id === 'esencial' ? 'sans-serif' : skin.id === 'cuaderno' ? 'cursive' : 'serif'}`,'--sans':body,'--hp-body':body,'--hp-radius':skin.id === 'cuaderno'?'3px':'0px','--journal-blue':dark?'#6f9297':'#bed3d5','--journal-coral':dark?'#a97862':'#ebc5b5','--journal-sage':dark?'#7f956e':'#ccd3bc','--journal-ochre':dark?'#a18a56':'#ead6a2'};
   }
   function decorate(el, skin, mode) {
     el.dataset.hpSkin = skin.id; el.dataset.hpMode = mode; el.dataset.hpLayout = skin.layout; el.dataset.hpIcons = skin.icons;
@@ -91,12 +91,19 @@
   }
   const words = {
     esencial: ['Historia del lugar','Fíjate en…','Para tu visita','Anterior','Siguiente','En esta parada','Fotografías y fuentes'],
-    cuaderno: ['Lo que cuenta este lugar','Mira este detalle…','Antes de seguir','Volvemos','Seguimos','Apuntes de esta parada','De dónde sale este cuaderno'],
+    cuaderno: ['Apuntes del lugar','Fíjate en…','Antes de seguir','Anterior','Siguiente','En este rincón','De dónde sale este cuaderno'],
     patrimonio: ['Historia y contexto','Detalles del lugar','Información para la visita','Anterior','Siguiente','Lugares de interés','Fotografías y fuentes']
   };
+  let originalHeroTitle;
   function updateCopy() {
     const selectors = ['.story-block>.eyebrow','.look-box h2','.visit-block h2','#prevButton','#nextButton','#stopPlaces>h2','#creditsButton'];
     selectors.forEach((selector,i) => document.querySelectorAll(selector).forEach(el => {el.textContent = words[preference.skin][i];}));
+    const heroTitle=document.querySelector('.hero h1');
+    if(heroTitle){
+      if(originalHeroTitle===undefined)originalHeroTitle=heroTitle.innerHTML;
+      if(preference.skin==='cuaderno')heroTitle.textContent=document.body.dataset.route==='ricote'?'Valle de Ricote':'Cartagena';
+      else if(heroTitle.innerHTML!==originalHeroTitle)heroTitle.innerHTML=originalHeroTitle;
+    }
     const start = document.getElementById('startButton');
     if (start) {
       const continuing = start.dataset.hpStarted === 'true';

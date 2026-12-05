@@ -68,6 +68,8 @@ def main():
         app.replace('</script', '<\\/script') + '</script>\n<script>' +
         menu.replace('</script', '<\\/script') + '</script>\n<script>' +
         swipe.replace('</script', '<\\/script') + '</script>\n</body>')
+    for illustration in (ROOT / 'assets/journal').glob('*.webp'):
+        page = page.replace('assets/journal/' + illustration.name, 'data:image/webp;base64,' + encode_file(illustration))
     output = ROOT / 'descargas/HondoPaseo_Cartagena.html'
     output.parent.mkdir(exist_ok=True)
     output.write_text(page, encoding='utf-8')

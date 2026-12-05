@@ -107,7 +107,7 @@ Las fotos históricas y las imágenes de contexto están identificadas en sus pi
 El menú HondoPaseo incluye **Apariencia**, con tres estilos completos:
 
 - **Esencial:** sans serif ligera, títulos grandes y finos, contrastes suaves, iconos sintéticos y fotos limpias.
-- **Cuaderno prestado:** papel, fotografías pegadas, títulos manuscritos, iconos dibujados y anotaciones cercanas. No inventa experiencias de visitantes: adapta los rótulos, conservando los datos y recomendaciones de las fuentes.
+- **Cuaderno prestado:** diario ilustrado con portadas propias de Cartagena y Ricote, acuarelas suaves, recortes de guía, fotografías pegadas y letra manuscrita fina. El cuerpo de lectura conserva una serif clara. Las miniaturas compactas siguen cambiando la imagen en la misma ficha. No inventa experiencias de visitantes: adapta los rótulos, conservando los datos y recomendaciones de las fuentes.
 - **Patrimonio:** diseño institucional limpio, grandes espacios en blanco, títulos serif finos en azul oscuro y cuerpo serif casi negro. Sustituye por completo cualquier propuesta anterior con dorados, marcos o adornos barrocos.
 
 Cada tarjeta contiene una miniatura del estilo, un selector **Claro / Oscuro** y **Aplicar estilo**. Cambiar la versión de una tarjeta permite previsualizarla sin aplicar otro diseño; si es el estilo actual, el cambio es inmediato. Se recuerda la versión de cada diseño y la selección en este navegador, también al cambiar de ruta. Las preferencias de apariencia no guardan el progreso del paseo.
@@ -115,3 +115,9 @@ Cada tarjeta contiene una miniatura del estilo, un selector **Claro / Oscuro** y
 Los estilos afectan a portadas, fotografías, fichas, comentarios, menús, listas, créditos, controles, miniaturas y marcadores y líneas del mapa. La cartografía conserva sus colores originales. Los estilos anteriores migran a Esencial o Cuaderno prestado, manteniendo el modo elegido cuando existe; el catálogo solo muestra los tres estilos definitivos.
 
 `appearance.js` restaura la elección antes de mostrar la página y comparte el catálogo, las paletas, los rótulos y las familias de iconos. `appearance.css` define las composiciones, controles y superficies de cada diseño. Las fuentes DM Sans, Cormorant Garamond, Source Serif 4 y Patrick Hand se alojan en `assets/fonts/`, con sus licencias OFL. Incluidas en la caché y en la exportación autónoma, permiten usar los estilos sin conexión tras la primera carga.
+
+### Cuaderno ilustrado
+
+Cuaderno prestado usa la fuente local Nothing You Could Do (`HP Journal`, licencia OFL), tinta grafito y acentos de acuarela azul, coral, salvia y ocre, con paletas específicas clara y oscura. Sus portadas muestran las ilustraciones decorativas de `assets/journal/` y un recorte de guía, y los controles, menús, notas, fichas, marcadores y miniaturas comparten ese lenguaje. Las ilustraciones se identifican en los créditos; las fotografías de las paradas conservan sus fuentes originales. En oscuro la ilustración aparece como una lámina clara sobre el papel oscuro.
+
+Las ilustraciones son decorativas y no añaden trazados o puntos al mapa de navegación. El esquema sobre las fotos sigue usando las coordenadas de las paradas. Cambiar a Esencial o Patrimonio restaura su composición y sus títulos. Se mantiene la preferencia del usuario, y las nuevas fuentes e ilustraciones se incluyen en la caché y la exportación autónoma.

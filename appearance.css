@@ -91,46 +91,95 @@ html[data-hp-skin=esencial] .look-box{background:transparent;border-left:2px sol
 html[data-hp-skin=esencial] .hp-menu-heading>span{font-weight:300}
 html[data-hp-skin=esencial] .stop-figure{height:360px}
 html[data-hp-skin=esencial] .hero-bottom{letter-spacing:0;text-transform:lowercase}
-/* CUADERNO PRESTADO — paper, handwritten headings, photo prints and margin notes. */
-html[data-hp-skin=cuaderno] body{background-image:radial-gradient(var(--line) .45px,transparent .6px);background-size:6px 6px}
-html[data-hp-skin=cuaderno] :is(#homeView,#guideView,.home-body,.stop-body,.hero){background-color:var(--hp-bg);background-image:radial-gradient(var(--line) .45px,transparent .6px);background-size:6px 6px}
-html[data-hp-skin=cuaderno] #homeView .hero{grid-template-areas:'eyebrow' 'title' 'copy' 'photo' 'tags' 'actions' 'foot';border-left:1px solid var(--line)}
-html[data-hp-skin=cuaderno] #homeView .hero h1{font-size:clamp(52px,6.6vw,85px);font-weight:400;transform:rotate(-1deg);padding-bottom:10px}
-html[data-hp-skin=cuaderno] #homeView :is(.hero-photo,.hero-photo-previous){width:92%;justify-self:center;height:420px;transform:rotate(-1.5deg);border:12px solid var(--hp-surface);border-bottom-width:28px;box-shadow:0 3px 12px #0002;margin:16px 0}
-html[data-hp-skin=cuaderno] .hero::after{content:'';grid-area:photo;z-index:4;align-self:start;justify-self:start;margin:14px 0 0 3%;width:86px;height:25px;background:var(--pale);opacity:.85;transform:rotate(-25deg);pointer-events:none}
-html[data-hp-skin=cuaderno] :is(.brand,.hero-copy,.hero-bottom,.hero-route-button,.button,.text-button,.step-nav button,.stop-subtitle,.eyebrow,.route-facts span){font-family:'HP Hand',cursive}
+/* CUADERNO PRESTADO — illustrated travel diary, graphite, watercolor and scraps. */
+.journal-cover{display:none}
+html[data-hp-skin=cuaderno] body{background-image:repeating-linear-gradient(0deg,#71685803 0 1px,transparent 1px 5px)}
+html[data-hp-skin=cuaderno] :is(#homeView,#guideView,.home-body,.stop-body,.hero){background-color:var(--hp-bg);background-image:repeating-linear-gradient(0deg,#71685803 0 1px,transparent 1px 5px)}
+html[data-hp-skin=cuaderno] :is(.brand,.footer-brand,.hp-menu-heading>span){font-family:'HP Journal',cursive;font-weight:400}
 html[data-hp-skin=cuaderno] .brand{font-size:21px}
-html[data-hp-skin=cuaderno] .hero-copy{font-size:24px}
-html[data-hp-skin=cuaderno] .hero .eyebrow{font-size:16px;letter-spacing:.04em}
-html[data-hp-skin=cuaderno] .hero-bottom{font-size:18px;letter-spacing:0;text-transform:none}
-html[data-hp-skin=cuaderno] :is(.hero-route-button,.button,.step-nav button){font-size:22px}
-html[data-hp-skin=cuaderno] :is(.button.primary,.step-next){background:var(--pale);color:var(--blue);border:1px solid var(--line);border-radius:3% 6% 4% 2%;box-shadow:1px 2px 3px #0001}
-html[data-hp-skin=cuaderno] :is(.hero-tags,.route-switch){font-family:'HP Hand',cursive}
-html[data-hp-skin=cuaderno] .hero-tags span{font-size:18px;transform:rotate(-1deg)}
-html[data-hp-skin=cuaderno] .stop-figure{height:440px;width:calc(100% - 70px);border:12px solid var(--hp-surface);border-bottom-width:28px;transform:rotate(-1deg);box-shadow:0 3px 12px #0002;overflow:visible}
-html[data-hp-skin=cuaderno] .stop-figure::after{content:'';position:absolute;z-index:4;top:-14px;right:8%;width:78px;height:26px;background:var(--pale);opacity:.88;transform:rotate(12deg);pointer-events:none}
-html[data-hp-skin=cuaderno] .stop-figure figcaption{font-family:'HP Hand',cursive;font-size:14px}
-html[data-hp-skin=cuaderno] .stop-progress-badge{transform:rotate(1deg);border:1px solid var(--line);border-radius:45% 7% 40% 8%}
-html[data-hp-skin=cuaderno] .route-position{transform:rotate(1deg);border-radius:5% 3% 6% 2%;box-shadow:1px 2px 4px #0002}
-html[data-hp-skin=cuaderno] .route-position-line{stroke-dasharray:3 3;stroke-width:1.5}
-html[data-hp-skin=cuaderno] .stop-photo-thumbnail{padding:4px 4px 7px;border-radius:0;box-shadow:0 2px 5px #0002}
+html[data-hp-skin=cuaderno] .topbar{border-bottom-color:color-mix(in srgb,var(--ink) 20%,transparent)}
+html[data-hp-skin=cuaderno] .route-switch{font-family:var(--hp-body)}
+html[data-hp-skin=cuaderno] .route-switch a{background:transparent;border-color:transparent;font-size:15px}
+html[data-hp-skin=cuaderno] .route-switch a[aria-current=page]{background:var(--hp-surface);border-color:var(--line);border-bottom-color:var(--ink);transform:rotate(-.6deg);box-shadow:1px 2px 3px #00000008}
+html[data-hp-skin=cuaderno] #homeView .hero{position:relative;grid-template-areas:'eyebrow' 'title' 'copy' 'photo' 'tags' 'actions' 'foot';gap:18px;border:0;padding:40px 42px 24px;overflow:visible}
+html[data-hp-skin=cuaderno] #homeView :is(.hero-photo,.hero-photo-previous){display:none}
+html[data-hp-skin=cuaderno] .hero::after{display:none}
+html[data-hp-skin=cuaderno] #homeView .hero h1{font-family:'HP Journal',cursive;font-size:clamp(62px,7vw,100px);font-weight:400;line-height:1.35;letter-spacing:-.06em;transform:rotate(-1.2deg);padding:0 0 6px;max-width:100%;color:var(--ink)}
+html[data-hp-skin=cuaderno] .hero .eyebrow{font:400 12px/1.4 var(--hp-body);letter-spacing:.15em;color:var(--muted)}
+html[data-hp-skin=cuaderno] .hero-copy{font:400 18px/1.65 var(--hp-body);max-width:540px;color:var(--ink)}
+html[data-hp-skin=cuaderno] .journal-cover{display:block;position:relative;grid-area:photo;min-width:0;margin:0 -16px 10px;align-self:center;isolation:isolate;animation:journal-arrival 320ms ease-in-out}
+.journal-cover-art{display:block;width:100%;height:auto;max-height:490px;object-fit:contain;pointer-events:none}
+.journal-cover-label{position:absolute;color:#61594f;font:400 clamp(13px,1.5vw,19px)/1.3 'HP Journal',cursive;white-space:nowrap;transform:rotate(-4deg);pointer-events:none}
+.journal-label-one{left:6%;top:57%}
+.journal-label-two{right:1%;top:61%;transform:rotate(3deg)}
+.journal-label-three{left:44%;bottom:0;transform:rotate(-2deg)}
+body[data-route=ricote] .journal-label-one{left:39%;top:47%}
+body[data-route=ricote] .journal-label-two{right:auto;left:8%;top:57%;transform:rotate(-5deg)}
+body[data-route=ricote] .journal-label-three{left:auto;right:5%;bottom:0}
+.journal-route-slip{position:absolute;top:-20px;right:2%;z-index:2;width:70px;min-height:103px;padding:10px 6px 6px;background:linear-gradient(165deg,#e1edf0 0 30%,#f8f2e3 31% 83%,#c7d8db 84%);border:1px solid #d6ccba;box-shadow:1px 3px 4px #0002;transform:rotate(8deg);color:#4d5857;display:flex;flex-direction:column;justify-content:space-between;text-align:center;pointer-events:none}
+.journal-route-slip::after{content:'';position:absolute;right:-1px;top:-1px;border-style:solid;border-width:0 16px 16px 0;border-color:transparent #fffaf0 #cfc6b4 transparent}
+.journal-route-slip span{font:500 9px/1.4 var(--hp-body);letter-spacing:.08em}
+.journal-route-slip small{font:400 8px/1.2 var(--hp-body)}
+.journal-route-slip i{display:block;height:35px;margin:6px -2px;background:url('assets/journal/cartagena.webp') center 32%/130px auto no-repeat}
+body[data-route=ricote] .journal-route-slip i{background-image:url('assets/journal/ricote.webp')}
+html[data-hp-skin=cuaderno][data-hp-mode=dark] .journal-cover{background:#e8e1d3;border-radius:4px;padding:8px;box-shadow:0 3px 10px #0002}
+html[data-hp-skin=cuaderno] .hero-tags{gap:10px 14px;align-items:center;font-family:var(--hp-body)}
+html[data-hp-skin=cuaderno] .hero-tags span{font:400 15px/1.4 var(--hp-body);padding:7px 12px;color:var(--ink);background:color-mix(in srgb,var(--journal-blue) 40%,var(--hp-surface));transform:rotate(-1.5deg);border-radius:1% 4% 2% 5%;box-shadow:0 1px 2px #00000008}
+html[data-hp-skin=cuaderno] .hero-tags span:nth-child(2n){background:color-mix(in srgb,var(--journal-ochre) 45%,var(--hp-surface));transform:rotate(1deg)}
+html[data-hp-skin=cuaderno] .hero-tags span:nth-child(3n){background:color-mix(in srgb,var(--journal-sage) 45%,var(--hp-surface))}
+html[data-hp-skin=cuaderno] .hero-route-actions{border:0;gap:12px;padding:8px 0 0}
+html[data-hp-skin=cuaderno] .hero-route-button{font:400 17px/1.3 var(--hp-body);justify-content:center;flex:0 1 190px;min-height:48px;padding:10px 18px;border:1px solid var(--ink);border-radius:11px 16px 10px 13px;background:transparent}
+html[data-hp-skin=cuaderno] .hero-bottom{font:400 17px/1.5 'HP Journal',cursive;letter-spacing:0;text-transform:none;color:var(--muted)}
+html[data-hp-skin=cuaderno] .home-actions{padding-top:8px;border:0;gap:16px}
+html[data-hp-skin=cuaderno] .button{font:400 17px/1.4 var(--hp-body);border:1px solid var(--line);border-radius:5px 9px 5px 8px;background:transparent;color:var(--ink)}
+html[data-hp-skin=cuaderno] .button.primary{background:color-mix(in srgb,var(--journal-ochre) 65%,var(--hp-surface));color:var(--ink);border-color:transparent;box-shadow:1px 2px 3px #0001;font-family:'HP Journal',cursive;font-size:21px;transform:rotate(-.6deg)}
+html[data-hp-skin=cuaderno] .button.secondary{border-color:var(--line);background:transparent}
+html[data-hp-skin=cuaderno] .text-button{font-family:var(--hp-body);font-size:15px}
+html[data-hp-skin=cuaderno] :is(.intro h2,.section-heading h2,.take-along h2,.highlight h3,.place-detail h3){font-family:'HP Journal',cursive;font-weight:400;line-height:1.4;letter-spacing:-.045em;color:var(--ink)}
+html[data-hp-skin=cuaderno] .route-facts strong{font:400 32px/1.3 'HP Journal',cursive;color:var(--ink)}
+html[data-hp-skin=cuaderno] .route-facts span{font:400 14px/1.5 var(--hp-body)}
+html[data-hp-skin=cuaderno] .stop-figure{height:440px;width:calc(100% - 60px);margin-top:30px;border:10px solid var(--hp-surface);border-bottom-width:22px;transform:rotate(-.7deg);box-shadow:0 2px 8px #0002;overflow:visible}
+html[data-hp-skin=cuaderno] .stop-figure::after{content:'';position:absolute;z-index:4;top:-18px;left:42%;width:80px;height:24px;background:color-mix(in srgb,var(--journal-ochre) 45%,var(--hp-surface));opacity:.8;transform:rotate(4deg);pointer-events:none}
+html[data-hp-skin=cuaderno] .stop-figure figcaption{font:400 13px/1.45 var(--hp-body);padding-inline:15px}
+html[data-hp-skin=cuaderno] .stop-progress-badge{transform:rotate(.7deg);border:0;border-radius:2px 5px 1px 4px;background:color-mix(in srgb,var(--journal-ochre) 30%,var(--hp-surface));box-shadow:1px 2px 4px #0001}
+html[data-hp-skin=cuaderno] .route-position{transform:rotate(.7deg);border-radius:2px 5px 2px 4px;box-shadow:1px 2px 4px #0001}
+html[data-hp-skin=cuaderno] .route-position-line{stroke-dasharray:3 3;stroke-width:1.2}
+html[data-hp-skin=cuaderno] .stop-photo-thumbnail{padding:3px 3px 6px;border-radius:1px;background:var(--hp-surface);box-shadow:0 1px 4px #0002}
 html[data-hp-skin=cuaderno] .stop-photo-thumbnail:nth-child(odd){transform:rotate(-1deg)}
 html[data-hp-skin=cuaderno] .stop-photo-thumbnail:nth-child(even){transform:rotate(1deg)}
+html[data-hp-skin=cuaderno] .stop-body{position:relative;padding-top:30px}
+html[data-hp-skin=cuaderno] .stop-body h1{font:400 clamp(42px,5.5vw,69px)/1.4 'HP Journal',cursive;letter-spacing:-.055em;color:var(--ink);margin-bottom:4px}
+html[data-hp-skin=cuaderno] .stop-title-row{position:relative}
+html[data-hp-skin=cuaderno] .stop-title-row::after{content:'';position:absolute;left:0;bottom:-4px;width:110px;height:7px;background:color-mix(in srgb,var(--journal-sage) 60%,transparent);transform:rotate(-1deg);border-radius:50%;pointer-events:none}
+html[data-hp-skin=cuaderno] .stop-subtitle{font:400 18px/1.6 var(--hp-body);margin-top:16px}
+html[data-hp-skin=cuaderno] .eyebrow{font:400 13px/1.5 var(--hp-body);letter-spacing:.06em;text-transform:none;color:var(--muted)}
+html[data-hp-skin=cuaderno] .stop-time{font-size:13px}
+html[data-hp-skin=cuaderno] .story-block{border-top:0}
+html[data-hp-skin=cuaderno] .story-block>.eyebrow{display:inline-block;padding:0 8px 2px;margin-left:-8px;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--journal-blue) 40%,transparent) 63%);font-family:'HP Journal',cursive;font-size:20px;letter-spacing:0}
+html[data-hp-skin=cuaderno] .history{font-size:18px;line-height:1.85}
+html[data-hp-skin=cuaderno] .look-box{position:relative;border:0;border-radius:3px 8px 4px 7px;background:color-mix(in srgb,var(--journal-coral) 35%,var(--hp-surface));padding:24px 145px 24px 20px;transform:rotate(-.35deg);box-shadow:1px 2px 4px #00000009}
+html[data-hp-skin=cuaderno] .look-box>svg{display:none}
+html[data-hp-skin=cuaderno] .look-box::after{content:'';position:absolute;right:8px;bottom:8px;width:115px;height:100px;background:url('assets/journal/cartagena.webp') 50% 9%/280px auto no-repeat;opacity:.65;pointer-events:none}
+html[data-hp-skin=cuaderno] body[data-route=ricote] .look-box::after{background-image:url('assets/journal/ricote.webp');background-position:100% 100%}
+html[data-hp-skin=cuaderno] :is(.look-box h2,.visit-block h2,.stop-places>h2){font:400 26px/1.45 'HP Journal',cursive;letter-spacing:-.03em;color:var(--ink)}
+html[data-hp-skin=cuaderno] .look-box p{font:400 17px/1.75 var(--hp-body)}
+html[data-hp-skin=cuaderno] .highlight-image{border:7px solid var(--hp-surface);border-bottom-width:17px;box-shadow:0 2px 6px #0002;transform:rotate(-.8deg)}
+html[data-hp-skin=cuaderno] .highlight:nth-child(even) .highlight-image{transform:rotate(.8deg)}
+html[data-hp-skin=cuaderno] .highlight h3{font-size:29px}
+html[data-hp-skin=cuaderno] .trip-note{background:color-mix(in srgb,var(--journal-blue) 25%,var(--hp-surface));transform:rotate(.25deg);border-radius:2px 6px 3px 5px}
+html[data-hp-skin=cuaderno] .trip-note h3{font:400 25px/1.5 'HP Journal',cursive}
+html[data-hp-skin=cuaderno] :is(.dialog-header h2,.map-header h2,.map-sheet h3){font:400 34px/1.4 'HP Journal',cursive;color:var(--ink)}
+html[data-hp-skin=cuaderno] .list-stop img{border:3px solid var(--hp-surface);transform:rotate(-1.5deg);box-shadow:0 1px 3px #0002}
+html[data-hp-skin=cuaderno] .list-stop .number{font:400 24px/1 'HP Journal',cursive}
+html[data-hp-skin=cuaderno] .topbar nav.hp-dropdown{border-radius:3px 5px 2px 4px;box-shadow:3px 5px 16px #0002}
+html[data-hp-skin=cuaderno] .hp-menu-label strong{font:400 20px/1.45 'HP Journal',cursive}
+html[data-hp-skin=cuaderno] .route-pin{border-radius:42% 48% 43% 46%;background:var(--hp-surface);color:var(--blue);border:1.4px solid var(--blue);font:400 16px/1 'HP Journal',cursive}
+html[data-hp-skin=cuaderno] .step-nav button{font:400 16px/1.4 var(--hp-body);border:1px solid var(--ink);border-radius:12px 16px 11px 14px;background:transparent;color:var(--ink);box-shadow:none}
+html[data-hp-skin=cuaderno] .step-nav .step-counter{border:0;border-radius:0}
+html[data-hp-skin=cuaderno] .step-nav{box-shadow:0 -2px 12px #00000005}
+@keyframes journal-arrival{from{opacity:0}to{opacity:1}}
+
 html[data-hp-skin=patrimonio] .route-position{border-radius:0;box-shadow:none}
-html[data-hp-skin=cuaderno] .look-box{background:transparent;border-left:2px solid var(--blue);padding:12px 20px;transform:rotate(-.5deg)}
-html[data-hp-skin=cuaderno] .look-box p{font-family:'HP Hand',cursive;font-size:24px;line-height:1.55}
-html[data-hp-skin=cuaderno] .look-box h2{font-size:27px}
-html[data-hp-skin=cuaderno] .highlight-image{border:8px solid var(--hp-surface);border-bottom-width:22px;box-shadow:0 2px 6px #0002;transform:rotate(-1deg)}
-html[data-hp-skin=cuaderno] .highlight:nth-child(even) .highlight-image{transform:rotate(1deg)}
-html[data-hp-skin=cuaderno] .highlight h3{font-size:32px}
-html[data-hp-skin=cuaderno] .trip-note{background:var(--pale);transform:rotate(.4deg)}
-html[data-hp-skin=cuaderno] .trip-note h3{font:400 28px/1.2 'HP Hand',cursive}
-html[data-hp-skin=cuaderno] :is(.dialog-header h2,.map-header h2){font-size:38px}
-html[data-hp-skin=cuaderno] .list-stop img{border:3px solid var(--hp-surface);transform:rotate(-2deg);box-shadow:0 1px 3px #0002}
-html[data-hp-skin=cuaderno] .list-stop .number{font:400 24px/1 'HP Hand',cursive}
-html[data-hp-skin=cuaderno] .topbar nav.hp-dropdown{border-radius:4px;box-shadow:3px 5px 16px #0002}
-html[data-hp-skin=cuaderno] .hp-menu-label strong{font:400 23px/1.2 'HP Hand',cursive}
-html[data-hp-skin=cuaderno] .route-pin{border-radius:42% 48% 43% 46%;background:var(--hp-surface);color:var(--blue);border:1.5px solid var(--blue);font:400 19px/1 'HP Hand',cursive}
 /* PATRIMONIO — the revised white institutional direction, without ornament. */
 html[data-hp-skin=patrimonio] #homeView .hero{grid-template-areas:'eyebrow' 'title' 'copy' 'photo' 'tags' 'actions' 'foot';gap:30px;padding-top:68px}
 html[data-hp-skin=patrimonio] #homeView .hero h1{font-size:clamp(65px,8vw,112px);line-height:.98;font-weight:300;letter-spacing:-.02em;max-width:800px}
@@ -224,15 +273,6 @@ html[data-hp-skin=patrimonio] .map-sheet h3{font-size:34px}
  html[data-hp-skin] .look-box{padding:20px 16px}
  html[data-hp-skin] .highlight{min-width:76vw}
  html[data-hp-skin] .highlight-grid{gap:22px;padding-top:6px}
- html[data-hp-skin=cuaderno] #homeView .hero h1{font-size:54px}
- html[data-hp-skin=cuaderno] #homeView :is(.hero-photo,.hero-photo-previous){height:300px;border-width:9px;border-bottom-width:24px}
- html[data-hp-skin=cuaderno] .hero-copy{font-size:23px}
- html[data-hp-skin=cuaderno] .hero-tags span{font-size:18px}
- html[data-hp-skin=cuaderno] .hero-route-button{font-size:23px}
- html[data-hp-skin=cuaderno] .home-actions .button{font-size:22px}
- html[data-hp-skin=cuaderno] .stop-figure{margin:28px 30px 0;width:calc(100% - 60px);height:300px;border-width:9px;border-bottom-width:24px}
- html[data-hp-skin=cuaderno] .stop-body h1{font-size:49px}
- html[data-hp-skin=cuaderno] .look-box p{font-size:23px}
  html[data-hp-skin=patrimonio] #homeView .hero{padding-top:50px;gap:28px}
  html[data-hp-skin=patrimonio] #homeView .hero h1{font-size:72px}
  html[data-hp-skin=patrimonio] .hero-tags span{font-size:15px}
@@ -249,3 +289,42 @@ html[data-hp-skin=patrimonio] .map-sheet h3{font-size:34px}
 html[data-hp-skin=cuaderno] :is(.stop-body h1,.intro h2,.section-heading h2,.take-along h2,.place-detail h3){font-weight:400}
 html[data-hp-skin] #guideTools .nav-button{display:inline-flex;align-items:center;gap:8px}
 html[data-hp-skin=patrimonio] #guideTools .map-button{border:0;border-radius:0}
+
+/* Illustrated journal preview and responsive paper layout. */
+.skin-preview[data-hp-layout=journal]{background-image:repeating-linear-gradient(0deg,#71685803 0 1px,transparent 1px 5px);grid-template-areas:'brand' 'title' 'copy' 'photo' 'tools' 'start'}
+.skin-preview[data-hp-layout=journal] .mini-photo{background-image:url('assets/journal/cartagena.webp')!important;background-size:contain;background-repeat:no-repeat;transform:none;border:0;box-shadow:none}
+body[data-route=ricote] .skin-preview[data-hp-layout=journal] .mini-photo{background-image:url('assets/journal/ricote.webp')!important}
+.skin-preview[data-hp-layout=journal] .mini-photo::after{display:none}
+.skin-preview[data-hp-layout=journal] .mini-title{font:400 32px/1.3 'HP Journal',cursive;letter-spacing:-.05em}
+.skin-preview[data-hp-layout=journal] .mini-copy{font:400 13px/1.3 var(--hp-body)}
+.skin-preview[data-hp-layout=journal] .mini-start{font:400 18px/1.3 'HP Journal',cursive;background:color-mix(in srgb,var(--journal-ochre) 50%,var(--hp-surface));padding-left:8px;border:0}
+.skin-preview[data-hp-layout=journal][data-hp-mode=dark] .mini-photo{background-color:#e8e1d3}
+@media(min-width:1000px){html[data-hp-skin=cuaderno] #homeView .hero{grid-template-columns:1fr 1.15fr;grid-template-areas:'eyebrow photo' 'title photo' 'copy photo' 'tags tags' 'actions actions' 'foot foot';column-gap:40px}.journal-cover-art{max-height:440px}}
+@media(max-width:600px){
+ html[data-hp-skin=cuaderno] #homeView .hero{padding:30px 24px 18px;gap:16px}
+ html[data-hp-skin=cuaderno] #homeView .hero h1{font-size:clamp(48px,14vw,64px);line-height:1.3;letter-spacing:-.065em}
+ html[data-hp-skin=cuaderno] .hero-copy{font:400 16px/1.65 var(--hp-body)}
+ html[data-hp-skin=cuaderno] .hero .eyebrow{font-size:11px}
+ html[data-hp-skin=cuaderno] .journal-cover{margin:8px -12px 10px}
+ html[data-hp-skin=cuaderno] .journal-cover-label{font-size:13px}
+ html[data-hp-skin=cuaderno] .journal-route-slip{width:53px;min-height:78px;padding:7px 4px 4px;top:-16px;right:1%}
+ html[data-hp-skin=cuaderno] .journal-route-slip small{font-size:6px}
+ html[data-hp-skin=cuaderno] .journal-route-slip span{font-size:7px}
+ html[data-hp-skin=cuaderno] .journal-route-slip i{height:24px;margin:3px -2px;background-size:100px auto}
+ html[data-hp-skin=cuaderno] .hero-tags{gap:9px}
+ html[data-hp-skin=cuaderno] .hero-tags span{font:400 14px/1.4 var(--hp-body);padding:6px 9px}
+ html[data-hp-skin=cuaderno] .hero-route-button{font-size:16px;flex:1;padding:9px 13px}
+ html[data-hp-skin=cuaderno] .hero-bottom{font-size:15px;line-height:1.6}
+ html[data-hp-skin=cuaderno] .home-actions .button{font-size:16px}
+ html[data-hp-skin=cuaderno] .home-actions .button.primary{font-size:20px}
+ html[data-hp-skin=cuaderno] .stop-figure{margin:26px 24px 0;width:calc(100% - 48px);height:300px;border-width:7px;border-bottom-width:16px}
+ html[data-hp-skin=cuaderno] .stop-body{padding-top:24px}
+ html[data-hp-skin=cuaderno] .stop-body h1{font-size:40px;line-height:1.4}
+ html[data-hp-skin=cuaderno] .stop-subtitle{font-size:17px;line-height:1.6}
+ html[data-hp-skin=cuaderno] .look-box{padding:18px 83px 18px 17px}
+ html[data-hp-skin=cuaderno] .look-box::after{width:69px;height:90px;right:3px;background-size:210px auto}
+ html[data-hp-skin=cuaderno] .look-box p{font:400 16px/1.75 var(--hp-body)}
+ html[data-hp-skin=cuaderno] .look-box h2{font-size:23px}
+ html[data-hp-skin=cuaderno] .stop-figure figcaption{font-size:12px;line-height:1.5}
+}
+@media(prefers-reduced-motion:reduce){html[data-hp-skin=cuaderno] .journal-cover{animation:none}}

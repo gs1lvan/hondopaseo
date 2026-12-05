@@ -264,3 +264,12 @@ Cada imagen conserva su licencia de origen. Se han redimensionado y convertido a
 | Ricote 7 | Noria de la Hoya de Don García, en la Ruta de las Norias de Abarán. | INFOABARAN | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Original](https://commons.wikimedia.org/wiki/File:NORIA_HOYA_D._GARCIA.jpg) |
 | Ricote 8 | Melocotoneros en flor con el Almorchón al fondo, en el entorno de Cieza. Paisaje estacional. | Lionni | Public domain | [Original](https://commons.wikimedia.org/wiki/File:Cieza_Almorchon_y_melocotoneros.jpg) |
 | Ricote 8 | Detalle de la torre de la Basílica de la Asunción de Cieza. | Gregorico | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Original](https://commons.wikimedia.org/wiki/File:Torredelaasuncion.jpg) |
+
+## Cuaderno ilustrado
+
+Ilustraciones decorativas creadas para HondoPaseo con ayuda de IA, como interpretación de elementos de las rutas. No son fotografías ni cartografía de navegación.
+
+- **Cartagena**: referencia fotográfica de Juan Sáez, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0). [Fuente original](https://commons.wikimedia.org/wiki/File:Cartagena_palacio_consistorial5.jpg). Adaptación ilustrada; se conserva la atribución y la licencia de la referencia.
+- **Valle de Ricote**: referencia fotográfica de INFOABARAN, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Fuente original](https://commons.wikimedia.org/wiki/File:NORIA_HOYA_D._GARCIA.jpg). Adaptación ilustrada; se conserva la atribución y la licencia de la referencia.
+
+Tipografía manuscrita Nothing You Could Do, de Kimberly Geswein, distribuida con SIL Open Font License 1.1. Se aloja en formato WOFF y su licencia se incluye en `assets/fonts/OFL-journal-hand.txt`.
