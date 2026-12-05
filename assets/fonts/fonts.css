@@ -80,3 +80,5 @@
 @font-face {font-family:'HP Heritage';font-style:normal;font-weight:300 700;font-display:swap;src:url(heritage.woff) format('woff');}
 @font-face {font-family:'HP Reading';font-style:normal;font-weight:200 900;font-display:swap;src:url(reading.woff) format('woff');}
 @font-face {font-family:'HP Journal';font-style:normal;font-weight:400;font-display:swap;src:url(journal-hand.woff) format('woff');}
+
+@font-face{font-family:'HP Caveat';font-style:normal;font-weight:400;font-display:swap;src:url(caveat.woff) format('woff')}

@@ -41,7 +41,7 @@ def main():
     fonts = (ROOT / 'assets/fonts/fonts.css').read_text(encoding='utf-8')
     for font in (ROOT / 'assets/fonts').glob('*.woff'):
         fonts = fonts.replace('url(' + font.name + ')', 'url(data:font/woff;base64,' + encode_file(font) + ')')
-    appearance_css = (ROOT / 'appearance.css').read_text(encoding='utf-8').replace("@import url('assets/fonts/fonts.css');", fonts)
+    appearance_css = re.sub(r"@import url\('assets/fonts/fonts\.css(?:\?[^']*)?'\);", lambda match: fonts, (ROOT / 'appearance.css').read_text(encoding='utf-8'))
     page = re.sub(r'<link rel="stylesheet" href="appearance\.css(?:\?[^"]*)?">', lambda match: '<style>' + appearance_css + '</style>', page)
     appearance_js = (ROOT / 'appearance.js').read_text(encoding='utf-8')
     page = re.sub(r'<script src="appearance\.js(?:\?[^"]*)?"></script>', lambda match: '<script>' + appearance_js.replace('</script', '<\\/script') + '</script>', page)

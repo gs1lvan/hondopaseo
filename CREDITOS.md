@@ -277,3 +277,5 @@ Tipografía manuscrita Nothing You Could Do, de Kimberly Geswein, distribuida co
 ## Acuarelas de las paradas
 
 Las 69 adaptaciones de `assets/watercolor/` se han creado con ayuda de IA a partir de las fotografías identificadas en `photos.json` y `ricote-photos.json`, mediante transferencia a acuarela con trazo fino, papel marfil y pigmentos suaves. Cada entrada relaciona el archivo original con `watercolorFile` y `watercolorThumbnail`. Las adaptaciones conservan la autoría de referencia, el enlace de origen y la licencia del original, incluidas las condiciones de compartir igual cuando corresponden. Las miniaturas son versiones reducidas de esas acuarelas. Son interpretaciones artísticas y pueden simplificar detalles; las vistas históricas conservan su indicación de archivo.
+
+Tipografía manuscrita actual de Cuaderno prestado: Caveat, peso 400. La fuente se aloja en `assets/fonts/caveat.woff`, con SIL Open Font License 1.1 en `assets/fonts/caveat-OFL.txt`. Se utiliza en títulos, rótulos y anotaciones de ambas rutas, en claro y oscuro.

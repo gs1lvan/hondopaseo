@@ -5,7 +5,7 @@
   const root = document.documentElement;
   const skins = [
     {id:'esencial',name:'Esencial',description:'Espacio, luz y lo esencial. Títulos finos e iconos sintéticos.',layout:'essential',font:'HP Essential',icons:'line',bg:'#fafbf9',ink:'#303630',accent:'#58684b'},
-    {id:'cuaderno',name:'Cuaderno prestado',description:'Un diario ilustrado. Acuarelas, recortes y apuntes al margen.',layout:'journal',font:'HP Journal',icons:'sketch',bg:'#fbf8f2',ink:'#484741',accent:'#5b635b'},
+    {id:'cuaderno',name:'Cuaderno prestado',description:'Un diario ilustrado. Acuarelas, recortes y apuntes al margen.',layout:'journal',font:'HP Caveat',icons:'sketch',bg:'#fbf8f2',ink:'#484741',accent:'#5b635b'},
     {id:'patrimonio',name:'Patrimonio',description:'Una guía institucional limpia. Serif fina, azul tinta y grandes blancos.',layout:'heritage',font:'HP Heritage',icons:'institutional',bg:'#ffffff',ink:'#292b2d',accent:'#203449'}
   ];
   // Old styles migrate to their closest current family. No obsolete cards remain.
