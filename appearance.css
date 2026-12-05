@@ -333,3 +333,8 @@ body[data-route=ricote] .skin-preview[data-hp-layout=journal] .mini-photo{backgr
 html[data-hp-skin=cuaderno] .journal-cover.journal-cover-single{margin-inline:0;background:transparent;padding:0;border-radius:0;box-shadow:none}
 body[data-route=cartagena] .skin-preview[data-hp-layout=journal] .mini-photo{background-image:url('assets/watercolor/cartagena-1-0.webp')!important}
 body[data-route=ricote] .skin-preview[data-hp-layout=journal] .mini-photo{background-image:url('assets/watercolor/ricote-4-0.webp')!important}
+
+/* Overlay the same action on the photograph or journal watercolor in every skin. */
+html[data-hp-skin] #homeView .hero-start{position:relative;inset:auto;grid-area:photo;align-self:end;justify-self:center;margin:0 16px 22px;z-index:4}
+html[data-hp-skin=cuaderno] #homeView .hero-start{font:400 23px/1.2 'HP Caveat',cursive}
+@media(max-width:600px){html[data-hp-skin] #homeView .hero-start{margin-bottom:18px}}

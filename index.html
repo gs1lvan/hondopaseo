@@ -5,10 +5,10 @@
   <meta name="theme-color" content="#102e46"><meta name="description" content="Un paseo circular por Cartagena con 15 paradas, fotografías, historias y un mapa para descubrir la ciudad a tu ritmo.">
   <title>Cartagena a pie · Quince historias junto al mar</title>
   <link rel="icon" href="assets/icon-port-48.png" type="image/png" sizes="48x48"><link rel="icon" href="assets/icon.svg?v=port-1" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/icon-port-180.png" sizes="180x180"><link rel="manifest" href="manifest.webmanifest?v=port-1">
-  <link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css?v=ricote-label-18"><link rel="stylesheet" href="rutas.css?v=hp-home-10">
-  <link rel="stylesheet" href="appearance.css?v=caveat-12">
-  <script src="appearance.js?v=port-logo-11"></script>
-  <script src="assets/leaflet.js" defer></script><script src="route-progress.js?v=skins-7" defer></script><script src="app.js?v=stop-labels-21" defer></script><script src="menu.js?v=skins-2" defer></script><script src="swipe.js?v=inline-photos-13" defer></script>
+  <link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css?v=cover-start-19"><link rel="stylesheet" href="rutas.css?v=hp-home-10">
+  <link rel="stylesheet" href="appearance.css?v=cover-start-13">
+  <script src="appearance.js?v=cover-start-12"></script>
+  <script src="assets/leaflet.js" defer></script><script src="route-progress.js?v=cover-start-8" defer></script><script src="app.js?v=stop-labels-21" defer></script><script src="menu.js?v=skins-2" defer></script><script src="swipe.js?v=inline-photos-13" defer></script>
 </head>
 <body data-route="cartagena" data-guide="data.json?v=fixed-routes-2" data-photos="photos.json?v=watercolor-5">
   <a class="skip" href="#main">Ir al contenido</a>
@@ -26,9 +26,10 @@
         <img id="heroPhoto" alt="Puerto de Cartagena" class="hero-photo" fetchpriority="high">
         <div class="hero-shade"></div>
         <div class="hero-content"><p class="eyebrow light">CARTAGENA · REGIÓN DE MURCIA</p><h1>Cartagena,<br><em>paso a paso.</em></h1><p class="hero-copy">Del mar a la ciudad romana.<br>Quince historias para mirar con otros ojos.</p><div class="hero-tags"><span>Ruta circular</span><span data-route-distance hidden></span><span>Un día, sin prisas</span></div><div class="hero-route-actions" role="group" aria-label="Explorar la ruta"><button id="listButton" class="hero-route-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg>Paradas</button><button id="mapButton" class="hero-route-button hero-route-map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18-6 3V6l6-3 6 3 6-3v15l-6 3-6-3Zm0 0V3m6 3v15"/></svg>Mapa</button></div></div>
+        <button class="button primary hero-start" id="startButton">Iniciar ruta</button>
         <span class="hero-bottom">UN PASEO ENTRE DOS MIL AÑOS DE HISTORIA</span>
       </div>
-      <div class="home-actions"><button class="button primary" id="startButton">Iniciar paseo</button><button class="button secondary" id="homeMapButton">Ver el recorrido</button></div>
+      <div class="home-actions"><button class="button secondary" id="homeMapButton">Ver el recorrido</button></div>
       <div class="home-body">
         <section class="intro"><p class="eyebrow">EL MAR ES SOLO EL PRINCIPIO</p><h2>Una vuelta por la ciudad.<br>Mucho que descubrir.</h2><p>Empiezas y terminas en el puerto. Entre medias, el anfiteatro, la casa de Isaac Peral, plazas modernistas y calles para perder la noción del tiempo.</p><p class="soft">Abre una parada, descubre su historia y sigue con «Siguiente». El mapa te acompaña durante todo el paseo.</p></section>
         <div class="route-facts"><div><strong>15</strong><span>paradas con historia</span></div><div><strong>3,9 <small>km</small></strong><span>de recorrido circular</span></div><div><strong>A tu ritmo</strong><span>con pausas para disfrutar</span></div></div>

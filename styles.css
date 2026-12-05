@@ -96,3 +96,6 @@ body[data-route="ricote"] .topbar .hp-menu-shell{min-width:0;flex-shrink:1;paddi
 body[data-route="ricote"] .hp-brand,body[data-route="ricote"] .hp-brand>span{min-width:0}
 .brand-route-description{max-width:34ch;white-space:normal;text-align:left}
 @media(max-width:600px){body[data-route="ricote"] .topbar{min-height:66px}}
+
+/* Shared cover action uses the existing route-start control and session progress. */
+.hero-start{position:absolute;bottom:26px;left:0;right:0;z-index:4;width:max-content;max-width:calc(100% - 32px);margin:0 auto;min-height:52px;padding:13px 26px;box-shadow:0 3px 14px #0003}
