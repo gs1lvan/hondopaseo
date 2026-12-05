@@ -11,13 +11,18 @@
     return window.matchMedia?.('(prefers-reduced-motion: reduce)').matches === true;
   }
   function slideIn(target, direction) {
-    if (reducedMotion() || typeof target.animate !== 'function') return;
+    const targets = (Array.isArray(target) ? target : [target]).filter(node => typeof node.animate === 'function');
+    if (reducedMotion() || !targets.length) return;
     busy = true;
     try {
-      const current = target.animate([
+      const running = targets.map(node => node.animate([
         { transform: `translateX(${direction * 100}%)` },
         { transform: 'translateX(0)' }
-      ], { duration: 260, easing: 'cubic-bezier(.22,.61,.36,1)' });
+      ], { duration: 260, easing: 'cubic-bezier(.22,.61,.36,1)' }));
+      const current = {
+        cancel: () => running.forEach(item => item.cancel()),
+        finished: Promise.all(running.map(item => item.finished))
+      };
       animation = current;
       current.finished.catch(() => {}).finally(() => {
         if (animation === current) { animation = null; busy = false; }
@@ -58,7 +63,8 @@
       const button = direction === 1 ? next : previous;
       if (!button || button.disabled) return;
       button.click();
-      slideIn(surface.querySelector('.stop-body') || surface, direction);
+      const textBlocks = Array.from(surface.querySelectorAll('.stop-heading, .stop-body'));
+      slideIn(textBlocks.length ? textBlocks : surface, direction);
     });
   }
 

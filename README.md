@@ -132,7 +132,7 @@ Los pies de imagen identifican las acuarelas como interpretaciones y conservan l
 
 ### Cabecera de las paradas
 
-Todas las fichas muestran `PARADA N · Nombre` sobre el título, tanto en paseos a pie como en rutas con coche. Las horas orientativas dejan de mostrarse en esa cabecera. Los kilómetros totales del paseo se mantienen en el inicio, la cabecera de la aplicación y los diálogos; no se repiten bajo el nombre de cada parada.
+Todas las fichas muestran `PARADA N · Nombre`, el título y el botón de copiar en una cabecera situada antes de la fotografía y las miniaturas, tanto en paseos a pie como en rutas con coche. La tipografía y los detalles de cada estilo se conservan; al deslizar, la cabecera se anima junto con el cuerpo del texto mientras la foto mantiene su fundido. Las horas orientativas dejan de mostrarse en esa cabecera. Los kilómetros totales del paseo se mantienen en el inicio, la cabecera de la aplicación y los diálogos; no se repiten bajo el nombre de cada parada.
 
 
 ### Icono de la aplicación

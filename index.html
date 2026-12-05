@@ -5,10 +5,10 @@
   <meta name="theme-color" content="#102e46"><meta name="description" content="Un paseo circular por Cartagena con 15 paradas, fotografías, historias y un mapa para descubrir la ciudad a tu ritmo.">
   <title>Cartagena a pie · Quince historias junto al mar</title>
   <link rel="icon" href="assets/icon-port-48.png" type="image/png" sizes="48x48"><link rel="icon" href="assets/icon.svg?v=port-1" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/icon-port-180.png" sizes="180x180"><link rel="manifest" href="manifest.webmanifest?v=port-1">
-  <link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css?v=cover-start-19"><link rel="stylesheet" href="rutas.css?v=hp-home-10">
-  <link rel="stylesheet" href="appearance.css?v=map-sans-14">
+  <link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css?v=stop-heading-20"><link rel="stylesheet" href="rutas.css?v=hp-home-10">
+  <link rel="stylesheet" href="appearance.css?v=stop-heading-15">
   <script src="appearance.js?v=cover-start-12"></script>
-  <script src="assets/leaflet.js" defer></script><script src="route-progress.js?v=cover-start-8" defer></script><script src="app.js?v=stop-labels-21" defer></script><script src="menu.js?v=skins-2" defer></script><script src="swipe.js?v=inline-photos-13" defer></script>
+  <script src="assets/leaflet.js" defer></script><script src="route-progress.js?v=cover-start-8" defer></script><script src="app.js?v=stop-labels-21" defer></script><script src="menu.js?v=skins-2" defer></script><script src="swipe.js?v=stop-heading-14" defer></script>
 </head>
 <body data-route="cartagena" data-guide="data.json?v=fixed-routes-2" data-photos="photos.json?v=watercolor-5">
   <a class="skip" href="#main">Ir al contenido</a>
@@ -40,6 +40,7 @@
       <footer class="site-footer"><span class="footer-brand">Cartagena a pie</span><span>Historias para caminar despacio.</span><button class="text-button" id="creditsButton">Fotografías y fuentes</button></footer>
     </section>
     <article id="guideView" hidden>
+      <header class="stop-heading"><p class="eyebrow stop-time" id="stopTime"></p><div class="stop-title-row"><h1 id="stopTitle" tabindex="-1"></h1><button type="button" id="copyStopName" class="copy-stop-name" aria-label="Copiar nombre de la parada" title="Copiar nombre de la parada"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button></div></header>
       <figure class="stop-figure"><img id="stopPhoto" alt="">
         <div class="stop-progress-badge" role="group" aria-label="Progreso del recorrido">
           <p id="stepCount" class="stop-progress-count"><strong id="photoStepNumber">1</strong><span>de <span id="photoStepTotal">15</span></span></p>
@@ -50,7 +51,7 @@
         <figcaption id="photoCaption" aria-live="polite" aria-atomic="true"></figcaption>
       </figure>
       <nav id="stopPhotoThumbnails" class="stop-photo-thumbnails" aria-label="Fotografías de esta parada" hidden></nav>
-      <div class="stop-body"><p class="eyebrow stop-time" id="stopTime"></p><div class="stop-title-row"><h1 id="stopTitle" tabindex="-1"></h1><button type="button" id="copyStopName" class="copy-stop-name" aria-label="Copiar nombre de la parada" title="Copiar nombre de la parada"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button></div><p id="stopSubtitle" class="stop-subtitle"></p><div class="story-block"><p class="eyebrow">LA HISTORIA DEL LUGAR</p><p id="stopHistory" class="history"></p></div><aside class="look-box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg><div><h2>Fíjate en…</h2><p id="stopLook"></p></div></aside><section class="visit-block"><h2>Para tu visita</h2><p id="stopVisit"></p></section><section id="stopPlaces" class="stop-places" hidden></section><a id="walkingLink" class="walk-link" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="14" cy="3.5" r="2"/><path d="m7 21 3-6-1-5m1 5 5 2 2 5M5 11l4-3 4 1 4 4h4m-8-4 1-3"/></svg><span><b>Caminar hasta la siguiente parada</b><span id="nextStopName"></span></span></a><details class="source-details"><summary>Fotografía y fuentes de esta parada</summary><div id="stopSources"></div></details><p class="route-note">Información consultada el 2 de diciembre de 2026. Horarios orientativos. Sigue la señalización local en los tramos con obras.</p></div>
+      <div class="stop-body"><p id="stopSubtitle" class="stop-subtitle"></p><div class="story-block"><p class="eyebrow">LA HISTORIA DEL LUGAR</p><p id="stopHistory" class="history"></p></div><aside class="look-box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg><div><h2>Fíjate en…</h2><p id="stopLook"></p></div></aside><section class="visit-block"><h2>Para tu visita</h2><p id="stopVisit"></p></section><section id="stopPlaces" class="stop-places" hidden></section><a id="walkingLink" class="walk-link" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="14" cy="3.5" r="2"/><path d="m7 21 3-6-1-5m1 5 5 2 2 5M5 11l4-3 4 1 4 4h4m-8-4 1-3"/></svg><span><b>Caminar hasta la siguiente parada</b><span id="nextStopName"></span></span></a><details class="source-details"><summary>Fotografía y fuentes de esta parada</summary><div id="stopSources"></div></details><p class="route-note">Información consultada el 2 de diciembre de 2026. Horarios orientativos. Sigue la señalización local en los tramos con obras.</p></div>
     </article>
     <div id="loadingError" class="error-box" hidden>No se ha podido cargar el paseo. Comprueba la conexión y vuelve a intentarlo.<button onclick="location.reload()" class="button primary">Volver a cargar</button></div>
   </main>
