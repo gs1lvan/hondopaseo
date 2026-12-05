@@ -8,7 +8,7 @@ Las fotografías proceden de Wikimedia Commons. Se han redimensionado y converti
 - Autor: Ivanragdog
 - Licencia: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 - Original: https://commons.wikimedia.org/wiki/File:Navidad_2016_en_Cartagena_-_Murcia_-_Espa%C3%B1a.jpg
-- Pie de foto: Calle Mayor iluminada en la Navidad de 2016. Imagen de archivo; no representa la decoración de 2026.
+- Pie de foto: Calle Mayor iluminada en la Navidad de 2016. Imagen histórica de archivo.
 
 ## Isaac Peral (Ayuntamiento de Cartagena).jpg
 
@@ -40,7 +40,7 @@ Las fotografías proceden de Wikimedia Commons. Se han redimensionado y converti
 - Autor: Nanosanchez
 - Licencia: [Public domain]()
 - Original: https://commons.wikimedia.org/wiki/File:Anfiteatro_cartagena.jpg
-- Pie de foto: Restos del anfiteatro romano bajo la antigua plaza de toros. Fotografía histórica del yacimiento, anterior a las obras actuales.
+- Pie de foto: Restos del anfiteatro romano bajo la antigua plaza de toros. Fotografía histórica del yacimiento.
 
 ## Cartagena - Palacio de Aguirre 01 2017-05-27.jpg
 
@@ -222,10 +222,10 @@ Cada imagen conserva su licencia de origen. Se han redimensionado y convertido a
 | Cartagena 1 | Vista desde el paseo de Alfonso XII hacia la plaza de los Héroes de Cavite. | DanielMichaelPerry | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Original](https://commons.wikimedia.org/wiki/File:Paseo_Alfonso_XII,_Cartagena,_Spain.jpg) |
 | Cartagena 2 | Otra vista del edificio de ARQVA, el Museo Nacional de Arqueología Subacuática. | Nanosanchez | Public domain | [Original](https://commons.wikimedia.org/wiki/File:080113-039-CT_ARQUA-MUSEO_ARQUEOLOGIA-800.jpg) |
 | Cartagena 2 | ARQVA en el muelle de Alfonso XII. La parada propone el paseo exterior. | Matías Soria | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Original](https://commons.wikimedia.org/wiki/File:ARQUA.jpg) |
-| Cartagena 3 | Fossa bestiaria del anfiteatro fotografiada en 2024. Imagen del yacimiento; no confirma acceso interior. | P4K1T0 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Original](https://commons.wikimedia.org/wiki/File:Fossa_bestiaria_del_anfiteatro_romano_de_Cartagena_(20240724_195359).jpg) |
+| Cartagena 3 | Fossa bestiaria del anfiteatro fotografiada en 2024. Imagen histórica del yacimiento. | P4K1T0 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Original](https://commons.wikimedia.org/wiki/File:Fossa_bestiaria_del_anfiteatro_romano_de_Cartagena_(20240724_195359).jpg) |
 | Cartagena 3 | Vista de Cartagena desde el Parque Torres, con el entorno del anfiteatro y la plaza de toros. | Zarateman | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Original](https://commons.wikimedia.org/wiki/File:Cartagena_-_Vistas_desde_el_Parque_Torres_1.jpg) |
 | Cartagena 4 | Otra perspectiva del Palacio de Aguirre, fotografiado en 2017. | Rafa Esteve | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Original](https://commons.wikimedia.org/wiki/File:Cartagena_-_Palacio_de_Aguirre_02_2017-05-28.jpg) |
-| Cartagena 4 | Salón de baile del Palacio de Aguirre, en una fotografía de archivo de 2009. El acceso interior depende de su apertura. | Nanosanchez | Public domain | [Original](https://commons.wikimedia.org/wiki/File:Palacio_Aguirre2009b.jpg) |
+| Cartagena 4 | Salón de baile del Palacio de Aguirre, en una fotografía de archivo de 2009. | Nanosanchez | Public domain | [Original](https://commons.wikimedia.org/wiki/File:Palacio_Aguirre2009b.jpg) |
 | Cartagena 5 | Antefija del Augusteum decorada con la máscara de Apolo. Imagen de contexto arqueológico, no de la calle del Duque. | VIATOR IMPERI | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Original](https://commons.wikimedia.org/wiki/File:Antefix_Cartagena.jpg) |
 | Cartagena 5 | Réplica del Altar de la Salud expuesta en el Augusteum. La pieza original se conserva en Barcelona. | VIATOR IMPERI | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Original](https://commons.wikimedia.org/wiki/File:Altar_Salud_Augusteum.jpg) |
 | Cartagena 6 | Retrato histórico de Isaac Peral conservado en el Ayuntamiento de Cartagena. | Manuel Ussel de Guimbarda | Public domain | [Original](https://commons.wikimedia.org/wiki/File:Isaac_Peral_(Ayuntamiento_de_Cartagena).jpg) |
@@ -233,7 +233,7 @@ Cada imagen conserva su licencia de origen. Se han redimensionado y convertido a
 | Cartagena 7 | Vista lateral de la Casa Maestre, en la plaza de San Francisco, fotografiada en 2019. | P4K1T0 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Original](https://commons.wikimedia.org/wiki/File:Casa_Maestre_2019.jpg) |
 | Cartagena 7 | Otra mirada a la Casa Maestre, fotografiada en 2022. | Diego Delso | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Original](https://commons.wikimedia.org/wiki/File:Casa_Maestre,_Cartagena,_Espa%C3%B1a,_2022-07-16,_DD_31-33_HDR.jpg) |
 | Cartagena 8 | Relieve dedicado a la pesca en la fachada del Mercado de Santa Florentina, en la calle Juan Fernández. Imagen de contexto del mercado. | P4K1T0 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Original](https://commons.wikimedia.org/wiki/File:Relieve_del_Mercado_de_Santa_Florentina_(20200728_090528).jpg) |
-| Cartagena 8 | Calle Mayor iluminada en la Navidad de 2016. Imagen de archivo del centro, no de Santa Florentina ni de la decoración actual. | Ivanragdog | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Original](https://commons.wikimedia.org/wiki/File:Navidad_2016_en_Cartagena_-_Murcia_-_Espa%C3%B1a.jpg) |
+| Cartagena 8 | Calle Mayor iluminada en la Navidad de 2016. Imagen histórica del centro, utilizada como contexto de su vida comercial. | Ivanragdog | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Original](https://commons.wikimedia.org/wiki/File:Navidad_2016_en_Cartagena_-_Murcia_-_Espa%C3%B1a.jpg) |
 | Cartagena 9 | Calle del Carmen de Cartagena, fotografiada en 2016. | Øyvind Holmstad | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Original](https://commons.wikimedia.org/wiki/File:Carmen_street_in_Cartagena_in_Spain_-_Holmstad_2016_A.jpg) |
 | Cartagena 9 | Detalle modernista de la Casa Serón, en el número 54 de la calle del Carmen. | Zarateman | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Original](https://commons.wikimedia.org/wiki/File:Cartagena_-_Casa_Ser%C3%B3n_(Calle_del_Carmen_n%C2%BA_54)_3.jpg) |
 | Cartagena 10 | Otra perspectiva de la calle Jabonerías de Cartagena. | Øyvind Holmstad | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Original](https://commons.wikimedia.org/wiki/File:Jabonerias_street_in_Cartagena_in_Spain_c.jpg) |
@@ -245,7 +245,7 @@ Cada imagen conserva su licencia de origen. Se han redimensionado y convertido a
 | Cartagena 13 | Vista histórica de la calle Mayor centrada en la fachada de la antigua botica Picó. Imagen de archivo. | Agustín Malo de Molina y Picó (1878-1940) | Public domain | [Original](https://commons.wikimedia.org/wiki/File:Botica_Pic%C3%B3.jpg) |
 | Cartagena 13 | Fachada del edificio Gómez Ros, en la calle Mayor, fotografiada en 2023. | P4K1T0 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Original](https://commons.wikimedia.org/wiki/File:Edificio_G%C3%B3mez_Ros_(20230712_194359).jpg) |
 | Cartagena 14 | Detalle de las ménsulas del Palacio Consistorial y sus personificaciones de Cartagena. | Nanosanchez | Public domain | [Original](https://commons.wikimedia.org/wiki/File:Cartagena_palacio_consistorial12.jpg) |
-| Cartagena 14 | Escalera imperial de mármol del Palacio Consistorial, fotografiada en 2025. El acceso interior depende de las visitas disponibles. | P4K1T0 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Original](https://commons.wikimedia.org/wiki/File:Palacio_consistorial_de_Cartagena_(20250517_114326).jpg) |
+| Cartagena 14 | Escalera imperial de mármol del Palacio Consistorial, fotografiada en 2025. | P4K1T0 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Original](https://commons.wikimedia.org/wiki/File:Palacio_consistorial_de_Cartagena_(20250517_114326).jpg) |
 | Cartagena 15 | Otra vista del monumento a los Héroes de Cavite y Santiago de Cuba. | Felipe Ortega | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Original](https://commons.wikimedia.org/wiki/File:Heroes_de_Cavite.jpg) |
 | Cartagena 15 | El monumento y su entorno en la plaza, junto al puerto de Cartagena. | javier.pastor | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Original](https://commons.wikimedia.org/wiki/File:Plaza_y_Monumento_a_los_H%C3%A9roes_de_Cavite,_en_Cartagena_-_panoramio.jpg) |
 | Ricote 1 | El río Segura a su paso por Archena. | Juan José Abenza Moreno | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | [Original](https://commons.wikimedia.org/wiki/File:Rio_Segura_a_su_paso_por_Archena.jpg) |

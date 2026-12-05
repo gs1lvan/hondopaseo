@@ -281,7 +281,7 @@ function renderPlaces(stop){
     const title=document.createElement('h3');title.textContent=place.title;
     const summary=document.createElement('p');summary.className='place-summary';summary.textContent=place.summary;
     const history=document.createElement('p');history.textContent=place.history;
-    const tags=document.createElement('p');tags.className='place-meta';tags.textContent=[place.effort,place.cost,place.season].join(' · ');
+    const tags=document.createElement('p');tags.className='place-meta';tags.textContent=(place.types||[]).join(' · ');tags.hidden=!tags.textContent;
     const look=document.createElement('p'),lookLabel=document.createElement('strong');lookLabel.textContent='Fíjate en… ';look.append(lookLabel,place.look);
     const visit=document.createElement('p');visit.textContent=place.visit;
     const directions=externalLink('Ver este lugar en Google Maps',`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.mapsQuery)}`);directions.className='text-button';

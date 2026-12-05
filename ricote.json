@@ -4,7 +4,6 @@
   "distance": "Coche y paseos",
   "circular": false,
   "travelMode": "driving",
-  "reviewed": "3 de diciembre de 2026",
   "mapNote": "8 paradas ordenadas de Archena a Cieza. Los marcadores sitúan las localidades; Google Maps calcula los traslados por carretera. El mapa de calles necesita conexión.",
   "stops": [
     {
@@ -16,7 +15,7 @@
       "summary": "Comienza junto al Segura, recorre el centro de Archena y acércate al entorno del balneario antes de seguir hacia Villanueva.",
       "history": "El río atraviesa esta puerta meridional del valle, entre cultivos y montañas. La iglesia barroca recuerda el vínculo histórico de Archena con la Orden de San Juan.",
       "look": "El contraste entre la ribera verde y las laderas secas.",
-      "visit": "Aparca en una zona permitida y recorre los lugares de esta parada a pie. Las visitas interiores, las actividades y las caminatas largas se preparan según las indicaciones de cada lugar. Después, continúa en coche a la siguiente localidad.",
+      "visit": "La ribera, el patrimonio barroco y la tradición termal reúnen distintas formas de relacionarse con el agua en Archena.",
       "lat": 38.115,
       "lon": -1.29916667,
       "sources": [
@@ -37,10 +36,7 @@
           "summary": "Un primer paseo para entrar en el paisaje del valle.",
           "history": "El río atraviesa esta puerta meridional del valle, entre cultivos y montañas.",
           "look": "El contraste entre la ribera verde y las laderas secas.",
-          "visit": "Elige un tramo urbano de ribera y vuelve por el mismo camino. No hay un recorrido obligatorio.",
-          "effort": "Paseo",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "La ribera permite observar la continuidad entre el río, las huertas y el caserío. El contraste con las laderas secas hace visible el papel del agua en el paisaje.",
           "mapsQuery": "Paseo del río Segura Archena",
           "sources": [
             {
@@ -60,10 +56,7 @@
           "summary": "Calles y patrimonio antes de continuar hacia los pueblos pequeños.",
           "history": "La iglesia barroca recuerda el vínculo histórico de Archena con la Orden de San Juan.",
           "look": "La fachada y el ambiente de las plazas del centro.",
-          "visit": "Visita exterior; consulta la apertura del templo si quieres entrar.",
-          "effort": "Paseo",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "La iglesia y las plazas ayudan a leer el centro como espacio religioso y de encuentro. Su arquitectura barroca conserva la huella de la historia local.",
           "mapsQuery": "Iglesia San Juan Bautista Archena",
           "sources": [
             {
@@ -75,18 +68,15 @@
         {
           "id": "archena-termas",
           "town": "Archena",
-          "title": "Una pausa en las termas",
+          "title": "Las termas y la cultura del agua",
           "types": [
             "Actividades",
             "Patrimonio"
           ],
-          "summary": "Un plan de agua caliente para combinar con los paseos.",
+          "summary": "La tradición termal junto al paisaje del río.",
           "history": "Las aguas de Archena se conocen desde época romana. El conjunto termal continúa esa tradición.",
           "look": "La relación entre el complejo y el paisaje del río.",
-          "visit": "Los circuitos termales requieren entrada. Comprueba modalidades, edades y disponibilidad en la información oficial.",
-          "effort": "Actividad",
-          "cost": "Entrada / reserva",
-          "season": "Todo el año",
+          "visit": "La tradición termal enlaza el agua con las formas de descanso y sociabilidad. El conjunto se entiende también por su relación con la ribera del Segura.",
           "mapsQuery": "Balneario de Archena",
           "sources": [
             {
@@ -106,7 +96,7 @@
       "summary": "Continúa por la plaza de la Constitución, el mirador de San Roque y los caminos públicos de la huerta y El Golgo.",
       "history": "La iglesia de la Asunción es un ejemplo neoclásico. La Casa de Doña Isabel forma parte del patrimonio local.",
       "look": "La fachada del templo y los edificios de la plaza.",
-      "visit": "Aparca en una zona permitida y recorre los lugares de esta parada a pie. Las visitas interiores, las actividades y las caminatas largas se preparan según las indicaciones de cada lugar. Después, continúa en coche a la siguiente localidad.",
+      "visit": "La plaza, los miradores y los caminos de huerta permiten leer la relación entre el caserío, el río y los cultivos.",
       "lat": 38.13555556,
       "lon": -1.32416667,
       "sources": [
@@ -135,10 +125,7 @@
           "summary": "Una plaza para comenzar a descubrir Villanueva.",
           "history": "La iglesia de la Asunción es un ejemplo neoclásico. La Casa de Doña Isabel forma parte del patrimonio local.",
           "look": "La fachada del templo y los edificios de la plaza.",
-          "visit": "Pasea por el centro; la propuesta incluye exteriores. Consulta acceso a edificios.",
-          "effort": "Paseo",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "Las fachadas del templo y de la Casa de Doña Isabel reúnen patrimonio religioso y civil alrededor de la plaza.",
           "mapsQuery": "Plaza Constitución Villanueva del Río Segura",
           "sources": [
             {
@@ -158,10 +145,7 @@
           "summary": "La huerta se entiende mejor desde arriba.",
           "history": "Este enclave combina patrimonio religioso y una panorámica del paisaje agrícola.",
           "look": "Los cítricos y palmerales junto a las laderas.",
-          "visit": "La subida puede incluir pendientes. Escoge el acceso según tu movilidad.",
-          "effort": "Con subida",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "La panorámica muestra la proximidad entre el núcleo urbano y los cultivos. Cítricos, palmeras y laderas explican la forma del paisaje.",
           "mapsQuery": "Ermita San Roque Villanueva del Río Segura",
           "sources": [
             {
@@ -185,10 +169,7 @@
           "summary": "Los caminos de la huerta, a ritmo lento.",
           "history": "La agricultura y el agua explican buena parte de la vida del municipio.",
           "look": "Los limoneros y la red de acequias, sin entrar en las parcelas.",
-          "visit": "Utiliza caminos públicos. El azahar es un atractivo estacional; los paseos se pueden plantear en otras fechas.",
-          "effort": "Paseo",
-          "cost": "Exterior libre",
-          "season": "Paseo anual; azahar en primavera",
+          "visit": "Los caminos y acequias forman parte de la organización de la huerta. La floración y los frutos expresan el ciclo natural de los cultivos.",
           "mapsQuery": "Villanueva del Río Segura Murcia",
           "sources": [
             {
@@ -208,10 +189,7 @@
           "summary": "Ribera y paisaje hidráulico cerca de Villanueva.",
           "history": "El Golgo conserva la memoria del aprovechamiento del río y de su antigua central.",
           "look": "La vegetación y los cambios de aspecto del cauce.",
-          "visit": "Contempla el paisaje desde los caminos públicos y los accesos habilitados del entorno.",
-          "effort": "Paseo",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "El río reúne paisaje e historia del aprovechamiento del agua. La memoria de la central añade una dimensión industrial al entorno agrícola.",
           "mapsQuery": "Paraje del Golgo Villanueva del Río Segura",
           "sources": [
             {
@@ -229,9 +207,9 @@
       "category": "Dos orillas del valle",
       "time": "PARADA 3 · Ulea",
       "summary": "La siguiente parada reúne el centro de Ulea, El Henchidor y las vistas del Gurugú.",
-      "history": "La iglesia de San Bartolomé y la singular Casa del Cura, también llamada Casa Eiffel, son referentes locales. En el Henchidor se celebra el baño de la Santísima Vera Cruz cada 3 de mayo.",
+      "history": "La iglesia de San Bartolomé y la singular Casa del Cura, también llamada Casa Eiffel, son referentes locales. El Henchidor está vinculado a la tradición del baño de la Santísima Vera Cruz.",
       "look": "Los colores y las torrecillas del edificio civil.",
-      "visit": "Aparca en una zona permitida y recorre los lugares de esta parada a pie. Las visitas interiores, las actividades y las caminatas largas se preparan según las indicaciones de cada lugar. Después, continúa en coche a la siguiente localidad.",
+      "visit": "El patrimonio religioso, la arquitectura civil y las tradiciones del agua muestran distintas facetas de la identidad de Ulea.",
       "lat": 38.14083333,
       "lon": -1.32972222,
       "sources": [
@@ -256,10 +234,7 @@
           "summary": "Un pequeño centro con detalles que merecen detenerse.",
           "history": "La iglesia de San Bartolomé y la singular Casa del Cura, también llamada Casa Eiffel, son referentes locales.",
           "look": "Los colores y las torrecillas del edificio civil.",
-          "visit": "Recorre los exteriores. Consulta las aperturas por separado; no se presupone visita interior.",
-          "effort": "Paseo",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "El templo y la Casa del Cura ofrecen dos lenguajes arquitectónicos dentro del mismo núcleo. Las torrecillas y los colores distinguen al edificio civil.",
           "mapsQuery": "Casa del Cura Ulea",
           "sources": [
             {
@@ -277,12 +252,9 @@
             "Pueblos"
           ],
           "summary": "Un lugar vinculado a una tradición de agua.",
-          "history": "En el Henchidor se celebra el baño de la Santísima Vera Cruz cada 3 de mayo.",
+          "history": "El Henchidor está vinculado a la tradición del baño de la Santísima Vera Cruz, que une agua y religiosidad popular en Ulea.",
           "look": "El templete y su relación con el agua y el pueblo.",
-          "visit": "Puedes conocer el lugar en otras fechas; la celebración tiene su propia programación.",
-          "effort": "Paseo",
-          "cost": "Exterior libre",
-          "season": "Todo el año; tradición el 3 de mayo",
+          "visit": "El lugar permite relacionar el agua con la tradición religiosa y la memoria colectiva de Ulea. El templete da forma arquitectónica a ese vínculo.",
           "mapsQuery": "El Henchidor Ulea",
           "sources": [
             {
@@ -302,10 +274,7 @@
           "summary": "Una panorámica para comparar los dos lados del río.",
           "history": "El Gurugú forma parte de la red de miradores del valle.",
           "look": "Ulea, Villanueva y las huertas que ocupan el fondo del valle.",
-          "visit": "Acércate de día y comprueba el acceso local. Lleva calzado adecuado para los tramos con pendiente.",
-          "effort": "Con subida",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "La vista conjunta de Ulea, Villanueva y las huertas ayuda a entender el valle como un paisaje compartido entre ambas orillas.",
           "mapsQuery": "Mirador del Gurugú Ulea",
           "sources": [
             {
@@ -329,7 +298,7 @@
       "summary": "Sigue hacia Ojós para recorrer su casco, el Museo de Belenes y el paisaje de puentes del Segura. La parada incluye su tradición repostera.",
       "history": "El pueblo creció ligado al agua, los cultivos y la herencia andalusí.",
       "look": "Los pasos estrechos y cómo se adapta el caserío al relieve.",
-      "visit": "Aparca en una zona permitida y recorre los lugares de esta parada a pie. Las visitas interiores, las actividades y las caminatas largas se preparan según las indicaciones de cada lugar. Después, continúa en coche a la siguiente localidad.",
+      "visit": "El caserío, los puentes y la repostería conservan huellas de una vida vinculada al río y a la huerta.",
       "lat": 38.14777778,
       "lon": -1.34222222,
       "sources": [
@@ -370,10 +339,7 @@
           "summary": "Calles pequeñas entre la montaña y la huerta.",
           "history": "El pueblo creció ligado al agua, los cultivos y la herencia andalusí.",
           "look": "Los pasos estrechos y cómo se adapta el caserío al relieve.",
-          "visit": "Aparca en una zona permitida y entra andando al casco. No hace falta seguir un orden fijo.",
-          "effort": "Paseo",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "El caserío y los pasos estrechos muestran la adaptación del pueblo a un espacio situado entre roca, río y cultivos.",
           "mapsQuery": "Ayuntamiento de Ojós Murcia",
           "sources": [
             {
@@ -390,13 +356,10 @@
             "Patrimonio",
             "Actividades"
           ],
-          "summary": "Una visita cultural que sirve en cualquier estación.",
+          "summary": "Tradiciones del belén dentro de una casa señorial.",
           "history": "La colección se instaló en una casa señorial del siglo XVIII, con escudo de los Marín y Melgarejo.",
           "look": "Las distintas maneras de representar el belén y la arquitectura de la casa.",
-          "visit": "Confirma horario, acceso y tarifa antes de desplazarte.",
-          "effort": "Visita interior",
-          "cost": "Consultar acceso",
-          "season": "Todo el año",
+          "visit": "El belén permite comparar formas de representar escenas y tradiciones. La casa señorial aporta otra lectura a través de su arquitectura y su escudo.",
           "mapsQuery": "Museo de Belenes del Mundo Ojós",
           "sources": [
             {
@@ -416,10 +379,7 @@
           "summary": "El río marca el ritmo de esta caminata.",
           "history": "Los puentes conectan caminos y huertas; el Colgante de La Cuna es uno de sus hitos.",
           "look": "El agua, las acequias y las vistas desde las pasarelas.",
-          "visit": "Elige un tramo señalizado. Comprueba el estado de cada puente y respeta los cierres.",
-          "effort": "Paseo",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "Los puentes y las acequias muestran cómo el agua separa y conecta espacios de trabajo y de vida cotidiana.",
           "mapsQuery": "Puente Colgante La Cuna Ojós",
           "sources": [
             {
@@ -443,10 +403,7 @@
           "summary": "Un paisaje de roca y río compartido con Ulea.",
           "history": "El paraje da nombre a una leyenda de amor. Una pasarela forma parte del corredor verde del Segura.",
           "look": "Cómo se estrecha el valle junto al río.",
-          "visit": "Sigue accesos habilitados del entorno Ulea–Ojós; no te detengas en el túnel ni en la calzada.",
-          "effort": "Paseo",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "La estrechez del valle y el paso del río dan fuerza al paisaje. La leyenda añade una dimensión de memoria oral al paraje.",
           "mapsQuery": "Puente Salto de la Novia Ulea Ojós",
           "sources": [
             {
@@ -469,10 +426,7 @@
           "summary": "La tradición dulce también forma parte del paisaje.",
           "history": "Son bizcochos empapados en almíbar y vino, vinculados a la repostería del valle.",
           "look": "Su textura y la elaboración local.",
-          "visit": "Contienen o pueden incorporar alcohol: pregunta por ingredientes y alternativas si lo necesitas.",
-          "effort": "Parada libre",
-          "cost": "Compra opcional",
-          "season": "Todo el año",
+          "visit": "El almíbar y el vino relacionan esta repostería con los productos y las elaboraciones tradicionales del valle.",
           "mapsQuery": "Ojós Murcia",
           "sources": [
             {
@@ -496,7 +450,7 @@
       "summary": "Sube a Ricote para conocer sus calles, la huerta y sus miradores. En esta parada quedan reunidas también las caminatas de sierra y los sabores locales.",
       "history": "San Sebastián, el Palacio Llamas y la Casa de la Encomienda ayudan a leer su pasado.",
       "look": "Las fachadas y la escala recogida de sus calles.",
-      "visit": "Aparca en una zona permitida y recorre los lugares de esta parada a pie. Las visitas interiores, las actividades y las caminatas largas se preparan según las indicaciones de cada lugar. Después, continúa en coche a la siguiente localidad.",
+      "visit": "Las calles, los edificios históricos y el paisaje agrícola permiten reconocer el núcleo que da nombre al valle.",
       "lat": 38.15,
       "lon": -1.36666667,
       "sources": [
@@ -533,10 +487,7 @@
           "summary": "El núcleo histórico que da nombre al valle.",
           "history": "San Sebastián, el Palacio Llamas y la Casa de la Encomienda ayudan a leer su pasado.",
           "look": "Las fachadas y la escala recogida de sus calles.",
-          "visit": "Paseo exterior por el centro; para interiores y centros de interpretación, comprueba aperturas.",
-          "effort": "Paseo",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "El templo, los palacios y la Casa de la Encomienda permiten reconocer distintas huellas de la historia local en el trazado del núcleo.",
           "mapsQuery": "Iglesia San Sebastián Ricote",
           "sources": [
             {
@@ -556,10 +507,7 @@
           "summary": "El paisaje agrícola como parte de la visita.",
           "history": "La Olivera Gorda es uno de los árboles históricos del municipio.",
           "look": "Los bancales y la convivencia de cultivos y caminos.",
-          "visit": "Consulta el folleto municipal de la Ruta de la Huerta y mantente en caminos públicos.",
-          "effort": "Paseo",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "Los bancales, los caminos y los árboles forman un paisaje de trabajo. La Olivera Gorda incorpora la memoria de un árbol singular a la historia agrícola.",
           "mapsQuery": "Olivera Gorda Ricote",
           "sources": [
             {
@@ -583,10 +531,7 @@
           "summary": "Varias miradas sobre un mismo valle.",
           "history": "Estos enclaves permiten observar sierras, huertas y el paso del Segura.",
           "look": "La diferencia entre las vistas de barranco y las del paisaje cultivado.",
-          "visit": "Elige los miradores según el acceso y tiempo disponible. La ficha oficial permite preparar cada parada.",
-          "effort": "Acceso variable",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "Las diferencias entre barrancos y huertas muestran la convivencia de relieve, cauce y cultivos dentro del valle.",
           "mapsQuery": "Mirador Fuente Buena Ricote",
           "sources": [
             {
@@ -610,10 +555,7 @@
           "summary": "Una caminata para dedicarle su propio espacio.",
           "history": "La senda combina huerta, pinares y miradores en el entorno de Ricote.",
           "look": "El cambio del paisaje agrícola al forestal.",
-          "visit": "Consulta la ficha y el trazado oficial antes de salir; adapta el recorrido al calor, al terreno y a tu forma física.",
-          "effort": "Senderismo",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "El paso de la huerta al pinar permite reconocer distintos paisajes dentro del entorno de Ricote.",
           "mapsQuery": "Senda de los Moriscos Ricote",
           "sources": [
             {
@@ -631,12 +573,9 @@
             "Actividades"
           ],
           "summary": "Otra posibilidad para explorar la sierra a pie.",
-          "history": "El ayuntamiento publica este sendero entre sus recorridos circulares desde Ricote.",
+          "history": "El entorno del Collado de la Madera permite observar los pinares y el relieve de la sierra de Ricote.",
           "look": "Los pinares y las vistas durante el ascenso.",
-          "visit": "Descarga el folleto municipal para conocer distancia, desnivel e inicio. Resérvalo para una salida de senderismo.",
-          "effort": "Senderismo",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "El ascenso y los pinares cambian la forma de percibir el valle. La altura permite relacionar el relieve de la sierra con los espacios cultivados.",
           "mapsQuery": "Sendero Collado de la Madera Ricote",
           "sources": [
             {
@@ -655,10 +594,7 @@
           "summary": "Cítricos, almendras y vino con identidad local.",
           "history": "Cítricos, almendras y vino local forman parte de la cultura gastronómica del valle.",
           "look": "El vínculo de cada elaboración con los cultivos.",
-          "visit": "Consulta disponibilidad con productores locales. No se presupone una cata ni una bodega abierta.",
-          "effort": "Parada libre",
-          "cost": "Compra / actividad opcional",
-          "season": "Todo el año",
+          "visit": "Los sabores locales guardan relación con los cítricos, las almendras y el vino. La gastronomía también cuenta la historia de los cultivos.",
           "mapsQuery": "Ricote Murcia",
           "sources": [
             {
@@ -679,10 +615,10 @@
       "title": "Blanca · castillo, arte y ribera",
       "category": "El pueblo y su reflejo",
       "time": "PARADA 6 · Blanca",
-      "summary": "Continúa por Blanca: casco antiguo, Fundación Pedro Cano, Alto de Bayna y paseo junto al río. La actividad fluvial se prepara con reserva.",
+      "summary": "Continúa por Blanca: casco antiguo, Fundación Pedro Cano, Alto de Bayna y paisaje de ribera junto al Segura.",
       "history": "El castillo de origen medieval domina el caserío y la huerta. El Segura acompaña al pueblo entre huertas y montañas.",
       "look": "Los cambios de vista conforme ganas altura.",
-      "visit": "Aparca en una zona permitida y recorre los lugares de esta parada a pie. Las visitas interiores, las actividades y las caminatas largas se preparan según las indicaciones de cada lugar. Después, continúa en coche a la siguiente localidad.",
+      "visit": "La fortaleza, el caserío y la ribera se entienden por su relación con el relieve y el Segura.",
       "lat": 38.17916667,
       "lon": -1.37611111,
       "sources": [
@@ -716,10 +652,7 @@
           "summary": "Calles que suben hacia la silueta de la fortaleza.",
           "history": "El castillo de origen medieval domina el caserío y la huerta.",
           "look": "Los cambios de vista conforme ganas altura.",
-          "visit": "La subida incluye escaleras. Consulta el acceso al recinto; no presupone entrada a sus estructuras.",
-          "effort": "Con subida",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "La posición de la fortaleza sobre el caserío permite leer la relación entre la altura, la forma del pueblo y la huerta.",
           "mapsQuery": "Castillo de Blanca Murcia",
           "sources": [
             {
@@ -743,10 +676,7 @@
           "summary": "Arte junto al Segura, con identidad local.",
           "history": "La fundación reúne obra del pintor blanqueño Pedro Cano en un edificio situado junto al río.",
           "look": "La pintura y la relación de las salas con su entorno.",
-          "visit": "Consulta horario, exposiciones y tarifa antes de ir.",
-          "effort": "Visita interior",
-          "cost": "Consultar acceso",
-          "season": "Todo el año",
+          "visit": "La obra de Pedro Cano relaciona la memoria de un creador local con el paisaje. La cercanía del río forma parte del entorno del edificio.",
           "mapsQuery": "Fundación Pedro Cano Blanca Murcia",
           "sources": [
             {
@@ -766,10 +696,7 @@
           "summary": "Una de las paradas panorámicas más claras del viaje.",
           "history": "La plataforma se asoma sobre el Segura, con Blanca y el embalse del azud de Ojós a ambos lados.",
           "look": "Los meandros, la huerta y las aves sobre el agua.",
-          "visit": "La ficha oficial indica explanada para vehículos y acceso gratuito. Mantente dentro de la plataforma.",
-          "effort": "Parada breve",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "Desde este enclave se percibe cómo el Segura organiza el paisaje entre montañas, huertas y caseríos.",
           "mapsQuery": "Mirador Alto de Bayna Blanca",
           "sources": [
             {
@@ -789,10 +716,7 @@
           "summary": "La otra perspectiva de Blanca, desde abajo.",
           "history": "El Segura acompaña al pueblo entre huertas y montañas.",
           "look": "El reflejo del caserío y los contrastes de luz en la ribera.",
-          "visit": "Recorre las zonas públicas del paseo. La propuesta es caminar y observar, sin programar baño.",
-          "effort": "Paseo",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "La perspectiva desde la ribera permite observar el caserío en relación con el relieve y con su reflejo en el agua.",
           "mapsQuery": "Fundación Pedro Cano paseo río Blanca Murcia",
           "sources": [
             {
@@ -804,19 +728,16 @@
         {
           "id": "actividad-rio",
           "town": "Blanca",
-          "title": "Piragua o rafting en el Segura",
+          "title": "El Segura y la vida en la ribera",
           "types": [
             "Actividades",
             "Naturaleza"
           ],
-          "summary": "Otra forma de conocer el río, desde el agua.",
-          "history": "El turismo activo aprovecha distintos tramos del Segura en el valle y su entorno.",
+          "summary": "El río como paisaje y espacio de ocio.",
+          "history": "El turismo activo forma parte de los usos recreativos del Segura en el valle y su entorno.",
           "look": "La ribera desde una perspectiva diferente.",
-          "visit": "Reserva con un operador autorizado y confirma tramo, caudal, edad mínima y punto de encuentro.",
-          "effort": "Actividad organizada",
-          "cost": "Reserva",
-          "season": "Según caudal y operador",
-          "mapsQuery": "Blanca Murcia",
+          "visit": "La ribera permite relacionar los usos agrícolas del agua con otras formas de disfrutar del río. El paisaje fluvial también es un espacio de encuentro y ocio.",
+          "mapsQuery": "Río Segura Blanca Murcia",
           "sources": [
             {
               "label": "Turismo Región de Murcia",
@@ -835,7 +756,7 @@
       "summary": "La penúltima parada reúne las norias, el paseo de los Santos Médicos, el centro de Abarán y sus dulces tradicionales.",
       "history": "La iglesia de San Pablo figura entre los principales edificios históricos de Abarán.",
       "look": "Los cangilones y el paso del agua desde la acequia al canal superior.",
-      "visit": "Aparca en una zona permitida y recorre los lugares de esta parada a pie. Las visitas interiores, las actividades y las caminatas largas se preparan según las indicaciones de cada lugar. Después, continúa en coche a la siguiente localidad.",
+      "visit": "Las norias, la ermita y las tradiciones gastronómicas reúnen patrimonio técnico, memoria religiosa y vida cotidiana.",
       "lat": 38.20305556,
       "lon": -1.40027778,
       "sources": [
@@ -864,10 +785,7 @@
           "summary": "Ingenios que explican cómo se riega la huerta.",
           "history": "La Grande, Hoya de Don García, Candelón y La Ñorica muestran distintas formas de elevar agua.",
           "look": "Los cangilones y el paso del agua desde la acequia al canal superior.",
-          "visit": "Consulta el folleto oficial y elige cuánto caminar. Respeta las instalaciones y los cultivos.",
-          "effort": "Paseo",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "Las norias permiten seguir el recorrido del agua desde la acequia hasta los cultivos. Su mecanismo forma parte del patrimonio técnico de la huerta.",
           "mapsQuery": "Noria Grande Abarán",
           "sources": [
             {
@@ -887,10 +805,7 @@
           "summary": "Una vista del valle desde el propio pueblo.",
           "history": "La ermita está vinculada a los patronos de Abarán y su paseo permite contemplar el entorno.",
           "look": "El perfil del valle y la Sierra del Oro.",
-          "visit": "Visita el paseo exterior; consulta el acceso al templo. Ten en cuenta las pendientes.",
-          "effort": "Con subida",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "La vinculación de la ermita con los patronos permite leer el lugar desde la tradición local. El paseo lo conecta visualmente con el paisaje del valle.",
           "mapsQuery": "Ermita Santos Médicos Abarán",
           "sources": [
             {
@@ -910,10 +825,7 @@
           "summary": "Una vuelta urbana para completar las norias.",
           "history": "La iglesia de San Pablo figura entre los principales edificios históricos de Abarán.",
           "look": "La vida de sus calles y las vistas entre edificios.",
-          "visit": "Aparca fuera de los pasos más estrechos y continúa a pie. El interior del templo depende de su apertura.",
-          "effort": "Paseo",
-          "cost": "Exterior libre",
-          "season": "Todo el año",
+          "visit": "El templo y las calles del centro reúnen patrimonio religioso y vida urbana. Las vistas entre edificios enlazan el caserío con su entorno.",
           "mapsQuery": "Iglesia San Pablo Abarán",
           "sources": [
             {
@@ -932,10 +844,7 @@
           "summary": "Un recuerdo comestible del viaje.",
           "history": "Las picardías son caramelos con avellana; también aparecen toñas y otros dulces tradicionales.",
           "look": "La repostería artesana local.",
-          "visit": "Pregunta por elaboraciones y alérgenos en el comercio que elijas.",
-          "effort": "Parada libre",
-          "cost": "Compra opcional",
-          "season": "Todo el año",
+          "visit": "El caramelo, la avellana y las elaboraciones de repostería forman parte de la identidad gastronómica de Abarán.",
           "mapsQuery": "Abarán Murcia",
           "sources": [
             {
@@ -952,10 +861,10 @@
       "title": "Cieza · historia y paisaje de la vega",
       "category": "Final del recorrido",
       "time": "PARADA 8 · Cieza",
-      "summary": "Termina en Cieza con el centro y el Museo de Siyasa. Esta parada incluye el yacimiento, Almadenes y la floración, según el acceso, las reservas y la época.",
+      "summary": "Termina en Cieza con el centro y el Museo de Siyasa. El yacimiento, Almadenes y las huertas amplían la mirada sobre su historia y su paisaje.",
       "history": "El museo conserva reproducciones de viviendas de Siyasa; el Balcón del Muro abre la ciudad al paisaje.",
       "look": "La forma de las casas andalusíes y la huerta desde el mirador.",
-      "visit": "Aquí termina la ruta. Prepara por separado las visitas con reserva y las excursiones del entorno; la floración solo se ve en su temporada.",
+      "visit": "El final del recorrido reúne el paisaje de la vega y la memoria de Siyasa, desde las formas de habitar hasta los cultivos.",
       "lat": 38.2391225,
       "lon": -1.4189731,
       "sources": [
@@ -985,10 +894,7 @@
           "summary": "Una ampliación al norte: historia y vistas de la vega.",
           "history": "El museo conserva reproducciones de viviendas de Siyasa; el Balcón del Muro abre la ciudad al paisaje.",
           "look": "La forma de las casas andalusíes y la huerta desde el mirador.",
-          "visit": "Consulta horarios del museo; puedes hacer el paseo exterior independientemente.",
-          "effort": "Paseo",
-          "cost": "Exterior libre; museo a consultar",
-          "season": "Todo el año",
+          "visit": "Las viviendas de Siyasa y la vista de la vega permiten relacionar las formas de habitar con el paisaje de Cieza.",
           "mapsQuery": "Museo de Siyasa Cieza",
           "sources": [
             {
@@ -1008,10 +914,7 @@
           "summary": "La ciudad andalusí, en su propio emplazamiento.",
           "history": "El yacimiento permite acercarse a la organización de una población medieval.",
           "look": "La distribución de las viviendas y su posición sobre la vega.",
-          "visit": "Prepara el acceso y la visita con turismo local; no lo confundas con el museo del centro.",
-          "effort": "Visita con desplazamiento",
-          "cost": "Consultar visita",
-          "season": "Todo el año",
+          "visit": "La organización de las casas y su posición sobre la vega ayudan a imaginar la vida cotidiana de una población andalusí.",
           "mapsQuery": "Yacimiento Medina Siyasa Cieza",
           "sources": [
             {
@@ -1032,10 +935,7 @@
           "summary": "Una excursión propia en el entorno Cieza–Calasparra.",
           "history": "El cañón del Segura combina un relieve abrupto con patrimonio prehistórico en la Serreta.",
           "look": "La relación entre los cortados y el cauce.",
-          "visit": "La cueva requiere organizar una visita autorizada. Para descensos fluviales, contrata una actividad con operador.",
-          "effort": "Actividad organizada",
-          "cost": "Reserva / condiciones a consultar",
-          "season": "Todo el año",
+          "visit": "El relieve del cañón y el patrimonio prehistórico permiten leer distintas escalas de tiempo en un mismo entorno.",
           "mapsQuery": "Cueva Sima de la Serreta Cieza",
           "sources": [
             {
@@ -1056,13 +956,10 @@
             "Naturaleza",
             "Actividades"
           ],
-          "summary": "Un extra estacional para volver a la zona.",
+          "summary": "El ciclo de los frutales transforma los colores de la huerta.",
           "history": "La floración de los melocotoneros transforma las huertas de Cieza.",
           "look": "Los cambios de color entre parcelas y variedades.",
-          "visit": "Consulta la campaña anual y su evolución. Las fechas dependen del tiempo; no es una propuesta para cualquier mes.",
-          "effort": "Paseo",
-          "cost": "Exterior libre",
-          "season": "Estacional: final de invierno / primavera",
+          "visit": "Los colores de los frutales forman parte del ciclo agrícola. El paisaje expresa tanto la diversidad de variedades como el trabajo sobre la huerta.",
           "mapsQuery": "Cieza Murcia floración",
           "sources": [
             {

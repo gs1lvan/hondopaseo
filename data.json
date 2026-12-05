@@ -5,20 +5,16 @@
     {
       "id": 1,
       "title": "Puerto · inicio y final",
-      "time": "10:00 · salida | 19:00 · regreso",
+      "time": "PARADA 1 · Puerto",
       "history": "El frente marítimo permite entender la relación entre Cartagena y su puerto. La ampliación portuaria de comienzos del siglo XX transformó este entorno y dio lugar a la cercana plaza de los Héroes de Cavite.",
       "look": "Compara las fachadas históricas del frente urbano con los muelles y embarcaciones. Es un buen lugar para fotografiar la relación entre la ciudad y el mar.",
-      "visit": "Aquí empieza y termina el recorrido. El sábado 5 de diciembre de 2026, a las 19:00, se anuncia el encendido navideño con música, 300 drones y fuegos artificiales. El marcador es orientativo: no señala el escenario ni una entrada de aparcamiento. El domingo 6 no se repite el acto inaugural.",
+      "visit": "Aquí empieza y termina el recorrido. Muelles, embarcaciones y fachadas forman un mismo paisaje urbano: la ciudad se reconoce en su relación con el mar.",
       "lon": -0.9850843,
       "lat": 37.597736,
       "sources": [
         {
           "url": "https://www.turismoregiondemurcia.es/es/lugar_de_interes/plaza-de-los-heroes-de-cavite-y-cuba-7963/",
           "label": "Historia del frente marítimo"
-        },
-        {
-          "url": "https://www.cartagena.es/detalle_noticias.asp?id=90379",
-          "label": "Programa del encendido"
         }
       ],
       "category": "El mar"
@@ -26,10 +22,10 @@
     {
       "id": 2,
       "title": "Paseo de Alfonso XII · patrimonio marítimo",
-      "time": "10:10 · paseo junto al agua",
+      "time": "PARADA 2 · Paseo de Alfonso XII",
       "history": "En este paseo se encuentra ARQVA, el Museo Nacional de Arqueología Subacuática. Su sede actual se inauguró en 2008 y está dedicada a investigar, conservar y explicar el patrimonio sumergido español.",
       "look": "Observa la arquitectura contemporánea del museo y el contraste con las construcciones históricas del puerto. La arqueología submarina ayuda a conocer los viajes y el comercio del pasado.",
-      "visit": "La ruta propone un paseo exterior, no la entrada al museo. Después continúa hacia la calle Gisbert para acercarte al entorno del anfiteatro. El punto está en el paseo, no en la puerta de ARQVA.",
+      "visit": "El paseo une la actividad del puerto con la memoria de la navegación. El patrimonio sumergido habla de intercambios, mercancías y formas de vida conectadas por el Mediterráneo.",
       "lon": -0.9822334,
       "lat": 37.5974676,
       "sources": [
@@ -42,21 +38,17 @@
     },
     {
       "id": 3,
-      "title": "Anfiteatro Romano · parada exterior",
-      "time": "10:45 · 15–25 minutos",
+      "title": "Anfiteatro Romano · dos épocas superpuestas",
+      "time": "PARADA 3 · Anfiteatro Romano",
       "history": "Se construyó a mediados del siglo I d. C. para combates de gladiadores y espectáculos con animales. Podía acoger aproximadamente entre 10.000 y 11.000 espectadores. En 1854 se levantó sobre él la plaza de toros, que ocultó buena parte del edificio romano.",
       "look": "La curiosidad es la superposición de dos edificios de espectáculos separados por muchos siglos. Las excavaciones han recuperado accesos abovedados y estructuras relacionadas con la arena.",
-      "visit": "Parada en el entorno público exterior. No hay visita interior confirmada para el 5–6 de diciembre de 2026. Respeta las vallas y los desvíos de obras; no todos los restos son visibles desde la calle. Consulta: 968 500 093.",
+      "visit": "La superposición del anfiteatro y la plaza de toros muestra cómo un mismo lugar puede conservar usos y formas de épocas distintas. Ambos edificios se organizaron alrededor de un espacio central para los espectáculos.",
       "lon": -0.9806919,
       "lat": 37.6009114,
       "sources": [
         {
           "url": "https://puertodeculturas.cartagena.es/ficha_anfiteatro_romano.asp",
           "label": "Historia y visitas del anfiteatro"
-        },
-        {
-          "url": "https://www.cartagena.es/detalle_noticias.asp?id=90864",
-          "label": "Situación de las obras · 2/12/2026"
         }
       ],
       "category": "Cartagena romana"
@@ -64,10 +56,10 @@
     {
       "id": 4,
       "title": "Plaza de la Merced · El Lago",
-      "time": "11:20 · 15–20 minutos",
+      "time": "PARADA 4 · Plaza de la Merced",
       "history": "La plaza tomó su nombre de un convento de la Merced hoy desaparecido. Su remodelación de 1878 incorporó especies adaptadas al clima. En 1926 se añadió el monumento al comandante Villamartín.",
       "look": "Busca el Palacio Aguirre, de 1901: su torre de esquina, la cerámica de colores y las abejas decorativas son detalles característicos. El edificio está vinculado al Museo Regional de Arte Moderno.",
-      "visit": "Paseo exterior por la plaza. Continúa por el entorno de la plaza de Risueño hacia la calle del Duque. Parte del patrimonio arqueológico del entorno sigue pendiente de recuperación.",
+      "visit": "La plaza reúne jardín, monumentos y arquitectura urbana. El Palacio Aguirre permite relacionar este espacio de encuentro con el modernismo del centro histórico.",
       "lon": -0.981339,
       "lat": 37.6024686,
       "sources": [
@@ -81,10 +73,10 @@
     {
       "id": 5,
       "title": "Calle del Duque · la ciudad romana bajo tus pies",
-      "time": "11:40 · paseo hacia el museo",
+      "time": "PARADA 5 · Calle del Duque",
       "history": "Este tramo permite enlazar el casco histórico con sus yacimientos romanos. Cerca está el Augusteum, en la calle Caballero, un espacio vinculado al culto al emperador Augusto.",
       "look": "Imagina el contraste entre las viviendas actuales y los edificios públicos de Carthago Nova conservados bajo el nivel de la calle. El culto imperial también servía para difundir el poder de Roma.",
-      "visit": "Esta parada es un enlace a pie: no incluye entrada al Augusteum. Sigue hacia la plaza de San Ginés y la calle San Francisco para llegar al callejón de Zorrilla.",
+      "visit": "La ciudad romana queda bajo las calles del casco histórico. La cercanía del Augusteum recuerda que los espacios religiosos y políticos también formaban parte de la vida urbana de Carthago Nova.",
       "lon": -0.9822267,
       "lat": 37.6019325,
       "sources": [
@@ -98,16 +90,16 @@
     {
       "id": 6,
       "title": "Casa Museo Isaac Peral · callejón de Zorrilla",
-      "time": "12:00 · 40–60 minutos",
+      "time": "PARADA 6 · Casa Museo Isaac Peral",
       "history": "Isaac Peral nació en Cartagena el 1 de junio de 1851. Marino e inventor, desarrolló el submarino torpedero eléctrico. Su casa natal abrió como museo el 1 de junio de 2026, coincidiendo con el 175 aniversario de su nacimiento.",
       "look": "En el edificio se conservaron la escalera, elementos de madera y un aljibe del siglo XVIII visible bajo un suelo de vidrio. En la esquina con la calle San Francisco hay un mural dedicado al inventor y a su submarino.",
-      "visit": "Dirección: callejón de Zorrilla, 3. Horario de invierno publicado: martes a domingo, 10:00–17:30. Entrada general: 4 €; reducida: 3 €. Visita guiada publicada a las 12:00, de unos 40 minutos, sujeta a disponibilidad. Marcador orientativo en el callejón.",
+      "visit": "La casa natal relaciona la biografía del inventor con un espacio doméstico de Cartagena. La escalera, la madera y el aljibe ayudan a mirar la vivienda más allá de la figura de Peral.",
       "lon": -0.9837469,
       "lat": 37.6012301,
       "sources": [
         {
           "url": "https://puertodeculturas.cartagena.es/ficha_isaac_peral.asp",
-          "label": "Información, horarios y entradas"
+          "label": "Casa natal de Isaac Peral · Cartagena Puerto de Culturas"
         },
         {
           "url": "https://www.cartagena.es/detalle_noticias.asp?id=88397",
@@ -119,10 +111,10 @@
     {
       "id": 7,
       "title": "Plaza de San Francisco · Casa Maestre",
-      "time": "13:00 · pausa para comer",
+      "time": "PARADA 7 · Plaza de San Francisco",
       "history": "La Casa Maestre, de 1906, es una de las fachadas modernistas de la plaza. Su diseño se inspira en la Casa Calvet de Gaudí; la fachada es la parte conservada conforme al proyecto original.",
       "look": "Detente en la ornamentación de la puerta, el mirador central y las curvas de las ventanas. Mira las fachadas desde cierta distancia para apreciar la composición completa.",
-      "visit": "Buen punto del recorrido para comer o tomar algo. La Casa Maestre es de acceso privado: se contempla desde el exterior. El marcador está en el borde peatonal de la plaza.",
+      "visit": "La fachada de la Casa Maestre reúne miradores, curvas y ornamentación floral. Su composición permite reconocer cómo la arquitectura doméstica también expresa la posición social de quienes la encargaron.",
       "lon": -0.9843008,
       "lat": 37.6021555,
       "sources": [
@@ -135,17 +127,17 @@
     },
     {
       "id": 8,
-      "title": "Santa Florentina · paseo comercial y Navidad",
-      "time": "15:00 · paseo sin prisas",
-      "history": "Santa Florentina forma parte del conjunto de calles del centro que reciben iluminación navideña en 2026. Los motivos anunciados para estas vías se inspiran en ramas de almendro.",
-      "look": "Compara la decoración de esta calle con la de Carmen y Jabonerías. De día puedes fijarte en escaparates y fachadas; las luces se estrenan el sábado 5 a las 19:00.",
-      "visit": "El marcador señala el extremo de Santa Florentina próximo a San Fernando y Juan XXIII. La ruta continúa hacia Canales y la calle del Carmen. La apertura de cada comercio depende del establecimiento.",
+      "title": "Santa Florentina · la vida comercial del centro",
+      "time": "PARADA 8 · Santa Florentina",
+      "history": "Santa Florentina forma parte del eje comercial del centro de Cartagena. Su relación con Carmen y Jabonerías permite observar cómo se enlazan calles, cruces y espacios de encuentro.",
+      "look": "Observa los escaparates, los balcones y las fachadas. Compara la anchura de la calle y sus cruces con los de Carmen y Jabonerías.",
+      "visit": "El interés está en la calle como espacio compartido: escaparates, viviendas y cruces reúnen la vida comercial y cotidiana. Desde aquí, el recorrido enlaza con Carmen y Jabonerías.",
       "lon": -0.9872203,
       "lat": 37.6041689,
       "sources": [
         {
-          "url": "https://www.cartagena.es/detalle_noticias.asp?id=90379",
-          "label": "Decoración navideña anunciada para 2026"
+          "url": "https://turismo.cartagena.es/itinerario_modernista.asp",
+          "label": "Arquitectura del centro · itinerario municipal"
         }
       ],
       "category": "Calles con vida"
@@ -153,10 +145,10 @@
     {
       "id": 9,
       "title": "Calle del Carmen · historia y escaparates",
-      "time": "15:30 · paseo comercial",
+      "time": "PARADA 9 · Calle del Carmen",
       "history": "El nombre de la calle se vincula a la iglesia del Carmen. El templo fue construido entre finales del siglo XVII y 1710 como iglesia del convento de San Joaquín, de los Carmelitas Descalzos.",
       "look": "Si recorres la calle, busca la iglesia y compara su fachada con los edificios comerciales. En este eje también está la Casa Dorda, obra de Víctor Beltrí con balcones y decoración floral.",
-      "visit": "El punto marca el cruce con San Roque, no la puerta de la iglesia. Desde aquí, San Roque permite pasar a Jabonerías y continuar el recorrido circular.",
+      "visit": "La iglesia, las viviendas y los comercios permiten leer distintos usos de una misma calle. Su nombre conserva el vínculo con el antiguo conjunto carmelita.",
       "lon": -0.9897635,
       "lat": 37.6044055,
       "sources": [
@@ -174,20 +166,16 @@
     {
       "id": 10,
       "title": "Calle Jabonerías · memoria de los oficios",
-      "time": "16:00 · paseo comercial",
+      "time": "PARADA 10 · Calle Jabonerías",
       "history": "El nombre de Jabonerías recuerda las fábricas y almacenes de jabón que existieron en esta zona. Es un ejemplo de cómo los nombres de las calles conservan la memoria de sus antiguos oficios.",
-      "look": "Además de los escaparates, observa los balcones y los cambios de anchura de la calle. La Navidad de 2026 incluye aquí motivos luminosos de inspiración vegetal.",
-      "visit": "Recorre Jabonerías hacia el sureste hasta enlazar con el entorno del Icue y Puertas de Murcia. Este tramo evita volver por la calle del Carmen.",
+      "look": "Además de los escaparates, observa los balcones y los cambios de anchura de la calle. El trazado permite descubrir cómo se enlazan los espacios del centro.",
+      "visit": "La memoria de los oficios permanece en el nombre de la calle, aunque el paisaje urbano se transforme. Jabonerías permite relacionar el trabajo artesanal con la vida del centro.",
       "lon": -0.9903287,
       "lat": 37.6040547,
       "sources": [
         {
           "url": "https://cartagenadelevante.com/2013/09/26/cartagena-jabonerias-versus-sagasta/",
           "label": "Historia del nombre de la calle"
-        },
-        {
-          "url": "https://www.cartagena.es/detalle_noticias.asp?id=90379",
-          "label": "Decoración navideña"
         }
       ],
       "category": "Memoria de los oficios"
@@ -195,10 +183,10 @@
     {
       "id": 11,
       "title": "Puertas de Murcia · El Icue y Palacio Pedreño",
-      "time": "16:20 · 10–15 minutos",
+      "time": "PARADA 11 · Puertas de Murcia",
       "history": "En el encuentro de Puertas de Murcia con Carmen, Santa Florentina y Sagasta está El Icue, escultura de Manuel Ardil Pagán que representa al muchacho popular que deambulaba por los muelles de Cartagena.",
       "look": "Antes de continuar, busca la figura del Icue en el cruce. Frente a ella está el Palacio Pedreño, cuya decoración incluye una cabeza de Mercurio, personaje asociado al comercio.",
-      "visit": "El marcador se sitúa más adelante, en Puertas de Murcia: el Icue queda al paso desde Jabonerías. Continúa hacia San Sebastián. Es un tramo comercial para caminar despacio.",
+      "visit": "El Icue recuerda a la gente de los muelles, mientras que Mercurio remite al comercio. La escultura y la decoración del palacio cuentan dos maneras de representar la identidad portuaria de Cartagena.",
       "lon": -0.9876381,
       "lat": 37.6022789,
       "sources": [
@@ -216,10 +204,10 @@
     {
       "id": 12,
       "title": "Plaza de San Sebastián · detalles modernistas",
-      "time": "16:40 · 10–15 minutos",
+      "time": "PARADA 12 · Plaza de San Sebastián",
       "history": "Desde este entorno puedes acercarte al Gran Hotel, inaugurado en 1916. Su arquitectura combina influencias del modernismo francés y vienés.",
       "look": "Su elemento más reconocible es la esquina curva coronada por una cúpula. Observa también la alternancia de colores de las plantas y los detalles de hierro.",
-      "visit": "La parada es exterior. Después baja por la calle Mayor hacia el Ayuntamiento. En la plaza se ha anunciado un gran ángel luminoso para la Navidad de 2026.",
+      "visit": "El Gran Hotel destaca por la composición de su esquina: la curva y la cúpula ordenan la fachada. Los colores y el trabajo del hierro completan su lenguaje modernista.",
       "lon": -0.9867832,
       "lat": 37.6015629,
       "sources": [
@@ -230,10 +218,6 @@
         {
           "url": "https://turismo.cartagena.es/itinerario_modernista.asp",
           "label": "Detalles arquitectónicos · ruta municipal"
-        },
-        {
-          "url": "https://www.cartagena.es/detalle_noticias.asp?id=90379",
-          "label": "Navidad 2026"
         }
       ],
       "category": "Modernismo"
@@ -241,10 +225,10 @@
     {
       "id": 13,
       "title": "Calle Mayor · fachadas para mirar hacia arriba",
-      "time": "17:00 · 20–30 minutos",
+      "time": "PARADA 13 · Calle Mayor",
       "history": "La calle Mayor concentra edificios del modernismo cartagenero. En la Casa Llagostera, de 1916, la cerámica de Gaspar Polo representa a Minerva y Mercurio y los escudos de Barcelona, Cartagena y Manlleu.",
       "look": "Busca también los miradores blancos de la Casa Cervantes y los símbolos de sus fachadas relacionados con el comercio, la industria y la minería.",
-      "visit": "La ruta propone contemplar los exteriores y pasear por el eje comercial. La accesibilidad interior depende de cada edificio. Continúa hacia la plaza del Ayuntamiento.",
+      "visit": "Las fachadas relacionan la arquitectura con el comercio, la industria y la minería. Los símbolos y las figuras mitológicas forman parte del relato público de estos edificios.",
       "lon": -0.9863204,
       "lat": 37.6001941,
       "sources": [
@@ -258,20 +242,16 @@
     {
       "id": 14,
       "title": "Plaza del Ayuntamiento · Palacio Consistorial",
-      "time": "17:30 · 20–30 minutos",
+      "time": "PARADA 14 · Plaza del Ayuntamiento",
       "history": "El Palacio Consistorial se construyó entre 1900 y 1907, con proyecto de Tomás Rico y colaboración de Francisco de Paula Oliver. Su planta triangular permite que cada una de sus tres fachadas sea distinta.",
       "look": "Fíjate en las cúpulas, los escudos y las cabezas decorativas. En su construcción se usaron mármol de Macael, granito, hierro y zinc. Si visitas el interior, destaca la escalera imperial.",
-      "visit": "La parada principal es exterior; consulta aparte el acceso al interior. En esta plaza se ha anunciado un árbol navideño transitable de 20 metros. Las luces se estrenan el sábado 5 a las 19:00.",
+      "visit": "La planta triangular y las tres fachadas dan al palacio distintas presencias en la plaza. Mármol, granito, hierro y zinc permiten apreciar la variedad de materiales de la arquitectura institucional.",
       "lon": -0.9856867,
       "lat": 37.5992244,
       "sources": [
         {
           "url": "https://itrem.carm.es/es/monumento/palacio-consistorial-350/",
           "label": "Palacio Consistorial · Turismo Región de Murcia"
-        },
-        {
-          "url": "https://www.cartagena.es/detalle_noticias.asp?id=90379",
-          "label": "Árbol y decoración navideña"
         }
       ],
       "category": "Patrimonio"
@@ -279,10 +259,10 @@
     {
       "id": 15,
       "title": "Héroes de Cavite · memoria naval",
-      "time": "18:00 · regreso al puerto",
+      "time": "PARADA 15 · Héroes de Cavite",
       "history": "El monumento se inauguró en 1923 y es obra de Julio González Pola, financiada por suscripción pública. Recuerda a los caídos de 1898; Cartagena fue puerto de partida de la escuadra de Cuba.",
       "look": "Observa las figuras del conjunto y cómo se relacionan con el frente marítimo. El espacio de la plaza surgió tras la transformación de la antigua dársena de botes a comienzos del siglo XX.",
-      "visit": "Desde aquí regresa a la parada 01, cerrando el círculo en el puerto. Si vas el sábado 5, puedes esperar al encendido de las 19:00; después, un paseo por las calles del centro permite ver las luces encendidas.",
+      "visit": "El monumento une memoria naval y espacio público. Desde la plaza, el recorrido vuelve al puerto y cierra el paseo entre la historia de la ciudad y su frente marítimo.",
       "lon": -0.9859244,
       "lat": 37.5981993,
       "sources": [
@@ -1153,7 +1133,7 @@
     {
       "id": 14,
       "title": "La ciudad que miraba al mar",
-      "copy": "Cúpulas, mármol y una plaza que se ilumina en Navidad."
+      "copy": "Cúpulas, mármol y las tres fachadas del Palacio Consistorial."
     }
   ]
 }

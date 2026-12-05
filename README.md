@@ -7,7 +7,7 @@ La primera ruta es **Cartagena a pie**: un recorrido circular de unos **3,9 km**
 ## Qué incluye
 
 - Fotografías reales con sus autores y licencias.
-- Historia, curiosidades y recomendaciones en cada parada.
+- Historia, arquitectura, paisaje y vida local en cada parada.
 - Botones Anterior y Siguiente y swipe en ambos sentidos, con vuelta entre última y primera parada.
 - Lista completa de paradas sin buscador y mapa interactivo.
 - Enlaces para caminar hasta la siguiente parada en Google Maps.
@@ -52,7 +52,7 @@ Genera `descargas/HondoPaseo_Cartagena.html`, con estilos, código, textos y fot
 
 La segunda guía es **Valle de Ricote**: una ruta definida de **8 paradas ordenadas**, de Archena a Cieza, en coche entre localidades y a pie dentro de ellas. Cada parada reúne sus lugares y actividades; se conservan las 34 propuestas originales y sus fuentes. No hay filtros ni selector de planes.
 
-El orden es Archena, Villanueva del Río Segura, Ulea, Ojós, Ricote, Blanca, Abarán y Cieza. Las caminatas largas, actividades y visitas con reserva se identifican en su parada. No se fija un número de días. Los marcadores y el KML sitúan las localidades; no contienen un trazado GPS por carretera ni de senderismo.
+El orden es Archena, Villanueva del Río Segura, Ulea, Ojós, Ricote, Blanca, Abarán y Cieza. Los lugares de cada parada se presentan por sus temas culturales y paisajísticos. No se fija un número de días. Los marcadores y el KML sitúan las localidades; no contienen un trazado GPS por carretera ni de senderismo.
 
 `ricote.html`, `ricote.json` y `ricote-photos.json` contienen la guía. Usa el mismo `app.js`, navegación, estilos y controles que Cartagena. La exportación autónoma sigue siendo la de Cartagena; desde ella se enlaza a Ricote en la web.
 
@@ -66,7 +66,7 @@ Estos ajustes son generales de HondoPaseo y también deben usarse al añadir nue
 - Kilómetros: las rutas exclusivamente a pie muestran siempre la distancia de `guide.distance` con el texto «a pie» (por ejemplo, «3,9 km a pie»). Se presenta en la cabecera fija, la portada, las fichas y los encabezados de la lista de paradas, el mapa y los créditos, con el mismo estilo azul bajo el título. Los encabezados de las listas permanecen visibles al desplazarse. Las rutas que incluyen coche, como Ricote, no muestran kilómetros, tampoco los de sus paseos internos. Todas las rutas comparten `updateRouteDistances()` y los elementos `[data-route-distance]`.
 - Lista de paradas: muestra todas las paradas ordenadas, sin buscador.
 - Mapas: los recorridos a pie muestran la línea del paseo. Las rutas con traslados en coche muestran solo las paradas, sin líneas entre ellas; los lugares de cada parada se exploran libremente a pie.
-- Icono HP: vuelve directamente a la portada de la ruta actual mediante `hondopaseo:home`, cerrando cualquier diálogo y desplazándose al inicio. El nombre «HondoPaseo» abre el menú compartido de `menu.js`, con Rutas guardadas y las ideas de ejemplo. Son dos botones independientes accesibles con teclado.
+- Icono HP: vuelve a `index.html`, donde se elige entre las rutas. La opción «Inicio de esta ruta» del menú abre su portada mediante `hondopaseo:home`. El nombre «HondoPaseo» abre el menú compartido de `menu.js`, con Rutas guardadas y las ideas de ejemplo. Son dos botones independientes accesibles con teclado.
 - Accesos destacados **Paradas** y **Mapa** inmediatamente después de las etiquetas informativas de la portada, con las clases compartidas `hero-route-actions` y `hero-route-button`.
 - Botón **Iniciar ruta** centrado horizontal y verticalmente sobre la imagen de portada, con fondo oscuro semitransparente y texto blanco, compartido por todas las rutas y estilos. Abre la primera parada al entrar; muestra **Continuar ruta** después de visitar una parada durante esa sesión. El mismo control conserva la navegación y el progreso temporal, sin duplicarse bajo la portada.
 - Progreso temporal mediante `route-progress.js`, solo en memoria mientras se permanece en la ruta actual. Al recargar, entrar en otra ruta o volver a ella con el navegador, se reinicia y se muestra su portada con «Iniciar paseo» desde la primera parada. Un fragmento antiguo como `#parada-15` tampoco restaura el punto al abrir la página. Volver a la portada de la misma ruta sin abandonarla permite continuar durante ese uso. No se lee ni se guarda el progreso en almacenamiento persistente del navegador.
@@ -80,6 +80,10 @@ Estos ajustes son generales de HondoPaseo y también deben usarse al añadir nue
 - Navegación entre paradas con `swipe.js`: derecha a izquierda avanza y de izquierda a derecha retrocede, con transición en ambos sentidos. La última enlaza con la primera y la primera con la última, incluso en las rutas lineales; este ciclo es solo de navegación por las fichas y no añade un traslado al mapa. Los enlaces a pie o en coche siguen terminando donde acaba el recorrido real. Todas usan `guideView`, `nextButton` y `prevButton`, sin interferir con el desplazamiento vertical ni los controles.
 
 Las guías cargan `route-progress.js` antes de `app.js`, que crea el progreso con un identificador de ruta único. Los datos comparten el esquema `stops`, `highlights`, `circular` y `travelMode`; una parada puede reunir varios lugares en `places`. El progreso previo guardado por versiones antiguas se ignora. Al añadir una guía, registrar también sus enlaces en el menú, el selector y los recursos de `sw.js`.
+
+## Criterio editorial
+
+Los textos de todas las rutas se centran en historia, arquitectura, paisaje, cultura y vida local. Se conservan las fechas históricas y las fechas de las fotografías de archivo. No se incluyen agendas de eventos, horarios de visita, duraciones programadas, precios, gratuidad, reservas, disponibilidad ni estados de obras o accesos. Las fichas de lugares usan categorías temáticas en lugar de costes o temporadas. Las portadas, los pies de foto y los KML siguen el mismo criterio; los KML conservan los nombres de archivo para mantener sus enlaces.
 
 ## Fotografías de cada parada
 

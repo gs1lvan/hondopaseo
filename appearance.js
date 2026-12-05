@@ -91,9 +91,9 @@
     scope.querySelectorAll('.note-icon').forEach(el => {el.innerHTML = icons(style,'note');});
   }
   const words = {
-    esencial: ['Historia del lugar','Fíjate en…','Para tu visita','Anterior','Siguiente','En esta parada','Fotografías y fuentes'],
-    cuaderno: ['Apuntes del lugar','Fíjate en…','Antes de seguir','Anterior','Siguiente','En este rincón','De dónde sale este cuaderno'],
-    patrimonio: ['Historia y contexto','Detalles del lugar','Información para la visita','Anterior','Siguiente','Lugares de interés','Fotografías y fuentes']
+    esencial: ['Historia del lugar','Fíjate en…','El lugar y su entorno','Anterior','Siguiente','En esta parada','Fotografías y fuentes'],
+    cuaderno: ['Apuntes del lugar','Fíjate en…','Una mirada más','Anterior','Siguiente','En este rincón','De dónde sale este cuaderno'],
+    patrimonio: ['Historia y contexto','Detalles del lugar','Contexto cultural','Anterior','Siguiente','Lugares de interés','Fotografías y fuentes']
   };
   let originalHeroTitle;
   function updateCopy() {
