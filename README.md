@@ -121,3 +121,9 @@ Los estilos afectan a portadas, fotografías, fichas, comentarios, menús, lista
 Cuaderno prestado usa la fuente local Nothing You Could Do (`HP Journal`, licencia OFL), tinta grafito y acentos de acuarela azul, coral, salvia y ocre, con paletas específicas clara y oscura. Sus portadas muestran las ilustraciones decorativas de `assets/journal/` y un recorte de guía, y los controles, menús, notas, fichas, marcadores y miniaturas comparten ese lenguaje. Las ilustraciones se identifican en los créditos; las fotografías de las paradas conservan sus fuentes originales. En oscuro la ilustración aparece como una lámina clara sobre el papel oscuro.
 
 Las ilustraciones son decorativas y no añaden trazados o puntos al mapa de navegación. El esquema sobre las fotos sigue usando las coordenadas de las paradas. Cambiar a Esencial o Patrimonio restaura su composición y sus títulos. Se mantiene la preferencia del usuario, y las nuevas fuentes e ilustraciones se incluyen en la caché y la exportación autónoma.
+
+### Acuarelas en Cuaderno prestado
+
+Las 69 fotografías de las 23 paradas de Cartagena y Ricote tienen una adaptación en acuarela generada a partir del original. Se muestran únicamente en Cuaderno prestado (claro y oscuro), incluyendo destacados, lista, fotografía seleccionada y miniaturas. Cambiar de estilo conserva la vista seleccionada y recupera las fotografías originales en Esencial y Patrimonio. Las acuarelas y sus miniaturas se guardan para uso sin conexión. El exportador incluye ambas versiones.
+
+Los pies de imagen identifican las acuarelas como interpretaciones y conservan la descripción del original, también en las imágenes de archivo. Cada versión mantiene la atribución y licencia de su fotografía de referencia, disponibles en las fuentes de la parada.

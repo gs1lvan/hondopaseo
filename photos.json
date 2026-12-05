@@ -27,7 +27,9 @@
         "label": "El puerto",
         "caption": "Puerto de Cartagena fotografiado en 2021.",
         "thumbnail": "assets/gallery/cartagena-1-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-1-1.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-1-1-thumb.webp"
       },
       {
         "title": "Paseo Alfonso XII, Cartagena, Spain.jpg",
@@ -40,9 +42,13 @@
         "label": "Frente marítimo",
         "caption": "Vista desde el paseo de Alfonso XII hacia la plaza de los Héroes de Cavite.",
         "thumbnail": "assets/gallery/cartagena-1-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-1-2.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-1-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/cartagena-1-0.webp",
+    "watercolorThumbnail": "assets/watercolor/cartagena-1-0-thumb.webp"
   },
   {
     "id": 2,
@@ -72,7 +78,9 @@
         "label": "El edificio",
         "caption": "Otra vista del edificio de ARQVA, el Museo Nacional de Arqueología Subacuática.",
         "thumbnail": "assets/gallery/cartagena-2-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-2-1.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-2-1-thumb.webp"
       },
       {
         "title": "ARQUA.jpg",
@@ -85,9 +93,13 @@
         "label": "Junto al muelle",
         "caption": "ARQVA en el muelle de Alfonso XII. La parada propone el paseo exterior.",
         "thumbnail": "assets/gallery/cartagena-2-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-2-2.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-2-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/cartagena-2-0.webp",
+    "watercolorThumbnail": "assets/watercolor/cartagena-2-0-thumb.webp"
   },
   {
     "id": 3,
@@ -117,7 +129,9 @@
         "label": "Bajo la arena",
         "caption": "Fossa bestiaria del anfiteatro fotografiada en 2024. Imagen del yacimiento; no confirma acceso interior.",
         "thumbnail": "assets/gallery/cartagena-3-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-3-1.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-3-1-thumb.webp"
       },
       {
         "title": "Cartagena - Vistas desde el Parque Torres 1.jpg",
@@ -130,9 +144,13 @@
         "label": "Desde lo alto",
         "caption": "Vista de Cartagena desde el Parque Torres, con el entorno del anfiteatro y la plaza de toros.",
         "thumbnail": "assets/gallery/cartagena-3-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-3-2.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-3-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/cartagena-3-0.webp",
+    "watercolorThumbnail": "assets/watercolor/cartagena-3-0-thumb.webp"
   },
   {
     "id": 4,
@@ -162,7 +180,9 @@
         "label": "Otra perspectiva",
         "caption": "Otra perspectiva del Palacio de Aguirre, fotografiado en 2017.",
         "thumbnail": "assets/gallery/cartagena-4-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-4-1.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-4-1-thumb.webp"
       },
       {
         "title": "Palacio Aguirre2009b.jpg",
@@ -175,9 +195,13 @@
         "label": "Salón de baile",
         "caption": "Salón de baile del Palacio de Aguirre, en una fotografía de archivo de 2009. El acceso interior depende de su apertura.",
         "thumbnail": "assets/gallery/cartagena-4-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-4-2.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-4-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/cartagena-4-0.webp",
+    "watercolorThumbnail": "assets/watercolor/cartagena-4-0-thumb.webp"
   },
   {
     "id": 5,
@@ -207,7 +231,9 @@
         "label": "Detalle romano",
         "caption": "Antefija del Augusteum decorada con la máscara de Apolo. Imagen de contexto arqueológico, no de la calle del Duque.",
         "thumbnail": "assets/gallery/cartagena-5-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-5-1.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-5-1-thumb.webp"
       },
       {
         "title": "Altar Salud Augusteum.jpg",
@@ -220,9 +246,13 @@
         "label": "En el Augusteum",
         "caption": "Réplica del Altar de la Salud expuesta en el Augusteum. La pieza original se conserva en Barcelona.",
         "thumbnail": "assets/gallery/cartagena-5-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-5-2.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-5-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/cartagena-5-0.webp",
+    "watercolorThumbnail": "assets/watercolor/cartagena-5-0-thumb.webp"
   },
   {
     "id": 6,
@@ -258,7 +288,9 @@
         "height": 1050,
         "bytes": 151414,
         "label": "Isaac Peral",
-        "thumbnail": "assets/gallery/cartagena-6-1-thumb.webp"
+        "thumbnail": "assets/gallery/cartagena-6-1-thumb.webp",
+        "watercolorFile": "assets/watercolor/cartagena-6-1.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-6-1-thumb.webp"
       },
       {
         "title": "Submarino peral.JPG",
@@ -271,9 +303,13 @@
         "label": "Su invento",
         "caption": "El submarino Peral en el Museo Naval de Cartagena. Imagen de contexto: no se encuentra en la casa natal.",
         "thumbnail": "assets/gallery/cartagena-6-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-6-2.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-6-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/cartagena-6-0.webp",
+    "watercolorThumbnail": "assets/watercolor/cartagena-6-0-thumb.webp"
   },
   {
     "id": 7,
@@ -303,7 +339,9 @@
         "label": "Vista lateral",
         "caption": "Vista lateral de la Casa Maestre, en la plaza de San Francisco, fotografiada en 2019.",
         "thumbnail": "assets/gallery/cartagena-7-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-7-1.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-7-1-thumb.webp"
       },
       {
         "title": "Casa Maestre, Cartagena, España, 2022-07-16, DD 31-33 HDR.jpg",
@@ -316,9 +354,13 @@
         "label": "Modernismo",
         "caption": "Otra mirada a la Casa Maestre, fotografiada en 2022.",
         "thumbnail": "assets/gallery/cartagena-7-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-7-2.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-7-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/cartagena-7-0.webp",
+    "watercolorThumbnail": "assets/watercolor/cartagena-7-0-thumb.webp"
   },
   {
     "id": 8,
@@ -348,7 +390,9 @@
         "label": "Detalle del mercado",
         "caption": "Relieve dedicado a la pesca en la fachada del Mercado de Santa Florentina, en la calle Juan Fernández. Imagen de contexto del mercado.",
         "thumbnail": "assets/gallery/cartagena-8-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-8-1.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-8-1-thumb.webp"
       },
       {
         "id": 0,
@@ -367,9 +411,13 @@
         "height": 1300,
         "bytes": 201726,
         "label": "Navidad de archivo",
-        "thumbnail": "assets/gallery/cartagena-8-2-thumb.webp"
+        "thumbnail": "assets/gallery/cartagena-8-2-thumb.webp",
+        "watercolorFile": "assets/watercolor/cartagena-8-2.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-8-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/cartagena-8-0.webp",
+    "watercolorThumbnail": "assets/watercolor/cartagena-8-0-thumb.webp"
   },
   {
     "id": 9,
@@ -399,7 +447,9 @@
         "label": "La calle",
         "caption": "Calle del Carmen de Cartagena, fotografiada en 2016.",
         "thumbnail": "assets/gallery/cartagena-9-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-9-1.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-9-1-thumb.webp"
       },
       {
         "title": "Cartagena - Casa Serón (Calle del Carmen nº 54) 3.jpg",
@@ -412,9 +462,13 @@
         "label": "Casa Serón",
         "caption": "Detalle modernista de la Casa Serón, en el número 54 de la calle del Carmen.",
         "thumbnail": "assets/gallery/cartagena-9-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-9-2.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-9-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/cartagena-9-0.webp",
+    "watercolorThumbnail": "assets/watercolor/cartagena-9-0-thumb.webp"
   },
   {
     "id": 10,
@@ -444,7 +498,9 @@
         "label": "Otra perspectiva",
         "caption": "Otra perspectiva de la calle Jabonerías de Cartagena.",
         "thumbnail": "assets/gallery/cartagena-10-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-10-1.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-10-1-thumb.webp"
       },
       {
         "title": "Iglesia de San Antonio María Claret, Cartagena (20200624 091942).jpg",
@@ -457,9 +513,13 @@
         "label": "Una fachada",
         "caption": "Fachada de la iglesia de San Antonio María Claret hacia la calle Jabonerías, antigua Casa Aznar.",
         "thumbnail": "assets/gallery/cartagena-10-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-10-2.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-10-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/cartagena-10-0.webp",
+    "watercolorThumbnail": "assets/watercolor/cartagena-10-0-thumb.webp"
   },
   {
     "id": 11,
@@ -489,7 +549,10 @@
         "label": "Palacio Pedreño",
         "caption": "El Palacio Pedreño, uno de los edificios de Puertas de Murcia.",
         "thumbnail": "assets/gallery/cartagena-11-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-11-1.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-11-1-thumb.webp",
+        "watercolorAdaptation": "Interpretación centrada en la fachada del Palacio Pedreño; la figura del primer plano se sustituye por vegetación."
       },
       {
         "title": "Mercurio en el Palacio Pedreño (20240317 182911).jpg",
@@ -502,9 +565,13 @@
         "label": "Mira hacia arriba",
         "caption": "Cabeza de Mercurio en una ménsula del Palacio Pedreño, fotografiada en 2024.",
         "thumbnail": "assets/gallery/cartagena-11-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-11-2.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-11-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/cartagena-11-0.webp",
+    "watercolorThumbnail": "assets/watercolor/cartagena-11-0-thumb.webp"
   },
   {
     "id": 12,
@@ -534,7 +601,9 @@
         "label": "Un detalle",
         "caption": "Detalle de una lámpara del Gran Hotel de Cartagena.",
         "thumbnail": "assets/gallery/cartagena-12-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-12-1.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-12-1-thumb.webp"
       },
       {
         "title": "Gran Hotel in jugend architecture by Victor Beltri in Cartagena in Spain g.jpg",
@@ -547,9 +616,13 @@
         "label": "La arquitectura",
         "caption": "Otra perspectiva de la arquitectura modernista del Gran Hotel.",
         "thumbnail": "assets/gallery/cartagena-12-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-12-2.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-12-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/cartagena-12-0.webp",
+    "watercolorThumbnail": "assets/watercolor/cartagena-12-0-thumb.webp"
   },
   {
     "id": 13,
@@ -579,7 +652,9 @@
         "label": "Botica Picó",
         "caption": "Vista histórica de la calle Mayor centrada en la fachada de la antigua botica Picó. Imagen de archivo.",
         "thumbnail": "assets/gallery/cartagena-13-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-13-1.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-13-1-thumb.webp"
       },
       {
         "title": "Edificio Gómez Ros (20230712 194359).jpg",
@@ -592,9 +667,13 @@
         "label": "Otra fachada",
         "caption": "Fachada del edificio Gómez Ros, en la calle Mayor, fotografiada en 2023.",
         "thumbnail": "assets/gallery/cartagena-13-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-13-2.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-13-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/cartagena-13-0.webp",
+    "watercolorThumbnail": "assets/watercolor/cartagena-13-0-thumb.webp"
   },
   {
     "id": 14,
@@ -624,7 +703,9 @@
         "label": "Ménsulas",
         "caption": "Detalle de las ménsulas del Palacio Consistorial y sus personificaciones de Cartagena.",
         "thumbnail": "assets/gallery/cartagena-14-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-14-1.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-14-1-thumb.webp"
       },
       {
         "title": "Palacio consistorial de Cartagena (20250517 114326).jpg",
@@ -637,9 +718,13 @@
         "label": "Escalera imperial",
         "caption": "Escalera imperial de mármol del Palacio Consistorial, fotografiada en 2025. El acceso interior depende de las visitas disponibles.",
         "thumbnail": "assets/gallery/cartagena-14-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-14-2.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-14-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/cartagena-14-0.webp",
+    "watercolorThumbnail": "assets/watercolor/cartagena-14-0-thumb.webp"
   },
   {
     "id": 15,
@@ -669,7 +754,9 @@
         "label": "El monumento",
         "caption": "Otra vista del monumento a los Héroes de Cavite y Santiago de Cuba.",
         "thumbnail": "assets/gallery/cartagena-15-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-15-1.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-15-1-thumb.webp"
       },
       {
         "title": "Plaza y Monumento a los Héroes de Cavite, en Cartagena - panoramio.jpg",
@@ -682,8 +769,12 @@
         "label": "La plaza",
         "caption": "El monumento y su entorno en la plaza, junto al puerto de Cartagena.",
         "thumbnail": "assets/gallery/cartagena-15-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/cartagena-15-2.webp",
+        "watercolorThumbnail": "assets/watercolor/cartagena-15-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/cartagena-15-0.webp",
+    "watercolorThumbnail": "assets/watercolor/cartagena-15-0-thumb.webp"
   }
 ]

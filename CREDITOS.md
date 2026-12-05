@@ -273,3 +273,7 @@ Ilustraciones decorativas creadas para HondoPaseo con ayuda de IA, como interpre
 - **Valle de Ricote**: referencia fotográfica de INFOABARAN, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Fuente original](https://commons.wikimedia.org/wiki/File:NORIA_HOYA_D._GARCIA.jpg). Adaptación ilustrada; se conserva la atribución y la licencia de la referencia.
 
 Tipografía manuscrita Nothing You Could Do, de Kimberly Geswein, distribuida con SIL Open Font License 1.1. Se aloja en formato WOFF y su licencia se incluye en `assets/fonts/OFL-journal-hand.txt`.
+
+## Acuarelas de las paradas
+
+Las 69 adaptaciones de `assets/watercolor/` se han creado con ayuda de IA a partir de las fotografías identificadas en `photos.json` y `ricote-photos.json`, mediante transferencia a acuarela con trazo fino, papel marfil y pigmentos suaves. Cada entrada relaciona el archivo original con `watercolorFile` y `watercolorThumbnail`. Las adaptaciones conservan la autoría de referencia, el enlace de origen y la licencia del original, incluidas las condiciones de compartir igual cuando corresponden. Las miniaturas son versiones reducidas de esas acuarelas. Son interpretaciones artísticas y pueden simplificar detalles; las vistas históricas conservan su indicación de archivo.

@@ -20,7 +20,9 @@
         "label": "El río",
         "caption": "El río Segura a su paso por Archena.",
         "thumbnail": "assets/gallery/ricote-1-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/ricote-1-1.webp",
+        "watercolorThumbnail": "assets/watercolor/ricote-1-1-thumb.webp"
       },
       {
         "title": "Plaza1demayo.jpg",
@@ -33,9 +35,13 @@
         "label": "Una plaza",
         "caption": "Plaza 1 de Mayo de Archena.",
         "thumbnail": "assets/gallery/ricote-1-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/ricote-1-2.webp",
+        "watercolorThumbnail": "assets/watercolor/ricote-1-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/ricote-1-0.webp",
+    "watercolorThumbnail": "assets/watercolor/ricote-1-0-thumb.webp"
   },
   {
     "file": "assets/ricote-villanueva.webp",
@@ -58,7 +64,9 @@
         "label": "El pueblo",
         "caption": "Vista de Villanueva del Río Segura y su entorno.",
         "thumbnail": "assets/gallery/ricote-2-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/ricote-2-1.webp",
+        "watercolorThumbnail": "assets/watercolor/ricote-2-1-thumb.webp"
       },
       {
         "title": "Plaza Constitucione, Villanueva, 1907.jpg",
@@ -71,9 +79,13 @@
         "label": "La plaza en 1907",
         "caption": "La plaza de la Constitución de Villanueva en 1907. Imagen histórica de archivo.",
         "thumbnail": "assets/gallery/ricote-2-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/ricote-2-2.webp",
+        "watercolorThumbnail": "assets/watercolor/ricote-2-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/ricote-2-0.webp",
+    "watercolorThumbnail": "assets/watercolor/ricote-2-0-thumb.webp"
   },
   {
     "file": "assets/ricote-ulea.webp",
@@ -96,7 +108,9 @@
         "label": "Casa del Cura",
         "caption": "La Casa del Cura de Ulea.",
         "thumbnail": "assets/gallery/ricote-3-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/ricote-3-1.webp",
+        "watercolorThumbnail": "assets/watercolor/ricote-3-1-thumb.webp"
       },
       {
         "title": "Iglesia de san Bartolomé (Ulea).jpg",
@@ -109,9 +123,13 @@
         "label": "San Bartolomé",
         "caption": "Iglesia de San Bartolomé, en Ulea.",
         "thumbnail": "assets/gallery/ricote-3-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/ricote-3-2.webp",
+        "watercolorThumbnail": "assets/watercolor/ricote-3-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/ricote-3-0.webp",
+    "watercolorThumbnail": "assets/watercolor/ricote-3-0-thumb.webp"
   },
   {
     "file": "assets/ricote-ojos.webp",
@@ -134,7 +152,9 @@
         "label": "La ribera",
         "caption": "El río Segura en las proximidades de Ojós, después del azud.",
         "thumbnail": "assets/gallery/ricote-4-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/ricote-4-1.webp",
+        "watercolorThumbnail": "assets/watercolor/ricote-4-1-thumb.webp"
       },
       {
         "title": "Murcia, Región (1985) 11.jpg",
@@ -147,9 +167,13 @@
         "label": "Paisaje de archivo",
         "caption": "Campos y cerros de Ojós en una fotografía de archivo de 1985.",
         "thumbnail": "assets/gallery/ricote-4-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/ricote-4-2.webp",
+        "watercolorThumbnail": "assets/watercolor/ricote-4-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/ricote-4-0.webp",
+    "watercolorThumbnail": "assets/watercolor/ricote-4-0-thumb.webp"
   },
   {
     "file": "assets/ricote-ricote.webp",
@@ -172,7 +196,9 @@
         "label": "La huerta",
         "caption": "Ricote y su huerta vistos desde la sierra.",
         "thumbnail": "assets/gallery/ricote-5-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/ricote-5-1.webp",
+        "watercolorThumbnail": "assets/watercolor/ricote-5-1-thumb.webp"
       },
       {
         "title": "IglesiaSanSebastianRicote.jpg",
@@ -185,9 +211,13 @@
         "label": "San Sebastián",
         "caption": "Detalle de la iglesia barroca de San Sebastián, en Ricote.",
         "thumbnail": "assets/gallery/ricote-5-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/ricote-5-2.webp",
+        "watercolorThumbnail": "assets/watercolor/ricote-5-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/ricote-5-0.webp",
+    "watercolorThumbnail": "assets/watercolor/ricote-5-0-thumb.webp"
   },
   {
     "file": "assets/ricote-blanca.webp",
@@ -210,7 +240,9 @@
         "label": "El río",
         "caption": "El río Segura a su paso por Blanca.",
         "thumbnail": "assets/gallery/ricote-6-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/ricote-6-1.webp",
+        "watercolorThumbnail": "assets/watercolor/ricote-6-1-thumb.webp"
       },
       {
         "title": "Huerta de Arriba-Geranios rojos entre limoneros.jpg",
@@ -223,9 +255,13 @@
         "label": "La huerta",
         "caption": "Limoneros y geranios en la Huerta de Arriba de Blanca.",
         "thumbnail": "assets/gallery/ricote-6-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/ricote-6-2.webp",
+        "watercolorThumbnail": "assets/watercolor/ricote-6-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/ricote-6-0.webp",
+    "watercolorThumbnail": "assets/watercolor/ricote-6-0-thumb.webp"
   },
   {
     "file": "assets/ricote-abaran.webp",
@@ -248,7 +284,9 @@
         "label": "Noria Grande",
         "caption": "La Noria Grande de Abarán.",
         "thumbnail": "assets/gallery/ricote-7-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/ricote-7-1.webp",
+        "watercolorThumbnail": "assets/watercolor/ricote-7-1-thumb.webp"
       },
       {
         "title": "NORIA HOYA D. GARCIA.jpg",
@@ -261,9 +299,13 @@
         "label": "Hoya de Don García",
         "caption": "Noria de la Hoya de Don García, en la Ruta de las Norias de Abarán.",
         "thumbnail": "assets/gallery/ricote-7-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/ricote-7-2.webp",
+        "watercolorThumbnail": "assets/watercolor/ricote-7-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/ricote-7-0.webp",
+    "watercolorThumbnail": "assets/watercolor/ricote-7-0-thumb.webp"
   },
   {
     "file": "assets/ricote-cieza.webp",
@@ -286,7 +328,9 @@
         "label": "En flor",
         "caption": "Melocotoneros en flor con el Almorchón al fondo, en el entorno de Cieza. Paisaje estacional.",
         "thumbnail": "assets/gallery/ricote-8-1-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/ricote-8-1.webp",
+        "watercolorThumbnail": "assets/watercolor/ricote-8-1-thumb.webp"
       },
       {
         "title": "Torredelaasuncion.jpg",
@@ -299,8 +343,12 @@
         "label": "La torre",
         "caption": "Detalle de la torre de la Basílica de la Asunción de Cieza.",
         "thumbnail": "assets/gallery/ricote-8-2-thumb.webp",
-        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS."
+        "adaptation": "Redimensionada y convertida a WebP; miniatura redimensionada y encuadre de presentación mediante CSS.",
+        "watercolorFile": "assets/watercolor/ricote-8-2.webp",
+        "watercolorThumbnail": "assets/watercolor/ricote-8-2-thumb.webp"
       }
-    ]
+    ],
+    "watercolorFile": "assets/watercolor/ricote-8-0.webp",
+    "watercolorThumbnail": "assets/watercolor/ricote-8-0-thumb.webp"
   }
 ]

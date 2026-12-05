@@ -31,7 +31,16 @@ function categoryAt(i){return guide.stops[i].category||'Descubrir';}
 function isCircular(){return guide.circular!==false;}
 function photoAt(i){return photos[String(guide.stops[i].id)]||null;}
 function photosFor(i){const main=photoAt(i);return main?[main,...(main.gallery||[])].filter(photo=>photo.file):[];}
-function imageFor(i){return photoAt(i)?.file||photoAt(0)?.file||'';}
+function watercolorMode(){return document.documentElement.dataset.hpSkin==='cuaderno';}
+function photoSource(photo,thumbnail=false){
+  if(watercolorMode()&&photo?.watercolorFile)return thumbnail?(photo.watercolorThumbnail||photo.watercolorFile):photo.watercolorFile;
+  return thumbnail?(photo?.thumbnail||photo?.file||''):(photo?.file||'');
+}
+function photoDescription(photo,fallback=''){
+  const caption=photo?.caption||fallback;
+  return watercolorMode()&&photo?.watercolorFile?`Acuarela · ${caption}`:caption;
+}
+function imageFor(i){return photoSource(photoAt(i))||photoSource(photoAt(0));}
 function simpleTitle(i){return guide.stops[i].title.split(' · ')[0];}
 function cleanTitle(i){const a=guide.stops[i].title.split(' · ');return {title:a[0],subtitle:a.slice(1).join(' · ')};}
 let routePositionDots=[],routePositionMarker=null;
@@ -90,6 +99,7 @@ function updateRoutePosition(){
 }
 const photoTransitions=new WeakMap();
 function setTransitionPhoto(img,i,photo=photoAt(i)){
+  img.dataset.routePhoto=String(i);
   const prior=photoTransitions.get(img);
   prior?.animation?.cancel();
   const retained=prior?.previous;
@@ -99,13 +109,13 @@ function setTransitionPhoto(img,i,photo=photoAt(i)){
   if(img.complete&&img.naturalWidth>0&&img.getAttribute('src')){
     retained?.remove();
     const previous=img.cloneNode(false);
-    ['id','data-photo-loading','role','tabindex','aria-label','aria-haspopup','aria-controls'].forEach(name=>previous.removeAttribute(name));
+    ['id','data-photo-loading','data-route-photo','role','tabindex','aria-label','aria-haspopup','aria-controls'].forEach(name=>previous.removeAttribute(name));
     previous.className=img.id==='heroPhoto'?'hero-photo-previous':'stop-photo-previous';previous.alt='';
     previous.setAttribute('aria-hidden','true');
     img.before(previous);state.previous=previous;
   }else if(retained)state.previous=retained;
   img.dataset.photoLoading='true';
-  img.alt=photo?.caption||simpleTitle(i);
+  img.alt=photoDescription(photo,simpleTitle(i));
   const cleanup=()=>{state.previous?.remove();state.previous=null;state.animation=null;};
   const loaded=()=>{
     const source=img.src;
@@ -133,12 +143,13 @@ function setTransitionPhoto(img,i,photo=photoAt(i)){
     if(!fallback&&i!==0&&imageFor(0)){fallback=true;img.src=imageFor(0);}
     else{img.onerror=null;state.failed=true;img.dataset.photoLoading='true';cleanup();}
   };
-  img.src=photo?.file||imageFor(i);
+  img.src=photoSource(photo)||imageFor(i);
   if(img.complete&&img.naturalWidth>0)loaded();
 }
 function setPhoto(img,i){
+  img.dataset.routePhoto=String(i);
   if(img.id==='stopPhoto'||img.id==='heroPhoto'){setTransitionPhoto(img,i);return;}
-  img.alt=photoAt(i)?.caption||simpleTitle(i);
+  img.alt=photoDescription(photoAt(i),simpleTitle(i));
   img.onerror=()=>{img.onerror=null;if(i!==0&&imageFor(0))img.src=imageFor(0);};
   img.src=imageFor(i);
 }
@@ -231,6 +242,7 @@ function appendPhotoCredit(target,photo){
   if(/^https?:\/\//.test(photo.source||''))target.append(externalLink('Ver fuente original',photo.source));
   if(/^https?:\/\//.test(photo.licenseUrl||''))target.append(externalLink(photo.license||'Licencia',photo.licenseUrl));
   if(photo.adaptation){const note=document.createElement('p');note.className='photo-adaptation';note.textContent=photo.adaptation;target.append(note);}
+  if(photo.watercolorFile){const note=document.createElement('p');note.className='photo-adaptation';note.textContent='Cuaderno prestado: adaptación a ilustración en acuarela realizada con ayuda de IA a partir de esta fotografía. Conserva su atribución y licencia. La ilustración interpreta el lugar y puede simplificar detalles.'+(photo.watercolorAdaptation?' '+photo.watercolorAdaptation:'');target.append(note);}
 }
 function renderSources(i){
   const target=$('stopSources');target.replaceChildren();
@@ -239,22 +251,22 @@ function renderSources(i){
   for(const source of guide.stops[i].sources)if(/^https?:\/\//.test(source.url))target.append(externalLink(source.label?.trim()||new URL(source.url).hostname,source.url));
 }
 let selectedStopPhoto=-1;
-function renderStopPhotos(){
+function renderStopPhotos(selected=0){
   const list=photosFor(index),target=$('stopPhotoThumbnails');target.replaceChildren();target.hidden=list.length<2;
   list.forEach((photo,i)=>{
     const button=document.createElement('button');button.type='button';button.className='stop-photo-thumbnail';
-    button.setAttribute('aria-label',`Mostrar: ${photo.caption||photo.label||'Vista de la parada'}`);
+    button.setAttribute('aria-label',`Mostrar: ${photoDescription(photo,photo.label||'Vista de la parada')}`);
     button.setAttribute('aria-pressed','false');button.title=photo.label||photo.caption||'Vista de la parada';
-    const image=document.createElement('img');image.src=photo.thumbnail||photo.file;image.alt='';image.loading='lazy';image.decoding='async';button.append(image);
+    const image=document.createElement('img');image.src=photoSource(photo,true);image.alt='';image.loading='lazy';image.decoding='async';button.append(image);
     button.onclick=()=>selectStopPhoto(i);target.append(button);
   });
-  selectedStopPhoto=-1;selectStopPhoto(0);
+  selectedStopPhoto=-1;selectStopPhoto(Math.max(0,Math.min(selected,list.length-1)));
 }
 function selectStopPhoto(selected){
   const list=photosFor(index),photo=list[selected];if(!photo||selected===selectedStopPhoto)return;
   selectedStopPhoto=selected;
   setTransitionPhoto($('stopPhoto'),index,photo);
-  $('photoCaption').textContent=photo.caption||simpleTitle(index);
+  $('photoCaption').textContent=photoDescription(photo,simpleTitle(index));
   Array.from($('stopPhotoThumbnails').children).forEach((button,i)=>{
     button.setAttribute('aria-pressed',String(i===selected));
   });
@@ -324,7 +336,14 @@ function updateRouteDistances(){
 function openMap(selected=mode==='guide'?index:0){if(!guide)return;$('mapDialog').showModal();selectMap(selected);if(!window.L){$('map').textContent='El mapa no se ha podido cargar. Puedes seguir la ruta con las fichas y los enlaces de Google Maps.';return;}if(!map){map=L.map('map',{zoomControl:true,scrollWheelZoom:true});L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(map);if((guide.travelMode||'walking')==='walking'&&guide.route?.length)routeLine=L.polyline(guide.route,mapLineStyle()).addTo(map);guide.stops.forEach((s,i)=>{const icon=L.divIcon({className:'marker-holder',html:`<span class="route-pin${i===selected?' active':''}">${i+1}</span>`,iconSize:[29,29],iconAnchor:[14,14]});const m=L.marker([s.lat,s.lon],{icon,title:`${i+1}. ${s.title}`,keyboard:true}).addTo(map);m.bindTooltip(s.title,{direction:'top',offset:[0,-13]});m.on('click',()=>selectMap(i));markers.push(m);});}setTimeout(()=>{map.invalidateSize();if(mode==='guide'){const s=guide.stops[selected];map.setView([s.lat,s.lon],17);}else fitMap();},80);}
 function fitMap(){if(map)map.fitBounds(L.latLngBounds(guide.route?.length?guide.route:guide.stops.map(stop=>[stop.lat,stop.lon])),{padding:[24,24]});}
 function mapLineStyle(){const skin=document.documentElement.dataset.hpSkin;return {color:getComputedStyle(document.documentElement).getPropertyValue('--blue').trim()||'#58684b',weight:skin==='patrimonio'?2:3,opacity:.8,dashArray:skin==='cuaderno'?'7 6':null};}
-document.addEventListener('hondopaseo:appearance-changed',()=>{if(routeLine)routeLine.setStyle(mapLineStyle());});
+document.addEventListener('hondopaseo:appearance-changed',()=>{
+  if(routeLine)routeLine.setStyle(mapLineStyle());
+  if(!guide)return;
+  document.querySelectorAll('img[data-route-photo]').forEach(img=>{
+    if(img.id!=='stopPhoto')setPhoto(img,Number(img.dataset.routePhoto));
+  });
+  if(mode==='guide')renderStopPhotos(selectedStopPhoto);
+});
 function locate(){if(!navigator.geolocation){$('mapMessage').textContent='Este navegador no permite consultar la ubicación.';return;}$('locateButton').disabled=true;$('mapMessage').textContent='Buscando tu ubicación…';navigator.geolocation.getCurrentPosition(p=>{$('locateButton').disabled=false;const point=[p.coords.latitude,p.coords.longitude];if(userMarker)userMarker.remove();userMarker=L.circleMarker(point,{radius:8,color:'white',weight:3,fillColor:'#147dc0',fillOpacity:1}).addTo(map);if(!L.latLngBounds(guide.stops.map(stop=>[stop.lat,stop.lon])).pad(0.5).contains(point)){$('mapMessage').textContent='Tu ubicación está lejos de esta ruta. El mapa sigue mostrando el recorrido.';}else{map.setView(point,17);$('mapMessage').textContent='Ubicación aproximada. Sigue las calles y la señalización local.';}},()=>{$('locateButton').disabled=false;$('mapMessage').textContent='No se ha podido obtener tu ubicación. Puedes usar el mapa sin compartirla.';},{enableHighAccuracy:true,timeout:12000,maximumAge:60000});}
 function buildHome(){updateRouteDistances();setPhoto($('heroPhoto'),0);const h=$('highlights');(guide.highlights||[]).forEach(item=>{const b=document.createElement('button');b.className='highlight';const img=document.createElement('img');img.className='highlight-image';img.loading='lazy';setPhoto(img,item.id-1);const tag=document.createElement('span');tag.className='eyebrow';tag.textContent=categoryAt(item.id-1);const title=document.createElement('h3');title.textContent=item.title;const copy=document.createElement('p');copy.textContent=item.copy;b.append(img,tag,title,copy);b.onclick=()=>openStop(item.id-1);h.append(b);});updateStartButton();}
 function buildCredits(){const root=$('creditsList');root.replaceChildren();guide.stops.forEach((s,i)=>{const list=photosFor(i);if(!list.length)return;const section=document.createElement('section');section.className='credits-item';const heading=document.createElement('h3');heading.textContent=`${String(i+1).padStart(2,'0')}. ${simpleTitle(i)}`;section.append(heading);list.forEach(photo=>{const block=document.createElement('div'),caption=document.createElement('p');caption.textContent=photo.caption||photo.title||simpleTitle(i);block.append(caption);appendPhotoCredit(block,photo);section.append(block);});root.append(section);});
