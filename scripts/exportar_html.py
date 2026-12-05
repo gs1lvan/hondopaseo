@@ -15,11 +15,14 @@ def main():
     app = (ROOT / 'app.js').read_text(encoding='utf-8')
     data = json.loads((ROOT / 'data.json').read_text(encoding='utf-8'))
     photos = json.loads((ROOT / 'photos.json').read_text(encoding='utf-8'))
+    watercolor_sources = {}
     for photo in photos:
         for entry in [photo, *photo.get('gallery', [])]:
             for field in ('watercolorFile', 'watercolorThumbnail'):
                 if entry.get(field):
-                    entry[field] = 'data:image/webp;base64,' + encode_file(ROOT / entry[field])
+                    source = entry[field]
+                    entry[field] = 'data:image/webp;base64,' + encode_file(ROOT / source)
+                    watercolor_sources[source] = entry[field]
         photo['file'] = 'data:image/webp;base64,' + encode_file(ROOT / photo['file'])
         for extra in photo.get('gallery', []):
             extra['file'] = 'data:image/webp;base64,' + encode_file(ROOT / extra['file'])
@@ -72,6 +75,8 @@ def main():
         app.replace('</script', '<\\/script') + '</script>\n<script>' +
         menu.replace('</script', '<\\/script') + '</script>\n<script>' +
         swipe.replace('</script', '<\\/script') + '</script>\n</body>')
+    for source, embedded_image in watercolor_sources.items():
+        page = page.replace(source, embedded_image)
     for illustration in (ROOT / 'assets/journal').glob('*.webp'):
         page = page.replace('assets/journal/' + illustration.name, 'data:image/webp;base64,' + encode_file(illustration))
     output = ROOT / 'descargas/HondoPaseo_Cartagena.html'
