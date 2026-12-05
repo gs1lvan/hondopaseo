@@ -1,66 +1,59 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#102e46"><meta name="description" content="Un paseo circular por Cartagena con 15 paradas, fotografías, historias y un mapa para descubrir la ciudad a tu ritmo.">
-  <title>Cartagena a pie · Quince historias junto al mar</title>
-  <link rel="icon" href="assets/icon-port-48.png" type="image/png" sizes="48x48"><link rel="icon" href="assets/icon.svg?v=port-1" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/icon-port-180.png" sizes="180x180"><link rel="manifest" href="manifest.webmanifest?v=port-1">
-  <link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="styles.css?v=center-start-22"><link rel="stylesheet" href="rutas.css?v=hp-home-10">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fbf8f2">
+  <meta name="description" content="Elige tu próxima ruta con HondoPaseo: Cartagena a pie o los pueblos del Valle de Ricote, en coche y con paseos sin prisa.">
+  <title>HondoPaseo · Elige tu próxima ruta</title>
+  <link rel="icon" href="assets/icon-port-48.png" type="image/png" sizes="48x48">
+  <link rel="icon" href="assets/icon.svg?v=port-1" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-port-180.png" sizes="180x180">
+  <link rel="manifest" href="manifest.webmanifest?v=port-1">
+  <link rel="stylesheet" href="styles.css?v=center-start-22">
+  <link rel="stylesheet" href="rutas.css?v=hp-home-10">
   <link rel="stylesheet" href="appearance.css?v=center-start-17">
+  <link rel="stylesheet" href="home.css?v=1">
   <script src="appearance.js?v=cover-start-12"></script>
-  <script src="assets/leaflet.js" defer></script><script src="route-progress.js?v=cover-start-8" defer></script><script src="app.js?v=stop-labels-21" defer></script><script src="menu.js?v=skins-2" defer></script><script src="swipe.js?v=stop-heading-14" defer></script>
+  <script src="menu.js?v=route-picker-3" defer></script>
+  <script src="home.js?v=1" defer></script>
 </head>
-<body data-route="cartagena" data-guide="data.json?v=fixed-routes-2" data-photos="photos.json?v=watercolor-5">
+<body data-route="home" class="route-picker">
   <a class="skip" href="#main">Ir al contenido</a>
   <header class="topbar">
-    <div class="hp-menu-shell"><button type="button" class="hp-home-button" id="hpHomeButton" aria-label="Ir al inicio de la ruta" title="Ir al inicio"><img class="brand-mark hp-mark hp-app-logo" src="assets/icon-port-192.png" alt="" width="46" height="46" decoding="async"></button><button type="button" class="brand hp-brand" id="hpMenuButton" aria-label="Abrir menú de HondoPaseo" aria-expanded="false" aria-controls="hpMenu"><span>Hondo<b>Paseo</b></span></button></div>
-    <nav id="guideTools" aria-label="Herramientas del paseo" hidden><button data-open-stops class="nav-button">Paradas</button><button data-open-map class="nav-button map-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18-6 3V6l6-3 6 3 6-3v15l-6 3-6-3Zm0 0V3m6 3v15"/></svg>Mapa</button></nav>
-    <p class="brand-route-distance brand-route-meta" data-route-distance hidden></p>
+    <div class="hp-menu-shell">
+      <a class="hp-home-button" id="hpHomeButton" href="index.html" aria-label="Inicio de HondoPaseo" aria-current="page"><img class="brand-mark hp-mark hp-app-logo" src="assets/icon-port-192.png" alt="" width="46" height="46" decoding="async"></a>
+      <button type="button" class="brand hp-brand" id="hpMenuButton" aria-label="Abrir menú de HondoPaseo" aria-expanded="false" aria-controls="hpMenu"><span>Hondo<b>Paseo</b></span></button>
+    </div>
+    <span class="picker-motto">A tu ritmo, a tu manera.</span>
   </header>
-  <nav class="route-switch" aria-label="Elegir guía"><span>HondoPaseo · Tus guías</span><a href="index.html#inicio" aria-current="page">Cartagena a pie</a><a href="ricote.html#inicio">Valle de Ricote</a></nav>
-  <main id="main">
-    <section id="homeView">
-      <div class="hero">
-        <figure class="journal-cover journal-cover-single">
-          <img class="journal-cover-art" src="assets/watercolor/cartagena-1-0.webp" alt="Acuarela panorámica del puerto de Cartagena." loading="lazy" decoding="async" width="1120" height="840">
-        </figure>
-        <img id="heroPhoto" alt="Puerto de Cartagena" class="hero-photo" fetchpriority="high">
-        <div class="hero-shade"></div>
-        <div class="hero-content"><p class="eyebrow light">CARTAGENA · REGIÓN DE MURCIA</p><h1>Cartagena,<br><em>paso a paso.</em></h1><p class="hero-copy">Del mar a la ciudad romana.<br>Quince historias para mirar con otros ojos.</p><div class="hero-tags"><span>Ruta circular</span><span data-route-distance hidden></span><span>Un día, sin prisas</span></div><div class="hero-route-actions" role="group" aria-label="Explorar la ruta"><button id="listButton" class="hero-route-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg>Paradas</button><button id="mapButton" class="hero-route-button hero-route-map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18-6 3V6l6-3 6 3 6-3v15l-6 3-6-3Zm0 0V3m6 3v15"/></svg>Mapa</button></div></div>
-        <button class="button primary hero-start" id="startButton">Iniciar ruta</button>
-        <span class="hero-bottom">UN PASEO ENTRE DOS MIL AÑOS DE HISTORIA</span>
-      </div>
-      <div class="home-actions"><button class="button secondary" id="homeMapButton">Ver el recorrido</button></div>
-      <div class="home-body">
-        <section class="intro"><p class="eyebrow">EL MAR ES SOLO EL PRINCIPIO</p><h2>Una vuelta por la ciudad.<br>Mucho que descubrir.</h2><p>Empiezas y terminas en el puerto. Entre medias, el anfiteatro, la casa de Isaac Peral, plazas modernistas y calles para perder la noción del tiempo.</p><p class="soft">Abre una parada, descubre su historia y sigue con «Siguiente». El mapa te acompaña durante todo el paseo.</p></section>
-        <div class="route-facts"><div><strong>15</strong><span>paradas con historia</span></div><div><strong>3,9 <small>km</small></strong><span>de recorrido circular</span></div><div><strong>A tu ritmo</strong><span>con pausas para disfrutar</span></div></div>
-        <section class="highlights"><div class="section-heading"><div><p class="eyebrow">TRES RAZONES PARA SALIR</p><h2>Lo que te espera</h2></div><button class="text-button" id="allStopsButton">Ver las 15 paradas</button></div><div id="highlights" class="highlight-grid"></div></section>
-        <aside class="trip-note"><span class="note-icon" aria-hidden="true">✦</span><div><h3>Si vienes este fin de semana</h3><p>El sábado 5 de diciembre de 2026, el encendido navideño está anunciado a las <b>19:00 en el puerto</b>. El anfiteatro es una parada exterior; la Casa Museo Isaac Peral tiene entrada.</p><a href="https://www.cartagena.es/detalle_noticias.asp?id=90379" target="_blank" rel="noopener">Consultar la programación oficial</a></div></aside>
-        <section class="take-along"><h2>Tu guía, también durante el paseo.</h2><p id="offlineStatus">Puedes añadir esta página a la pantalla de inicio de tu móvil.</p><a href="Cartagena_patrimonio_puerto_navidad.kml" download class="text-button">Descargar el recorrido KML</a></section>
-      </div>
-      <footer class="site-footer"><span class="footer-brand">Cartagena a pie</span><span>Historias para caminar despacio.</span><button class="text-button" id="creditsButton">Fotografías y fuentes</button></footer>
-    </section>
-    <article id="guideView" hidden>
-      <header class="stop-heading"><p class="eyebrow stop-time" id="stopTime"></p><div class="stop-title-row"><h1 id="stopTitle" tabindex="-1"></h1><button type="button" id="copyStopName" class="copy-stop-name" aria-label="Copiar nombre de la parada" title="Copiar nombre de la parada"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button></div></header>
-      <figure class="stop-figure"><img id="stopPhoto" alt="">
-        <div class="stop-progress-badge" role="group" aria-label="Progreso del recorrido">
-          <p id="stepCount" class="stop-progress-count"><strong id="photoStepNumber">1</strong><span>de <span id="photoStepTotal">15</span></span></p>
+  <main id="main" class="picker-main">
+    <header class="picker-intro">
+      <p class="eyebrow">TIEMPO PARA DISFRUTAR</p>
+      <h1>¿Dónde paseamos hoy?</h1>
+      <p>Elige una ruta. Lo demás, sin prisa.</p>
+    </header>
+    <nav class="picker-routes" aria-label="Elige tu ruta">
+      <a class="route-card" href="cartagena.html#inicio" data-hp-route="cartagena" aria-labelledby="cartagenaTitle" aria-describedby="cartagenaMeta">
+        <img class="route-card-art" src="assets/watercolor/cartagena-1-0.webp" alt="Acuarela del puerto de Cartagena" width="1120" height="840" fetchpriority="high" decoding="async">
+        <div class="route-card-content">
+          <p class="route-card-kicker">HISTORIAS JUNTO AL MAR</p>
+          <h2 id="cartagenaTitle">Cartagena</h2>
+          <p class="route-card-meta" id="cartagenaMeta">A pie · Circular · 3,9 km<br>15 paradas para descubrir la ciudad</p>
+          <span class="route-card-open">Descubrir la ruta <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
         </div>
-        <button type="button" id="routePosition" class="route-position" aria-label="Abrir mapa del recorrido" aria-haspopup="dialog" aria-controls="mapDialog" title="Abrir mapa de esta parada" hidden>
-          <svg id="routePositionDiagram" viewBox="0 0 112 96" aria-hidden="true" focusable="false"></svg>
-        </button>
-        <figcaption id="photoCaption" aria-live="polite" aria-atomic="true"></figcaption>
-      </figure>
-      <nav id="stopPhotoThumbnails" class="stop-photo-thumbnails" aria-label="Fotografías de esta parada" hidden></nav>
-      <div class="stop-body"><p id="stopSubtitle" class="stop-subtitle"></p><div class="story-block"><p class="eyebrow">LA HISTORIA DEL LUGAR</p><p id="stopHistory" class="history"></p></div><aside class="look-box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg><div><h2>Fíjate en…</h2><p id="stopLook"></p></div></aside><section class="visit-block"><h2>Para tu visita</h2><p id="stopVisit"></p></section><section id="stopPlaces" class="stop-places" hidden></section><a id="walkingLink" class="walk-link" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="14" cy="3.5" r="2"/><path d="m7 21 3-6-1-5m1 5 5 2 2 5M5 11l4-3 4 1 4 4h4m-8-4 1-3"/></svg><span><b>Caminar hasta la siguiente parada</b><span id="nextStopName"></span></span></a><details class="source-details"><summary>Fotografía y fuentes de esta parada</summary><div id="stopSources"></div></details><p class="route-note">Información consultada el 2 de diciembre de 2026. Horarios orientativos. Sigue la señalización local en los tramos con obras.</p></div>
-    </article>
-    <div id="loadingError" class="error-box" hidden>No se ha podido cargar el paseo. Comprueba la conexión y vuelve a intentarlo.<button onclick="location.reload()" class="button primary">Volver a cargar</button></div>
+      </a>
+      <a class="route-card" href="ricote.html#inicio" data-hp-route="ricote" aria-labelledby="ricoteTitle" aria-describedby="ricoteMeta">
+        <img class="route-card-art" src="assets/watercolor/ricote-4-0.webp" alt="Acuarela del río Segura y la huerta del Valle de Ricote" width="1120" height="840" decoding="async">
+        <div class="route-card-content">
+          <p class="route-card-kicker">PUEBLOS, HUERTA Y MIRADORES</p>
+          <h2 id="ricoteTitle">Valle de Ricote</h2>
+          <p class="route-card-meta" id="ricoteMeta">En coche y a pie · A tu ritmo<br>8 paradas por los pueblos del valle</p>
+          <span class="route-card-open">Descubrir la ruta <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+        </div>
+      </a>
+    </nav>
+    <p class="picker-footnote">Dos rutas. Muchas maneras de disfrutarlas.</p>
   </main>
-  <nav id="stepNav" class="step-nav" aria-label="Navegar entre paradas" hidden><button id="prevButton" class="step-prev">Anterior</button><button id="counterButton" class="step-counter" aria-label="Abrir lista de paradas"><strong id="navCount">01</strong><span>/ 15</span></button><button id="nextButton" class="step-next">Siguiente</button></nav>
-  <dialog id="listDialog" class="list-dialog" aria-labelledby="listTitle"><div class="dialog-header"><div><p class="eyebrow">TU PASEO COMPLETO</p><h2 id="listTitle">Quince paradas.<br>Una sola vuelta.</h2><p id="listDistance" class="route-distance" data-route-distance hidden></p></div><button class="close-button" data-close="listDialog" aria-label="Cerrar lista">✕</button></div><div id="stopList" class="stop-list"></div></dialog>
-  <dialog id="mapDialog" class="map-dialog"><div class="map-header"><div><p class="eyebrow">DE MAR A MAR</p><h2>Tu recorrido circular</h2><p id="mapDistance" class="route-distance" data-route-distance hidden></p></div><button class="close-button" data-close="mapDialog" aria-label="Cerrar mapa">✕</button></div><div id="map" aria-label="Mapa del recorrido y sus quince paradas"></div><div class="map-controls"><button id="fitMapButton">Ver toda la ruta</button><button id="locateButton">Mi ubicación</button></div><div class="map-sheet"><span id="mapStopCount" class="eyebrow">PARADA 01 DE 15</span><h3 id="mapStopTitle">Puerto · inicio y final</h3><button class="button primary" id="mapReadButton">Abrir esta parada</button><p class="map-note">3,9 km · Inicio y final en el puerto. El mapa de calles necesita conexión.</p><p id="mapMessage" role="status"></p></div></dialog>
-  <dialog id="creditsDialog" class="credits-dialog"><div class="dialog-header"><div><p class="eyebrow">UNA CIUDAD REAL, HISTORIAS REALES</p><h2>Fotografías y fuentes</h2><p class="route-distance" data-route-distance hidden></p></div><button class="close-button" data-close="creditsDialog" aria-label="Cerrar créditos">✕</button></div><div id="creditsList"></div><p class="credits-note">Cartografía © OpenStreetMap contributors. Las fotografías conservan sus licencias originales. La información histórica enlaza a sus fuentes en la ficha de cada parada.</p></dialog>
-  <div id="toast" class="toast" role="status" hidden></div>
 </body>
 </html>
-

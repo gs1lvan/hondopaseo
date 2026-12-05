@@ -11,7 +11,7 @@ def encode_file(path):
     return base64.b64encode(path.read_bytes()).decode('ascii')
 
 def main():
-    page = (ROOT / 'index.html').read_text(encoding='utf-8')
+    page = (ROOT / 'cartagena.html').read_text(encoding='utf-8')
     app = (ROOT / 'app.js').read_text(encoding='utf-8')
     data = json.loads((ROOT / 'data.json').read_text(encoding='utf-8'))
     photos = json.loads((ROOT / 'photos.json').read_text(encoding='utf-8'))
@@ -49,6 +49,7 @@ def main():
     appearance_js = (ROOT / 'appearance.js').read_text(encoding='utf-8')
     appearance_js = appearance_js.replace('assets/icon-port-48.png', 'data:image/png;base64,' + encode_file(ROOT / 'assets/icon-port-48.png'))
     page = re.sub(r'<script src="appearance\.js(?:\?[^"]*)?"></script>', lambda match: '<script>' + appearance_js.replace('</script', '<\\/script') + '</script>', page)
+    page = page.replace('href="index.html"', 'href="https://gs1lvan.github.io/hondopaseo/"')
     page = page.replace('href="ricote.html#inicio"' , 'href="https://gs1lvan.github.io/hondopaseo/ricote.html#inicio"')
     page = re.sub(r'<script src="(?:assets/leaflet|route-progress|app|menu|swipe)\.js(?:\?[^"]*)?" defer></script>', '', page)
     app = app.replace("function setHash(hash){history.replaceState(null,'',hash);}",

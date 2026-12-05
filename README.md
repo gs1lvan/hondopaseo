@@ -36,7 +36,9 @@ Genera `descargas/HondoPaseo_Cartagena.html`, con estilos, código, textos y fot
 
 | Archivo | Contenido |
 | --- | --- |
-| `index.html` | Portada y vistas de la guía |
+| `index.html` | Inicio con las dos rutas y sus acuarelas principales |
+| `cartagena.html` | Portada y vistas de la guía de Cartagena |
+| `home.css` / `home.js` | Diseño del selector, enlaces antiguos y registro sin conexión |
 | `styles.css` | Diseño adaptable al móvil |
 | `app.js` | Navegación, búsqueda y mapa |
 | `data.json` | Paradas, historias, fuentes y recorrido |
@@ -56,7 +58,7 @@ El orden es Archena, Villanueva del Río Segura, Ulea, Ojós, Ricote, Blanca, Ab
 
 ## Comportamiento común de todas las rutas
 
-Cartagena es el modelo de todas las rutas: recorridos definidos con paradas numeradas, lista, mapa y navegación Anterior/Siguiente. Las nuevas rutas reutilizan `app.js` y la estructura de `index.html`; cambian el contenido y los archivos indicados en `data-route`, `data-guide` y `data-photos`, sin crear navegadores ni filtros propios.
+Cartagena es el modelo de todas las rutas: recorridos definidos con paradas numeradas, lista, mapa y navegación Anterior/Siguiente. Las nuevas rutas reutilizan `app.js` y la estructura de `cartagena.html`; cambian el contenido y los archivos indicados en `data-route`, `data-guide` y `data-photos`, sin crear navegadores ni filtros propios.
 
 Estos ajustes son generales de HondoPaseo y también deben usarse al añadir nuevas rutas:
 

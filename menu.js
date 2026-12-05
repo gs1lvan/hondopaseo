@@ -3,7 +3,7 @@
   const trigger = document.getElementById('hpMenuButton');
   if (!trigger) return;
   const shell = trigger.parentElement;
-  const routeId = document.body.dataset.route || 'cartagena';
+  const routeId = document.body.dataset.route || 'home';
   const dropdown = document.createElement('nav');
   dropdown.id = 'hpMenu';
   dropdown.className = 'hp-dropdown';
@@ -16,7 +16,7 @@
       <span class="hp-menu-label"><strong>Rutas guardadas</strong><small>Las guías que ya tienes disponibles</small></span><span class="hp-menu-count">2</span>
     </button>
     <div id="hpSavedRoutes" class="hp-saved-routes" hidden>
-      <a href="index.html#inicio" data-hp-route="cartagena"><strong>Cartagena a pie</strong><small>Puerto, patrimonio y calles con historia</small></a>
+      <a href="cartagena.html#inicio" data-hp-route="cartagena"><strong>Cartagena a pie</strong><small>Puerto, patrimonio y calles con historia</small></a>
       <a href="ricote.html#inicio" data-hp-route="ricote"><strong>Valle de Ricote</strong><small>Pueblos, huerta y miradores</small></a>
     </div>
     <a class="hp-menu-item hp-home-link" href="#inicio" id="hpRouteHome">
@@ -35,7 +35,12 @@
   const savedRoutes = document.getElementById('hpSavedRoutes');
   const ideaNote = document.getElementById('hpIdeaNote');
   const current = dropdown.querySelector(`[data-hp-route="${routeId}"]`);
-  current.setAttribute('aria-current', 'page');
+  current?.setAttribute('aria-current', 'page');
+  if (!current) {
+    const homeLink = document.getElementById('hpRouteHome');
+    homeLink.href = 'index.html';
+    homeLink.querySelector('strong').textContent = 'Elegir una ruta';
+  }
   function closeMenu({ focus = false } = {}) {
     dropdown.hidden = true;
     trigger.setAttribute('aria-expanded', 'false');
@@ -69,9 +74,10 @@
     closeMenu();
     document.dispatchEvent(new Event('hondopaseo:home'));
   }
-  document.getElementById('hpHomeButton')?.addEventListener('click', routeHome);
-  document.getElementById('hpRouteHome').addEventListener('click', routeHome);
-  current.addEventListener('click', routeHome);
+  if (current) {
+    document.getElementById('hpRouteHome').addEventListener('click', routeHome);
+    current.addEventListener('click', routeHome);
+  }
   document.addEventListener('pointerdown', event => { if (!shell.contains(event.target)) closeMenu(); });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && !dropdown.hidden) { event.preventDefault(); closeMenu({ focus: true }); }
