@@ -89,3 +89,10 @@
 /* Shared watercolor identity, including the home button in every skin. */
 .hp-app-logo{display:block;object-fit:cover;border-radius:22%;overflow:hidden;flex-shrink:0}
 .mini-brand .mini-app-logo{display:block;width:28px;height:28px;object-fit:cover;border-radius:22%;flex-shrink:0}
+
+/* Allow the Ricote description to wrap beside the route tools on small screens. */
+body[data-route="ricote"] .topbar{height:auto;min-height:80px}
+body[data-route="ricote"] .topbar .hp-menu-shell{min-width:0;flex-shrink:1;padding-block:10px}
+body[data-route="ricote"] .hp-brand,body[data-route="ricote"] .hp-brand>span{min-width:0}
+.brand-route-description{max-width:34ch;white-space:normal;text-align:left}
+@media(max-width:600px){body[data-route="ricote"] .topbar{min-height:66px}}
