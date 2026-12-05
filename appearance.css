@@ -353,3 +353,18 @@ html[data-hp-skin=cuaderno] #homeView .hero-start{font:400 23px/1.2 'HP Caveat',
 
 html[data-hp-skin] .stop-heading{max-width:820px;padding:30px 40px 0}
 @media(max-width:600px){html[data-hp-skin] .stop-heading{padding:24px 24px 0}}
+
+/* Match the approved two-row header in every skin and color mode. */
+html[data-hp-skin] .topbar{padding:12px 6vw}
+html[data-hp-skin] .topbar .brand-route-meta{font-family:var(--hp-body);font-size:16px;line-height:1.45;letter-spacing:normal}
+@media(max-width:600px){
+  html[data-hp-skin] .topbar{padding:10px 18px}
+  html[data-hp-skin] #guideTools .nav-button{min-height:44px;padding:8px 7px;gap:6px;font-size:14px;white-space:nowrap}
+  html[data-hp-skin] #guideTools .nav-button svg{width:18px;height:18px}
+}
+@media(max-width:350px){
+  html[data-hp-skin] .topbar{padding-inline:14px}
+  html[data-hp-skin] #guideTools .nav-button{padding-inline:5px;gap:4px;font-size:13px}
+  html[data-hp-skin] #guideTools .nav-button svg{width:17px;height:17px}
+  html[data-hp-skin=cuaderno] .topbar .hp-brand{font-size:20px}
+}
