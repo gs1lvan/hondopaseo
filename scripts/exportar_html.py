@@ -46,13 +46,14 @@ def main():
         fonts = fonts.replace('url(' + font.name + ')', 'url(data:font/woff;base64,' + encode_file(font) + ')')
     appearance_css = re.sub(r"@import url\('assets/fonts/fonts\.css(?:\?[^']*)?'\);", lambda match: fonts, (ROOT / 'appearance.css').read_text(encoding='utf-8'))
     page = re.sub(r'<link rel="stylesheet" href="appearance\.css(?:\?[^"]*)?">', lambda match: '<style>' + appearance_css + '</style>', page)
+    page = re.sub(r'<link rel="stylesheet" href="experience\.css(?:\?[^"]*)?">', lambda match: '<style>' + (ROOT / 'experience.css').read_text(encoding='utf-8') + '</style>', page)
     appearance_js = (ROOT / 'appearance.js').read_text(encoding='utf-8')
     appearance_js = appearance_js.replace('assets/icon-port-48.png', 'data:image/png;base64,' + encode_file(ROOT / 'assets/icon-port-48.png'))
     page = re.sub(r'<script src="appearance\.js(?:\?[^"]*)?"></script>', lambda match: '<script>' + appearance_js.replace('</script', '<\\/script') + '</script>', page)
     page = page.replace('href="murcia.html#inicio"', 'href="https://gs1lvan.github.io/hondopaseo/murcia.html#inicio"')
     page = page.replace('href="index.html"', 'href="https://gs1lvan.github.io/hondopaseo/"')
     page = page.replace('href="ricote.html#inicio"' , 'href="https://gs1lvan.github.io/hondopaseo/ricote.html#inicio"')
-    page = re.sub(r'<script src="(?:assets/leaflet|route-progress|app|menu|swipe)\.js(?:\?[^"]*)?" defer></script>', '', page)
+    page = re.sub(r'<script src="(?:assets/leaflet|route-progress|experience|app|menu|swipe)\.js(?:\?[^"]*)?" defer></script>', '', page)
     app = app.replace("function setHash(hash){history.replaceState(null,'',hash);}",
                       "function setHash(hash){try{history.replaceState(null,'',hash);}catch{}}")
     fetch_source = "const [a,b]=await Promise.all([fetch(dataFile),fetch(photosFile)]);if(!a.ok||!b.ok)throw Error('Missing data');guide=await a.json();let photoData=await b.json();"
@@ -73,11 +74,13 @@ def main():
     menu = (ROOT / 'menu.js').read_text(encoding='utf-8').replace('href="murcia.html#inicio"', 'href="https://gs1lvan.github.io/hondopaseo/murcia.html#inicio"').replace('href="ricote.html#inicio"', 'href="https://gs1lvan.github.io/hondopaseo/ricote.html#inicio"')
     swipe = (ROOT / 'swipe.js').read_text(encoding='utf-8')
     progress = (ROOT / 'route-progress.js').read_text(encoding='utf-8')
+    experience = (ROOT / 'experience.js').read_text(encoding='utf-8')
     leaflet = re.sub(r'\n?//# sourceMappingURL=.*', '',
                      (ROOT / 'assets/leaflet.js').read_text(encoding='utf-8'))
     page = page.replace('</body>', '<script id="embedded-guide" type="application/json">' + payload +
         '</script>\n<script>' + leaflet.replace('</script', '<\\/script') + '</script>\n<script>' +
         progress.replace('</script', '<\\/script') + '</script>\n<script>' +
+        experience.replace('</script', '<\\/script') + '</script>\n<script>' +
         app.replace('</script', '<\\/script') + '</script>\n<script>' +
         menu.replace('</script', '<\\/script') + '</script>\n<script>' +
         swipe.replace('</script', '<\\/script') + '</script>\n</body>')

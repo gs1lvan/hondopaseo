@@ -23,6 +23,7 @@
     <a class="hp-menu-item hp-home-link" href="#inicio" id="hpRouteHome">
       <span class="hp-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 11 9-8 9 8M5 10v11h14V10M9 21v-8h6v8"/></svg></span><span class="hp-menu-label"><strong>Inicio de esta ruta</strong></span>
     </a>
+    <button type="button" class="hp-menu-item" id="hpExperienceButton" aria-haspopup="dialog" aria-controls="experienceDialog"><span class="hp-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="14" cy="4" r="2"/><path d="m8 22 3-7-2-5 5-3 3 5 5 1M9 10l-5 4m7 1 6 7"/></svg></span><span class="hp-menu-label"><strong>Explorar o empezar una ruta</strong><small>Cambiar cómo usas HondoPaseo</small></span></button>
     <button type="button" class="hp-menu-item" id="hpAppearanceButton" aria-haspopup="dialog" aria-controls="appearanceDialog"><span class="hp-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18h2a2 2 0 0 0 0-4h-1a2 2 0 0 1 0-4h3a5 5 0 0 0 0-10Z"/><circle cx="7" cy="10" r="1"/><circle cx="11" cy="7" r="1"/><circle cx="16" cy="7" r="1"/></svg></span><span class="hp-menu-label"><strong>Apariencia</strong><small>Diseños y versiones clara y oscura</small></span></button>
     <p class="hp-ideas-heading">Ideas para más adelante</p>
     <button class="hp-menu-item hp-example" data-hp-idea="Aquí podrías guardar los lugares que más te gustan y volver a encontrarlos en cualquier ruta." aria-expanded="false" aria-controls="hpIdeaNote"><span class="hp-menu-icon" aria-hidden="true">♡</span><span class="hp-menu-label"><strong>Favoritos</strong><small>Tus rincones preferidos</small></span><span class="hp-example-badge">Ejemplo</span></button>
@@ -57,6 +58,9 @@
   document.getElementById('hpAppearanceButton').addEventListener('click', () => {
     closeMenu();
     document.dispatchEvent(new CustomEvent('hondopaseo:appearance', {detail: {opener: trigger}}));
+  });
+  document.getElementById('hpExperienceButton').addEventListener('click', () => {
+    closeMenu();window.HondoExperience?.openChooser(trigger);
   });
   savedToggle.addEventListener('click', () => {
     savedRoutes.hidden = !savedRoutes.hidden;
