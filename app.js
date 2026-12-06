@@ -148,7 +148,7 @@ function setTransitionPhoto(img,i,photo=photoAt(i)){
 }
 function setPhoto(img,i){
   img.dataset.routePhoto=String(i);
-  if(img.id==='stopPhoto'||img.id==='heroPhoto'){setTransitionPhoto(img,i);return;}
+  if(img.id==='stopPhoto'||img.id==='heroPhoto'){setTransitionPhoto(img,i,img.id==='heroPhoto'?(guide.coverPhoto||photoAt(i)):photoAt(i));return;}
   img.alt=photoDescription(photoAt(i),simpleTitle(i));
   img.onerror=()=>{img.onerror=null;if(i!==0&&imageFor(0))img.src=imageFor(0);};
   img.src=imageFor(i);
@@ -347,7 +347,7 @@ document.addEventListener('hondopaseo:appearance-changed',()=>{
 function locate(){if(!navigator.geolocation){$('mapMessage').textContent='Este navegador no permite consultar la ubicación.';return;}$('locateButton').disabled=true;$('mapMessage').textContent='Buscando tu ubicación…';navigator.geolocation.getCurrentPosition(p=>{$('locateButton').disabled=false;const point=[p.coords.latitude,p.coords.longitude];if(userMarker)userMarker.remove();userMarker=L.circleMarker(point,{radius:8,color:'white',weight:3,fillColor:'#147dc0',fillOpacity:1}).addTo(map);if(!L.latLngBounds(guide.stops.map(stop=>[stop.lat,stop.lon])).pad(0.5).contains(point)){$('mapMessage').textContent='Tu ubicación está lejos de esta ruta. El mapa sigue mostrando el recorrido.';}else{map.setView(point,17);$('mapMessage').textContent='Ubicación aproximada. Sigue las calles y la señalización local.';}},()=>{$('locateButton').disabled=false;$('mapMessage').textContent='No se ha podido obtener tu ubicación. Puedes usar el mapa sin compartirla.';},{enableHighAccuracy:true,timeout:12000,maximumAge:60000});}
 function buildHome(){updateRouteDistances();setPhoto($('heroPhoto'),0);const h=$('highlights');(guide.highlights||[]).forEach(item=>{const b=document.createElement('button');b.className='highlight';const img=document.createElement('img');img.className='highlight-image';img.loading='lazy';setPhoto(img,item.id-1);const tag=document.createElement('span');tag.className='eyebrow';tag.textContent=categoryAt(item.id-1);const title=document.createElement('h3');title.textContent=item.title;const copy=document.createElement('p');copy.textContent=item.copy;b.append(img,tag,title,copy);b.onclick=()=>openStop(item.id-1);h.append(b);});updateStartButton();}
 function buildCredits(){const root=$('creditsList');root.replaceChildren();guide.stops.forEach((s,i)=>{const list=photosFor(i);if(!list.length)return;const section=document.createElement('section');section.className='credits-item';const heading=document.createElement('h3');heading.textContent=`${String(i+1).padStart(2,'0')}. ${simpleTitle(i)}`;section.append(heading);list.forEach(photo=>{const block=document.createElement('div'),caption=document.createElement('p');caption.textContent=photo.caption||photo.title||simpleTitle(i);block.append(caption);appendPhotoCredit(block,photo);section.append(block);});root.append(section);});
-  const reference=routeId==='ricote'?photoAt(6)?.gallery?.[1]:photoAt(13);
+  const reference=guide.coverPhoto||(routeId==='ricote'?photoAt(6)?.gallery?.[1]:photoAt(13));
   if(reference){
     const section=document.createElement('section');section.className='credits-item';
     const heading=document.createElement('h3');heading.textContent='Ilustraciones de Cuaderno prestado';

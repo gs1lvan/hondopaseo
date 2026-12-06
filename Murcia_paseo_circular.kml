@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:kml xmlns:ns0="http://www.opengis.net/kml/2.2">
+  <ns0:Document>
+    <ns0:name>Paseo por Murcia · recorrido circular</ns0:name>
+    <ns0:description>Unos 4,7 km a pie. Recorrido orientativo basado en cartografía © OpenStreetMap contributors; https://www.openstreetmap.org/copyright. Inicio y final en la Glorieta de España.</ns0:description>
+    <ns0:Placemark>
+      <ns0:name>Recorrido circular a pie</ns0:name>
+      <ns0:LineString>
+        <ns0:tessellate>1</ns0:tessellate>
+        <ns0:coordinates>-1.1302953,37.9830628,0 -1.1308295,37.983121,0 -1.1308651,37.9831258,0 -1.130891,37.9831293,0 -1.1309243,37.9831338,0 -1.1311288,37.9831616,0 -1.1313253,37.9831848,0 -1.1313555,37.9831884,0 -1.1313819,37.9831924,0 -1.1313985,37.9831966,0 -1.1314183,37.9832054,0 -1.1314346,37.983217,0 -1.1314504,37.9832321,0 -1.1314661,37.9832529,0 -1.1314822,37.9832868,0 -1.1314837,37.9832898,0 -1.131487,37.9833002,0 -1.1314931,37.9833197,0 -1.131499,37.9833385,0 -1.13152,37.9834058,0 -1.1315328,37.9834467,0 -1.1315511,37.9835069,0 -1.1314909,37.9834962,0 -1.1314188,37.9834869,0 -1.1312586,37.9834689,0 -1.131149,37.9834938,0 -1.1308541,37.9835606,0 -1.1308448,37.9835847,0 -1.130766,37.9837878,0 -1.1306429,37.9838176,0 -1.1301517,37.9839503,0 -1.1301121,37.9839669,0 -1.1300941,37.9839836,0 -1.1300671,37.9839919,0 -1.1299015,37.9840177,0 -1.129753,37.9840405,0 -1.1296366,37.9840603,0 -1.1295494,37.9840746,0 -1.1293358,37.9841072,0 -1.1292786,37.9841171,0 -1.1292309,37.9841187,0 -1.1292386,37.984037,0 -1.1291988,37.9839427,0 -1.1291634,37.9838586,0 -1.1291325,37.9837853,0 -1.1290989,37.9837058,0 -1.1290779,37.9836794,0 -1.1289859,37.9836439,0 -1.1287083,37.9836568,0 -1.1282356,37.983847,0 -1.128093,37.9838962,0 -1.1280199,37.9838491,0 -1.1279066,37.9838686,0 -1.1280199,37.9838491,0 -1.128093,37.9838962,0 -1.1281448,37.983933,0 -1.1281491,37.9839463,0 -1.1281081,37.9839733,0 -1.1280998,37.9839672,0 -1.1280924,37.983975,0 -1.128102,37.983981,0 -1.1280903,37.984018,0 -1.128079,37.9840174,0 -1.1280767,37.9840269,0 -1.1280869,37.9840274,0 -1.1281011,37.9840615,0 -1.1280909,37.9840653,0 -1.1280956,37.9840743,0 -1.128088,37.9840842,0 -1.1281847,37.9842297,0 -1.1282471,37.9843289,0 -1.1282545,37.9843393,0 -1.128231,37.9843525,0 -1.1283002,37.984504,0 -1.1283222,37.9845434,0 -1.1284454,37.9845038,0 -1.1284787,37.9846169,0 -1.128528,37.9847816,0 -1.1285549,37.9848141,0 -1.1285758,37.9848369,0 -1.1287391,37.9847573,0 -1.1287797,37.9847352,0 -1.1288812,37.9847113,0 -1.1289173,37.9847022,0 -1.1290156,37.9850168,0 -1.1290491,37.9851529,0 -1.1291933,37.9856771,0 -1.1291639,37.9856836,0 -1.1291933,37.9856771,0 -1.1292814,37.9859971,0 -1.1294088,37.9865031,0 -1.1294419,37.9866681,0 -1.1294648,37.9869005,0 -1.1294724,37.9869744,0 -1.1291425,37.9870464,0 -1.1294724,37.9869744,0 -1.1294851,37.9870314,0 -1.1295812,37.9874636,0 -1.129691,37.987796,0 -1.1297545,37.9878128,0 -1.1297898,37.987818,0 -1.1298264,37.9878172,0 -1.1299818,37.9877942,0 -1.1299945,37.9878458,0 -1.1299943,37.987852,0 -1.1299928,37.9879062,0 -1.1299938,37.9879303,0 -1.1300107,37.9883416,0 -1.1300132,37.9884027,0 -1.1300107,37.9883416,0 -1.1299938,37.9879303,0 -1.1299928,37.9879062,0 -1.1299943,37.987852,0 -1.1299945,37.9878458,0 -1.1299818,37.9877942,0 -1.1298264,37.9878172,0 -1.1297898,37.987818,0 -1.1297545,37.9878128,0 -1.129691,37.987796,0 -1.1295812,37.9874636,0 -1.1294851,37.9870314,0 -1.1295988,37.987004,0 -1.129643,37.9869965,0 -1.1297434,37.9869787,0 -1.1298023,37.9869663,0 -1.1300448,37.9869562,0 -1.130049,37.9869736,0 -1.1300881,37.9871048,0 -1.1301507,37.9870927,0 -1.1302547,37.9870728,0 -1.1302559,37.987045,0 -1.1304491,37.9870441,0 -1.1308697,37.9870596,0 -1.1308684,37.9871182,0 -1.1308697,37.9870596,0 -1.1310322,37.9870612,0 -1.1310314,37.9870828,0 -1.1310507,37.9870829,0 -1.1310515,37.9870587,0 -1.1311117,37.9868392,0 -1.1311182,37.9868055,0 -1.1311201,37.9867937,0 -1.1311236,37.986414,0 -1.131163,37.9857148,0 -1.1311863,37.9857129,0 -1.1313784,37.9856897,0 -1.1314098,37.9856812,0 -1.131443,37.9856744,0 -1.1314232,37.9856125,0 -1.1313883,37.985603,0 -1.1319337,37.9854738,0 -1.1320077,37.9854541,0 -1.1320909,37.9854321,0 -1.1321127,37.9854263,0 -1.1325631,37.9853098,0 -1.1325903,37.9853028,0 -1.1325745,37.9851918,0 -1.1325362,37.9851979,0 -1.1325303,37.9851749,0 -1.1324865,37.9850224,0 -1.1324718,37.9849784,0 -1.1326181,37.9849788,0 -1.132621,37.9849046,0 -1.1326218,37.9848828,0 -1.132695,37.9848709,0 -1.1327719,37.9848687,0 -1.132772,37.9848735,0 -1.1328451,37.9848713,0 -1.1328446,37.9848666,0 -1.1329252,37.984864,0 -1.1329695,37.9848273,0 -1.1330227,37.9848471,0 -1.133062,37.9848683,0 -1.1331507,37.9848509,0 -1.1332027,37.9848459,0 -1.133329,37.9848172,0 -1.1333461,37.9847904,0 -1.1333628,37.9847447,0 -1.1333,37.9846288,0 -1.1332742,37.9845812,0 -1.1332124,37.9844837,0 -1.1333412,37.9844349,0 -1.1335122,37.9843668,0 -1.1334757,37.9843181,0 -1.1333604,37.984264,0 -1.133213,37.9839368,0 -1.133278,37.9839057,0 -1.1334882,37.9838564,0 -1.1335226,37.9838412,0 -1.1335412,37.9838278,0 -1.133939,37.9839913,0 -1.1335412,37.9838278,0 -1.1335641,37.9837994,0 -1.1336396,37.983674,0 -1.1335985,37.9836591,0 -1.1335762,37.9836539,0 -1.1335491,37.9836474,0 -1.1330422,37.9834281,0 -1.1335491,37.9836474,0 -1.1335762,37.9836539,0 -1.1335985,37.9836591,0 -1.1336396,37.983674,0 -1.133648,37.9835994,0 -1.1336587,37.9835624,0 -1.1336836,37.9835299,0 -1.1337014,37.9835142,0 -1.1337263,37.9835052,0 -1.1337459,37.9835019,0 -1.1337928,37.9835201,0 -1.1338104,37.9834748,0 -1.1338305,37.9834206,0 -1.1338329,37.9834142,0 -1.133837,37.9834032,0 -1.1338425,37.983358,0 -1.1338469,37.9832524,0 -1.1338452,37.9832126,0 -1.1340072,37.9832212,0 -1.1341661,37.9832245,0 -1.1342813,37.9832235,0 -1.1346674,37.9832076,0 -1.1346836,37.9831798,0 -1.1349,37.9831621,0 -1.1350028,37.9831777,0 -1.1358496,37.9830776,0 -1.1360299,37.9830483,0 -1.1362221,37.9830162,0 -1.1364369,37.9829785,0 -1.1368964,37.9828832,0 -1.1369049,37.982912,0 -1.1369373,37.9830054,0 -1.1370483,37.9830091,0 -1.1369373,37.9830054,0 -1.1369049,37.982912,0 -1.1368964,37.9828832,0 -1.1368943,37.982877,0 -1.1367661,37.982512,0 -1.1366378,37.9824235,0 -1.136569,37.9823026,0 -1.1365358,37.9822752,0 -1.1364567,37.9822265,0 -1.1364298,37.9822016,0 -1.1364506,37.9821953,0 -1.1365389,37.9821685,0 -1.1366916,37.9821349,0 -1.1365389,37.9821685,0 -1.1364506,37.9821953,0 -1.1364298,37.9822016,0 -1.1364179,37.9822068,0 -1.1361349,37.9823324,0 -1.1360783,37.9823402,0 -1.1361386,37.982681,0 -1.1357329,37.9827828,0 -1.1357226,37.9827347,0 -1.135619,37.9827484,0 -1.1356289,37.9827951,0 -1.1355808,37.9828013,0 -1.1347062,37.9829139,0 -1.1346847,37.9828127,0 -1.1345683,37.9828281,0 -1.1345567,37.982775,0 -1.1345481,37.9827355,0 -1.134533,37.9826715,0 -1.1345173,37.9826086,0 -1.1344363,37.9826303,0 -1.1343603,37.98265,0 -1.13385,37.9827836,0 -1.1337087,37.9828177,0 -1.1335798,37.9828608,0 -1.133548,37.9828115,0 -1.1335195,37.9827812,0 -1.1334893,37.982759,0 -1.1333768,37.9826761,0 -1.1335081,37.982542,0 -1.1336162,37.9825134,0 -1.1337323,37.9824466,0 -1.1338488,37.9823462,0 -1.1339104,37.9822792,0 -1.1339858,37.9821842,0 -1.1339104,37.9822792,0 -1.1338488,37.9823462,0 -1.1337323,37.9824466,0 -1.1336162,37.9825134,0 -1.1335081,37.982542,0 -1.1333768,37.9826761,0 -1.1333419,37.9826503,0 -1.1333048,37.9826261,0 -1.1332695,37.9825981,0 -1.1332378,37.9825675,0 -1.1332099,37.9825347,0 -1.1331862,37.9824998,0 -1.1331669,37.9824633,0 -1.1331522,37.9824256,0 -1.1331422,37.9823868,0 -1.1331369,37.9823475,0 -1.1331365,37.982308,0 -1.133141,37.9822687,0 -1.1331476,37.9822408,0 -1.1331529,37.982222,0 -1.1331583,37.9821959,0 -1.1331706,37.9821363,0 -1.1332977,37.9820525,0 -1.1331931,37.9819535,0 -1.1331713,37.9819693,0 -1.1329139,37.9817644,0 -1.1328591,37.9817207,0 -1.1326595,37.9818686,0 -1.1325971,37.9818176,0 -1.1323714,37.9818627,0 -1.132143,37.9816724,0 -1.1319888,37.981695,0 -1.1318251,37.9817041,0 -1.1315449,37.9817082,0 -1.1315255,37.9816647,0 -1.1314933,37.9816011,0 -1.1313624,37.9813287,0 -1.13134,37.9812803,0 -1.1312612,37.9812923,0 -1.1309531,37.9813393,0 -1.1309034,37.9813468,0 -1.1308735,37.9813514,0 -1.1308204,37.9813595,0 -1.1306882,37.9813804,0 -1.1306632,37.9813559,0 -1.1306492,37.9813422,0 -1.1306369,37.9813302,0 -1.1306028,37.9812957,0 -1.1305623,37.9812547,0 -1.1303077,37.9809476,0 -1.1301923,37.9807686,0 -1.1301238,37.9806623,0 -1.1299455,37.9803855,0 -1.1297921,37.9801475,0 -1.1296646,37.9799497,0 -1.1296738,37.9799462,0 -1.1296923,37.9799319,0 -1.129704,37.9799138,0 -1.1296923,37.9799319,0 -1.1296738,37.9799462,0 -1.1296646,37.9799497,0 -1.1297921,37.9801475,0 -1.1299455,37.9803855,0 -1.1301238,37.9806623,0 -1.1301923,37.9807686,0 -1.1303077,37.9809476,0 -1.1305623,37.9812547,0 -1.1306028,37.9812957,0 -1.1305839,37.9813193,0 -1.1305715,37.9813374,0 -1.1305657,37.9813551,0 -1.1305636,37.9813694,0 -1.1304369,37.9814004,0 -1.1304198,37.9814018,0 -1.1304069,37.9814013,0 -1.1303969,37.981399,0 -1.1303876,37.9813918,0 -1.1303674,37.9813687,0 -1.1303539,37.9813734,0 -1.1303129,37.9813877,0 -1.1302474,37.9814169,0 -1.1302478,37.9814284,0 -1.1302429,37.9814407,0 -1.1302372,37.9814515,0 -1.1302248,37.9814588,0 -1.1301766,37.9814712,0 -1.1301928,37.9815097,0 -1.1302093,37.9815491,0 -1.130027,37.9815976,0 -1.1300183,37.9816008,0 -1.1299863,37.9816126,0 -1.1299438,37.9816322,0 -1.1299111,37.9816499,0 -1.1299004,37.9816555,0 -1.1298836,37.981667,0 -1.1298645,37.9816801,0 -1.1296204,37.9819973,0 -1.1295904,37.9820335,0 -1.1298912,37.9820514,0 -1.1301425,37.9820663,0 -1.1302087,37.9820702,0 -1.1302063,37.9821423,0 -1.1307943,37.982266,0 -1.1307899,37.9821703,0 -1.1308575,37.982165,0 -1.1312568,37.9821113,0 -1.1312745,37.9821089,0 -1.1313256,37.9822266,0 -1.1314459,37.9824955,0 -1.131477,37.9825651,0 -1.1314807,37.9825759,0 -1.1316134,37.9829692,0 -1.1316191,37.982993,0 -1.1314857,37.9830169,0 -1.131381,37.9830167,0 -1.1311201,37.9829825,0 -1.1311219,37.9830067,0 -1.131123,37.9830219,0 -1.1311262,37.9830869,0 -1.1311296,37.9831467,0 -1.1311288,37.9831616,0 -1.1309243,37.9831338,0 -1.130891,37.9831293,0 -1.1308651,37.9831258,0 -1.1308295,37.983121,0 -1.1302953,37.9830628,0</ns0:coordinates>
+      </ns0:LineString>
+    </ns0:Placemark>
+    <ns0:Placemark>
+      <ns0:name>01. Glorieta de España y Ayuntamiento</ns0:name>
+      <ns0:description>La Glorieta reúne jardines, agua y arquitectura civil junto al Segura. El Ayuntamiento y el cercano Palacio Episcopal explican la importancia de este frente urbano como espacio de representación de la ciudad. El jardín suaviza esa solemnidad y convierte la plaza en un lugar de encuentro.</ns0:description>
+      <ns0:Point>
+        <ns0:coordinates>-1.13045,37.98332,0</ns0:coordinates>
+      </ns0:Point>
+    </ns0:Placemark>
+    <ns0:Placemark>
+      <ns0:name>02. Plaza del Cardenal Belluga</ns0:name>
+      <ns0:description>La Catedral reúne etapas góticas, renacentistas y barrocas. Su fachada principal, concebida como un gran retablo de piedra, preside la plaza junto al Palacio Episcopal. El edificio municipal de Rafael Moneo incorpora otra época a esta conversación entre fachadas.</ns0:description>
+      <ns0:Point>
+        <ns0:coordinates>-1.12955,37.98394,0</ns0:coordinates>
+      </ns0:Point>
+    </ns0:Placemark>
+    <ns0:Placemark>
+      <ns0:name>03. Plaza de los Apóstoles</ns0:name>
+      <ns0:description>Rodear la Catedral descubre una arquitectura diferente de la fachada principal. La capilla de los Vélez muestra al exterior su volumen gótico y una cadena esculpida en piedra que abraza sus muros. La cercana puerta de los Apóstoles completa esta lectura de la Catedral como edificio de muchas épocas.</ns0:description>
+      <ns0:Point>
+        <ns0:coordinates>-1.12795,37.98396,0</ns0:coordinates>
+      </ns0:Point>
+    </ns0:Placemark>
+    <ns0:Placemark>
+      <ns0:name>04. Calle Trapería y Real Casino</ns0:name>
+      <ns0:description>Trapería conserva en su nombre la memoria de los oficios y del comercio. En ella se encuentra el Real Casino, cuya construcción comenzó en el siglo XIX. La mezcla de lenguajes artísticos del edificio y sus salones refleja las formas de reunión y representación de la sociedad burguesa.</ns0:description>
+      <ns0:Point>
+        <ns0:coordinates>-1.12905,37.98545,0</ns0:coordinates>
+      </ns0:Point>
+    </ns0:Placemark>
+    <ns0:Placemark>
+      <ns0:name>05. Plaza de Santo Domingo</ns0:name>
+      <ns0:description>Santo Domingo es uno de los grandes espacios de relación del centro histórico. La iglesia, las fachadas que rodean la plaza y el gran ficus forman un paisaje donde conviven arquitectura y vida cotidiana. Desde aquí, el paseo se abre hacia Alfonso X y el conjunto de Santa Clara.</ns0:description>
+      <ns0:Point>
+        <ns0:coordinates>-1.1291,37.98723,0</ns0:coordinates>
+      </ns0:Point>
+    </ns0:Placemark>
+    <ns0:Placemark>
+      <ns0:name>06. Santa Clara y Alfonso X</ns0:name>
+      <ns0:description>El monasterio de Santa Clara se levantó sobre un palacio islámico medieval. El conjunto conserva la memoria de distintas culturas y etapas de la ciudad, entre ellas la alberca del antiguo palacio. Su historia permite imaginar una Murcia anterior a las grandes fachadas barrocas.</ns0:description>
+      <ns0:Point>
+        <ns0:coordinates>-1.13005,37.98843,0</ns0:coordinates>
+      </ns0:Point>
+    </ns0:Placemark>
+    <ns0:Placemark>
+      <ns0:name>07. Arco de Santo Domingo y Teatro Romea</ns0:name>
+      <ns0:description>El entorno del arco de Santo Domingo enlaza espacios del casco histórico con la plaza del Teatro Romea. El teatro, nacido en el siglo XIX, habla de la importancia de la vida cultural y de los lugares donde una ciudad se reúne para escuchar historias. Su fachada convierte la plaza en una antesala urbana.</ns0:description>
+      <ns0:Point>
+        <ns0:coordinates>-1.13065,37.98712,0</ns0:coordinates>
+      </ns0:Point>
+    </ns0:Placemark>
+    <ns0:Placemark>
+      <ns0:name>08. Calle Platería</ns0:name>
+      <ns0:description>El nombre de Platería recuerda a los artesanos que trabajaban la plata y a una ciudad organizada también por sus oficios. Su encuentro con Trapería forma las conocidas Cuatro Esquinas. Estas calles permiten leer el casco histórico como una red de intercambios, talleres y encuentros.</ns0:description>
+      <ns0:Point>
+        <ns0:coordinates>-1.1316,37.98555,0</ns0:coordinates>
+      </ns0:Point>
+    </ns0:Placemark>
+    <ns0:Placemark>
+      <ns0:name>09. Plaza de Santa Catalina</ns0:name>
+      <ns0:description>Santa Catalina fue uno de los espacios centrales de la vida histórica de Murcia. La iglesia y el entorno del Museo Ramón Gaya reúnen memoria religiosa, artística y ciudadana en una plaza de escala recogida. Su proximidad a las Flores permite comparar dos formas distintas de habitar el espacio público.</ns0:description>
+      <ns0:Point>
+        <ns0:coordinates>-1.1326,37.98505,0</ns0:coordinates>
+      </ns0:Point>
+    </ns0:Placemark>
+    <ns0:Placemark>
+      <ns0:name>10. Plaza de las Flores</ns0:name>
+      <ns0:description>Las plazas también cuentan la historia de cómo se relaciona la gente. En las Flores, la fuente, los edificios y el espacio para sentarse forman un escenario ligado al encuentro y a la cultura de compartir comida y conversación. Su nombre enlaza con la tradición de los puestos de flores.</ns0:description>
+      <ns0:Point>
+        <ns0:coordinates>-1.13315,37.98465,0</ns0:coordinates>
+      </ns0:Point>
+    </ns0:Placemark>
+    <ns0:Placemark>
+      <ns0:name>11. Mercado de Verónicas y muralla</ns0:name>
+      <ns0:description>El mercado de Verónicas, de comienzos del siglo XX, continúa la tradición comercial del entorno del Arenal. Su arquitectura modernista cuenta una etapa de transformación urbana. Cerca del edificio, los restos de la muralla recuerdan la ciudad medieval y permiten enlazar la historia del abastecimiento con la de sus defensas.</ns0:description>
+      <ns0:Point>
+        <ns0:coordinates>-1.1341,37.9839,0</ns0:coordinates>
+      </ns0:Point>
+    </ns0:Placemark>
+    <ns0:Placemark>
+      <ns0:name>12. Palacio del Almudí</ns0:name>
+      <ns0:description>El Almudí fue un depósito de grano. Su función recuerda que la vida urbana dependía del abastecimiento y de la relación con el territorio agrícola. El edificio forma parte del paisaje histórico del Plano de San Francisco, cerca del mercado y del río.</ns0:description>
+      <ns0:Point>
+        <ns0:coordinates>-1.13295,37.9835,0</ns0:coordinates>
+      </ns0:Point>
+    </ns0:Placemark>
+    <ns0:Placemark>
+      <ns0:name>13. Jardines y comienzo del Malecón</ns0:name>
+      <ns0:description>El Malecón nació como protección frente a las crecidas del Segura y se transformó también en un lugar de paseo. Su trazado elevado y los jardines cercanos hacen visible la relación entre la ciudad, el agua y la huerta. Aquí cambia el ritmo del recorrido y ganan presencia los árboles y el paisaje.</ns0:description>
+      <ns0:Point>
+        <ns0:coordinates>-1.1355,37.98255,0</ns0:coordinates>
+      </ns0:Point>
+    </ns0:Placemark>
+    <ns0:Placemark>
+      <ns0:name>14. Pasarela de Manterola y río Segura</ns0:name>
+      <ns0:description>La pasarela de Manterola incorpora una estructura ligera al paisaje de puentes del Segura. Frente a la masa de piedra del Puente Viejo, su tablero y sus tirantes ofrecen otra manera de resolver el cruce. Desde aquí se entiende el río como un espacio que conecta barrios y recorridos.</ns0:description>
+      <ns0:Point>
+        <ns0:coordinates>-1.1332,37.98245,0</ns0:coordinates>
+      </ns0:Point>
+    </ns0:Placemark>
+    <ns0:Placemark>
+      <ns0:name>15. Jardín de Floridablanca e iglesia del Carmen</ns0:name>
+      <ns0:description>El jardín de Floridablanca forma parte de la memoria del barrio del Carmen. Sus árboles, caminos y monumentos reúnen paisaje e historia urbana. La fachada de la iglesia del Carmen, visible desde el jardín, completa un conjunto que permite conocer Murcia al otro lado del Segura.</ns0:description>
+      <ns0:Point>
+        <ns0:coordinates>-1.13,37.98042,0</ns0:coordinates>
+      </ns0:Point>
+    </ns0:Placemark>
+    <ns0:Placemark>
+      <ns0:name>16. Puente de los Peligros</ns0:name>
+      <ns0:description>El Puente de los Peligros, también llamado Puente Viejo, es un puente de piedra del siglo XVIII. Sus dos arcos unen el centro histórico con el barrio del Carmen. El nombre recuerda la imagen de la Virgen de los Peligros situada en el extremo del Carmen.</ns0:description>
+      <ns0:Point>
+        <ns0:coordinates>-1.13155,37.98275,0</ns0:coordinates>
+      </ns0:Point>
+    </ns0:Placemark>
+  </ns0:Document>
+</ns0:kml>

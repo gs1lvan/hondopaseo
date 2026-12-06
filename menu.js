@@ -13,10 +13,11 @@
     <div class="hp-menu-heading"><span>HondoPaseo</span><small>A tu ritmo, a tu manera.</small></div>
     <button class="hp-menu-item hp-saved-toggle" id="hpSavedToggle" aria-expanded="false" aria-controls="hpSavedRoutes">
       <span class="hp-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10H3Z"/></svg></span>
-      <span class="hp-menu-label"><strong>Rutas guardadas</strong><small>Las guías que ya tienes disponibles</small></span><span class="hp-menu-count">2</span>
+      <span class="hp-menu-label"><strong>Rutas guardadas</strong><small>Las guías que ya tienes disponibles</small></span><span class="hp-menu-count">3</span>
     </button>
     <div id="hpSavedRoutes" class="hp-saved-routes" hidden>
       <a href="cartagena.html#inicio" data-hp-route="cartagena"><strong>Cartagena a pie</strong><small>Puerto, patrimonio y calles con historia</small></a>
+      <a href="murcia.html#inicio" data-hp-route="murcia"><strong>Paseo por Murcia</strong><small>Plazas, patrimonio y jardines junto al Segura</small></a>
       <a href="ricote.html#inicio" data-hp-route="ricote"><strong>Valle de Ricote</strong><small>Pueblos, huerta y miradores</small></a>
     </div>
     <a class="hp-menu-item hp-home-link" href="#inicio" id="hpRouteHome">

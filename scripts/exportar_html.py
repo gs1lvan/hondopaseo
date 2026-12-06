@@ -49,6 +49,7 @@ def main():
     appearance_js = (ROOT / 'appearance.js').read_text(encoding='utf-8')
     appearance_js = appearance_js.replace('assets/icon-port-48.png', 'data:image/png;base64,' + encode_file(ROOT / 'assets/icon-port-48.png'))
     page = re.sub(r'<script src="appearance\.js(?:\?[^"]*)?"></script>', lambda match: '<script>' + appearance_js.replace('</script', '<\\/script') + '</script>', page)
+    page = page.replace('href="murcia.html#inicio"', 'href="https://gs1lvan.github.io/hondopaseo/murcia.html#inicio"')
     page = page.replace('href="index.html"', 'href="https://gs1lvan.github.io/hondopaseo/"')
     page = page.replace('href="ricote.html#inicio"' , 'href="https://gs1lvan.github.io/hondopaseo/ricote.html#inicio"')
     page = re.sub(r'<script src="(?:assets/leaflet|route-progress|app|menu|swipe)\.js(?:\?[^"]*)?" defer></script>', '', page)
@@ -69,7 +70,7 @@ def main():
         'href="data:application/vnd.google-earth.kml+xml;base64,' + encode_file(ROOT / kml_name) +
         '" download="' + kml_name + '"')
     page = page.replace('assets/cartagena-01-puerto.webp', photos[0]['file'])
-    menu = (ROOT / 'menu.js').read_text(encoding='utf-8').replace('href="ricote.html#inicio"', 'href="https://gs1lvan.github.io/hondopaseo/ricote.html#inicio"')
+    menu = (ROOT / 'menu.js').read_text(encoding='utf-8').replace('href="murcia.html#inicio"', 'href="https://gs1lvan.github.io/hondopaseo/murcia.html#inicio"').replace('href="ricote.html#inicio"', 'href="https://gs1lvan.github.io/hondopaseo/ricote.html#inicio"')
     swipe = (ROOT / 'swipe.js').read_text(encoding='utf-8')
     progress = (ROOT / 'route-progress.js').read_text(encoding='utf-8')
     leaflet = re.sub(r'\n?//# sourceMappingURL=.*', '',

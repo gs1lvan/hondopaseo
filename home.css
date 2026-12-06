@@ -5,7 +5,7 @@
 .picker-intro .eyebrow{margin-bottom:8px}
 .picker-intro h1{font:400 clamp(36px,5vw,64px)/1.15 var(--serif);letter-spacing:-.03em;margin:0 0 12px;text-wrap:balance}
 .picker-intro>p:last-child{margin:0;color:var(--muted);font-size:17px}
-.picker-routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.picker-routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
 .route-card{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:440px;overflow:hidden;text-decoration:none;background:#273c39;color:#fff;border-radius:var(--hp-radius);box-shadow:0 5px 22px #00000012}
 .route-card-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .65s ease}
 .route-card::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 15%,#122b2b15 35%,#122b2bc9 77%,#122b2bed)}
@@ -21,6 +21,7 @@ html[data-hp-skin=cuaderno] .picker-intro h1{font-size:clamp(44px,6vw,72px)}
 html[data-hp-skin=cuaderno] .route-card h2{font-size:clamp(46px,5vw,66px)}
 html[data-hp-skin=patrimonio] .picker-main{padding-top:56px}
 @media(hover:hover){.route-card:hover .route-card-art{transform:scale(1.035)}.route-card:hover .route-card-open svg{transform:translateX(4px)}}
+@media(min-width:701px) and (max-width:1050px){.picker-routes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){
   .route-picker .picker-motto{display:none}
   .picker-main{padding:26px 20px 24px}

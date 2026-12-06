@@ -102,7 +102,7 @@
     const heroTitle=document.querySelector('.hero h1');
     if(heroTitle){
       if(originalHeroTitle===undefined)originalHeroTitle=heroTitle.innerHTML;
-      if(preference.skin==='cuaderno')heroTitle.textContent=document.body.dataset.route==='ricote'?'Valle de Ricote':'Cartagena';
+      if(preference.skin==='cuaderno')heroTitle.textContent=document.body.dataset.routeName||(document.body.dataset.route==='ricote'?'Valle de Ricote':'Cartagena');
       else if(heroTitle.innerHTML!==originalHeroTitle)heroTitle.innerHTML=originalHeroTitle;
     }
     const start = document.getElementById('startButton');
@@ -121,8 +121,8 @@
     dialog.innerHTML = `<header class="appearance-header"><div><p class="eyebrow">A TU RITMO, A TU MANERA</p><h2 id="appearanceTitle">Apariencia</h2><p>Tres maneras de mirar. Elige un estilo y su versión clara u oscura.</p></div><button type="button" class="close-button" aria-label="Cerrar apariencia">✕</button></header><p id="appearanceStatus" class="appearance-status" role="status" aria-live="polite"></p><div class="appearance-grid"></div>`;
     document.body.append(dialog);
     const grid = dialog.querySelector('.appearance-grid');
-    const photo = document.body.dataset.route === 'ricote' ? 'assets/ricote-ricote.webp' : 'assets/cartagena-01-puerto.webp';
-    const title = document.body.dataset.route === 'ricote' ? 'Valle de Ricote' : 'Cartagena a pie';
+    const photo = document.body.dataset.previewPhoto || (document.body.dataset.route === 'ricote' ? 'assets/ricote-ricote.webp' : 'assets/cartagena-01-puerto.webp');
+    const title = document.body.dataset.routeName || (document.body.dataset.route === 'ricote' ? 'Valle de Ricote' : 'Cartagena a pie');
     skins.forEach(skin => {
       const card = document.createElement('article');card.className = 'skin-card';card.dataset.skinId = skin.id;
       const heading = `skin-title-${skin.id}`;card.setAttribute('aria-labelledby',heading);

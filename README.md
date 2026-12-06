@@ -36,7 +36,7 @@ Genera `descargas/HondoPaseo_Cartagena.html`, con estilos, código, textos y fot
 
 | Archivo | Contenido |
 | --- | --- |
-| `index.html` | Inicio con las dos rutas y sus acuarelas principales |
+| `index.html` | Inicio con las tres rutas y sus acuarelas principales |
 | `cartagena.html` | Portada y vistas de la guía de Cartagena |
 | `home.css` / `home.js` | Diseño del selector, enlaces antiguos y registro sin conexión |
 | `styles.css` | Diseño adaptable al móvil |
@@ -55,6 +55,16 @@ La segunda guía es **Valle de Ricote**: una ruta definida de **8 paradas ordena
 El orden es Archena, Villanueva del Río Segura, Ulea, Ojós, Ricote, Blanca, Abarán y Cieza. Los lugares de cada parada se presentan por sus temas culturales y paisajísticos. No se fija un número de días. Los marcadores y el KML sitúan las localidades; no contienen un trazado GPS por carretera ni de senderismo.
 
 `ricote.html`, `ricote.json` y `ricote-photos.json` contienen la guía. Usa el mismo `app.js`, navegación, estilos y controles que Cartagena. La exportación autónoma sigue siendo la de Cartagena; desde ella se enlaza a Ricote en la web.
+
+## Paseo por Murcia
+
+La tercera guía es **Paseo por Murcia**: un recorrido circular a pie de unos **4,7 km**, con inicio y final en la Glorieta de España y **16 paradas**. Está planteado para **3–4 horas**, con pausas breves y visitas exteriores. Las visitas completas a interiores y una comida larga serían ampliaciones.
+
+`murcia.html`, `murcia.json`, `murcia-photos.json` y `Murcia_paseo_circular.kml` reutilizan el navegador de Cartagena. La línea sigue calles y pasos peatonales de OpenStreetMap, incluye una vuelta corta por los jardines del Malecón y conserva el mismo trazado en el mapa y el KML. Es orientativa y no representa el estado de cada acceso. Cartografía © OpenStreetMap contributors, https://www.openstreetmap.org/copyright.
+
+Las 16 fotografías de Wikimedia Commons conservan autor, fuente y licencia en las fichas. Cuaderno prestado muestra sus 16 adaptaciones en acuarela, realizadas con ayuda de IA a partir de las fotografías originales, y una acuarela de portada basada en la fotografía de la Catedral. Se identifican como interpretaciones y conservan la atribución y licencia de la referencia. Esencial y Patrimonio muestran las fotos. La imagen de Santa Clara representa su interior; la parada se sitúa en el exterior y no obliga a entrar.
+
+Murcia está enlazada desde el inicio, el selector y Rutas guardadas. Se mantienen los gestos, los cambios de estilo, el reinicio del progreso y la caché comunes. Los textos se limitan a historia, arquitectura, paisaje y cultura, sin horarios, precios, reservas ni agendas.
 
 ## Comportamiento común de todas las rutas
 
@@ -95,7 +105,7 @@ Las imágenes complementarias son fotografías o documentos históricos de Wikim
 
 ## Publicación actual
 
-La web pública está en https://gs1lvan.github.io/hondopaseo/ mediante GitHub Pages. La nueva guía se abre en https://gs1lvan.github.io/hondopaseo/ricote.html.
+La web pública está en https://gs1lvan.github.io/hondopaseo/ mediante GitHub Pages. Las guías se abren en https://gs1lvan.github.io/hondopaseo/ricote.html y https://gs1lvan.github.io/hondopaseo/murcia.html.
 
 La primera publicación de Cartagena en ChatGPT Sites es una copia independiente y no se actualiza al cambiar este repositorio.
 

@@ -1,0 +1,1933 @@
+{
+  "title": "Paseo por Murcia",
+  "slug": "murcia",
+  "distance": "4,7 km",
+  "distanceMetres": 4730,
+  "duration": "3–4 horas",
+  "circular": true,
+  "travelMode": "walking",
+  "mapNote": "Recorrido orientativo por calles y pasos peatonales. Inicio y final en la Glorieta de España. El mapa de calles necesita conexión.",
+  "route": [
+    [
+      37.9830628,
+      -1.1302953
+    ],
+    [
+      37.983121,
+      -1.1308295
+    ],
+    [
+      37.9831258,
+      -1.1308651
+    ],
+    [
+      37.9831293,
+      -1.130891
+    ],
+    [
+      37.9831338,
+      -1.1309243
+    ],
+    [
+      37.9831616,
+      -1.1311288
+    ],
+    [
+      37.9831848,
+      -1.1313253
+    ],
+    [
+      37.9831884,
+      -1.1313555
+    ],
+    [
+      37.9831924,
+      -1.1313819
+    ],
+    [
+      37.9831966,
+      -1.1313985
+    ],
+    [
+      37.9832054,
+      -1.1314183
+    ],
+    [
+      37.983217,
+      -1.1314346
+    ],
+    [
+      37.9832321,
+      -1.1314504
+    ],
+    [
+      37.9832529,
+      -1.1314661
+    ],
+    [
+      37.9832868,
+      -1.1314822
+    ],
+    [
+      37.9832898,
+      -1.1314837
+    ],
+    [
+      37.9833002,
+      -1.131487
+    ],
+    [
+      37.9833197,
+      -1.1314931
+    ],
+    [
+      37.9833385,
+      -1.131499
+    ],
+    [
+      37.9834058,
+      -1.13152
+    ],
+    [
+      37.9834467,
+      -1.1315328
+    ],
+    [
+      37.9835069,
+      -1.1315511
+    ],
+    [
+      37.9834962,
+      -1.1314909
+    ],
+    [
+      37.9834869,
+      -1.1314188
+    ],
+    [
+      37.9834689,
+      -1.1312586
+    ],
+    [
+      37.9834938,
+      -1.131149
+    ],
+    [
+      37.9835606,
+      -1.1308541
+    ],
+    [
+      37.9835847,
+      -1.1308448
+    ],
+    [
+      37.9837878,
+      -1.130766
+    ],
+    [
+      37.9838176,
+      -1.1306429
+    ],
+    [
+      37.9839503,
+      -1.1301517
+    ],
+    [
+      37.9839669,
+      -1.1301121
+    ],
+    [
+      37.9839836,
+      -1.1300941
+    ],
+    [
+      37.9839919,
+      -1.1300671
+    ],
+    [
+      37.9840177,
+      -1.1299015
+    ],
+    [
+      37.9840405,
+      -1.129753
+    ],
+    [
+      37.9840603,
+      -1.1296366
+    ],
+    [
+      37.9840746,
+      -1.1295494
+    ],
+    [
+      37.9841072,
+      -1.1293358
+    ],
+    [
+      37.9841171,
+      -1.1292786
+    ],
+    [
+      37.9841187,
+      -1.1292309
+    ],
+    [
+      37.984037,
+      -1.1292386
+    ],
+    [
+      37.9839427,
+      -1.1291988
+    ],
+    [
+      37.9838586,
+      -1.1291634
+    ],
+    [
+      37.9837853,
+      -1.1291325
+    ],
+    [
+      37.9837058,
+      -1.1290989
+    ],
+    [
+      37.9836794,
+      -1.1290779
+    ],
+    [
+      37.9836439,
+      -1.1289859
+    ],
+    [
+      37.9836568,
+      -1.1287083
+    ],
+    [
+      37.983847,
+      -1.1282356
+    ],
+    [
+      37.9838962,
+      -1.128093
+    ],
+    [
+      37.9838491,
+      -1.1280199
+    ],
+    [
+      37.9838686,
+      -1.1279066
+    ],
+    [
+      37.9838491,
+      -1.1280199
+    ],
+    [
+      37.9838962,
+      -1.128093
+    ],
+    [
+      37.983933,
+      -1.1281448
+    ],
+    [
+      37.9839463,
+      -1.1281491
+    ],
+    [
+      37.9839733,
+      -1.1281081
+    ],
+    [
+      37.9839672,
+      -1.1280998
+    ],
+    [
+      37.983975,
+      -1.1280924
+    ],
+    [
+      37.983981,
+      -1.128102
+    ],
+    [
+      37.984018,
+      -1.1280903
+    ],
+    [
+      37.9840174,
+      -1.128079
+    ],
+    [
+      37.9840269,
+      -1.1280767
+    ],
+    [
+      37.9840274,
+      -1.1280869
+    ],
+    [
+      37.9840615,
+      -1.1281011
+    ],
+    [
+      37.9840653,
+      -1.1280909
+    ],
+    [
+      37.9840743,
+      -1.1280956
+    ],
+    [
+      37.9840842,
+      -1.128088
+    ],
+    [
+      37.9842297,
+      -1.1281847
+    ],
+    [
+      37.9843289,
+      -1.1282471
+    ],
+    [
+      37.9843393,
+      -1.1282545
+    ],
+    [
+      37.9843525,
+      -1.128231
+    ],
+    [
+      37.984504,
+      -1.1283002
+    ],
+    [
+      37.9845434,
+      -1.1283222
+    ],
+    [
+      37.9845038,
+      -1.1284454
+    ],
+    [
+      37.9846169,
+      -1.1284787
+    ],
+    [
+      37.9847816,
+      -1.128528
+    ],
+    [
+      37.9848141,
+      -1.1285549
+    ],
+    [
+      37.9848369,
+      -1.1285758
+    ],
+    [
+      37.9847573,
+      -1.1287391
+    ],
+    [
+      37.9847352,
+      -1.1287797
+    ],
+    [
+      37.9847113,
+      -1.1288812
+    ],
+    [
+      37.9847022,
+      -1.1289173
+    ],
+    [
+      37.9850168,
+      -1.1290156
+    ],
+    [
+      37.9851529,
+      -1.1290491
+    ],
+    [
+      37.9856771,
+      -1.1291933
+    ],
+    [
+      37.9856836,
+      -1.1291639
+    ],
+    [
+      37.9856771,
+      -1.1291933
+    ],
+    [
+      37.9859971,
+      -1.1292814
+    ],
+    [
+      37.9865031,
+      -1.1294088
+    ],
+    [
+      37.9866681,
+      -1.1294419
+    ],
+    [
+      37.9869005,
+      -1.1294648
+    ],
+    [
+      37.9869744,
+      -1.1294724
+    ],
+    [
+      37.9870464,
+      -1.1291425
+    ],
+    [
+      37.9869744,
+      -1.1294724
+    ],
+    [
+      37.9870314,
+      -1.1294851
+    ],
+    [
+      37.9874636,
+      -1.1295812
+    ],
+    [
+      37.987796,
+      -1.129691
+    ],
+    [
+      37.9878128,
+      -1.1297545
+    ],
+    [
+      37.987818,
+      -1.1297898
+    ],
+    [
+      37.9878172,
+      -1.1298264
+    ],
+    [
+      37.9877942,
+      -1.1299818
+    ],
+    [
+      37.9878458,
+      -1.1299945
+    ],
+    [
+      37.987852,
+      -1.1299943
+    ],
+    [
+      37.9879062,
+      -1.1299928
+    ],
+    [
+      37.9879303,
+      -1.1299938
+    ],
+    [
+      37.9883416,
+      -1.1300107
+    ],
+    [
+      37.9884027,
+      -1.1300132
+    ],
+    [
+      37.9883416,
+      -1.1300107
+    ],
+    [
+      37.9879303,
+      -1.1299938
+    ],
+    [
+      37.9879062,
+      -1.1299928
+    ],
+    [
+      37.987852,
+      -1.1299943
+    ],
+    [
+      37.9878458,
+      -1.1299945
+    ],
+    [
+      37.9877942,
+      -1.1299818
+    ],
+    [
+      37.9878172,
+      -1.1298264
+    ],
+    [
+      37.987818,
+      -1.1297898
+    ],
+    [
+      37.9878128,
+      -1.1297545
+    ],
+    [
+      37.987796,
+      -1.129691
+    ],
+    [
+      37.9874636,
+      -1.1295812
+    ],
+    [
+      37.9870314,
+      -1.1294851
+    ],
+    [
+      37.987004,
+      -1.1295988
+    ],
+    [
+      37.9869965,
+      -1.129643
+    ],
+    [
+      37.9869787,
+      -1.1297434
+    ],
+    [
+      37.9869663,
+      -1.1298023
+    ],
+    [
+      37.9869562,
+      -1.1300448
+    ],
+    [
+      37.9869736,
+      -1.130049
+    ],
+    [
+      37.9871048,
+      -1.1300881
+    ],
+    [
+      37.9870927,
+      -1.1301507
+    ],
+    [
+      37.9870728,
+      -1.1302547
+    ],
+    [
+      37.987045,
+      -1.1302559
+    ],
+    [
+      37.9870441,
+      -1.1304491
+    ],
+    [
+      37.9870596,
+      -1.1308697
+    ],
+    [
+      37.9871182,
+      -1.1308684
+    ],
+    [
+      37.9870596,
+      -1.1308697
+    ],
+    [
+      37.9870612,
+      -1.1310322
+    ],
+    [
+      37.9870828,
+      -1.1310314
+    ],
+    [
+      37.9870829,
+      -1.1310507
+    ],
+    [
+      37.9870587,
+      -1.1310515
+    ],
+    [
+      37.9868392,
+      -1.1311117
+    ],
+    [
+      37.9868055,
+      -1.1311182
+    ],
+    [
+      37.9867937,
+      -1.1311201
+    ],
+    [
+      37.986414,
+      -1.1311236
+    ],
+    [
+      37.9857148,
+      -1.131163
+    ],
+    [
+      37.9857129,
+      -1.1311863
+    ],
+    [
+      37.9856897,
+      -1.1313784
+    ],
+    [
+      37.9856812,
+      -1.1314098
+    ],
+    [
+      37.9856744,
+      -1.131443
+    ],
+    [
+      37.9856125,
+      -1.1314232
+    ],
+    [
+      37.985603,
+      -1.1313883
+    ],
+    [
+      37.9854738,
+      -1.1319337
+    ],
+    [
+      37.9854541,
+      -1.1320077
+    ],
+    [
+      37.9854321,
+      -1.1320909
+    ],
+    [
+      37.9854263,
+      -1.1321127
+    ],
+    [
+      37.9853098,
+      -1.1325631
+    ],
+    [
+      37.9853028,
+      -1.1325903
+    ],
+    [
+      37.9851918,
+      -1.1325745
+    ],
+    [
+      37.9851979,
+      -1.1325362
+    ],
+    [
+      37.9851749,
+      -1.1325303
+    ],
+    [
+      37.9850224,
+      -1.1324865
+    ],
+    [
+      37.9849784,
+      -1.1324718
+    ],
+    [
+      37.9849788,
+      -1.1326181
+    ],
+    [
+      37.9849046,
+      -1.132621
+    ],
+    [
+      37.9848828,
+      -1.1326218
+    ],
+    [
+      37.9848709,
+      -1.132695
+    ],
+    [
+      37.9848687,
+      -1.1327719
+    ],
+    [
+      37.9848735,
+      -1.132772
+    ],
+    [
+      37.9848713,
+      -1.1328451
+    ],
+    [
+      37.9848666,
+      -1.1328446
+    ],
+    [
+      37.984864,
+      -1.1329252
+    ],
+    [
+      37.9848273,
+      -1.1329695
+    ],
+    [
+      37.9848471,
+      -1.1330227
+    ],
+    [
+      37.9848683,
+      -1.133062
+    ],
+    [
+      37.9848509,
+      -1.1331507
+    ],
+    [
+      37.9848459,
+      -1.1332027
+    ],
+    [
+      37.9848172,
+      -1.133329
+    ],
+    [
+      37.9847904,
+      -1.1333461
+    ],
+    [
+      37.9847447,
+      -1.1333628
+    ],
+    [
+      37.9846288,
+      -1.1333
+    ],
+    [
+      37.9845812,
+      -1.1332742
+    ],
+    [
+      37.9844837,
+      -1.1332124
+    ],
+    [
+      37.9844349,
+      -1.1333412
+    ],
+    [
+      37.9843668,
+      -1.1335122
+    ],
+    [
+      37.9843181,
+      -1.1334757
+    ],
+    [
+      37.984264,
+      -1.1333604
+    ],
+    [
+      37.9839368,
+      -1.133213
+    ],
+    [
+      37.9839057,
+      -1.133278
+    ],
+    [
+      37.9838564,
+      -1.1334882
+    ],
+    [
+      37.9838412,
+      -1.1335226
+    ],
+    [
+      37.9838278,
+      -1.1335412
+    ],
+    [
+      37.9839913,
+      -1.133939
+    ],
+    [
+      37.9838278,
+      -1.1335412
+    ],
+    [
+      37.9837994,
+      -1.1335641
+    ],
+    [
+      37.983674,
+      -1.1336396
+    ],
+    [
+      37.9836591,
+      -1.1335985
+    ],
+    [
+      37.9836539,
+      -1.1335762
+    ],
+    [
+      37.9836474,
+      -1.1335491
+    ],
+    [
+      37.9834281,
+      -1.1330422
+    ],
+    [
+      37.9836474,
+      -1.1335491
+    ],
+    [
+      37.9836539,
+      -1.1335762
+    ],
+    [
+      37.9836591,
+      -1.1335985
+    ],
+    [
+      37.983674,
+      -1.1336396
+    ],
+    [
+      37.9835994,
+      -1.133648
+    ],
+    [
+      37.9835624,
+      -1.1336587
+    ],
+    [
+      37.9835299,
+      -1.1336836
+    ],
+    [
+      37.9835142,
+      -1.1337014
+    ],
+    [
+      37.9835052,
+      -1.1337263
+    ],
+    [
+      37.9835019,
+      -1.1337459
+    ],
+    [
+      37.9835201,
+      -1.1337928
+    ],
+    [
+      37.9834748,
+      -1.1338104
+    ],
+    [
+      37.9834206,
+      -1.1338305
+    ],
+    [
+      37.9834142,
+      -1.1338329
+    ],
+    [
+      37.9834032,
+      -1.133837
+    ],
+    [
+      37.983358,
+      -1.1338425
+    ],
+    [
+      37.9832524,
+      -1.1338469
+    ],
+    [
+      37.9832126,
+      -1.1338452
+    ],
+    [
+      37.9832212,
+      -1.1340072
+    ],
+    [
+      37.9832245,
+      -1.1341661
+    ],
+    [
+      37.9832235,
+      -1.1342813
+    ],
+    [
+      37.9832076,
+      -1.1346674
+    ],
+    [
+      37.9831798,
+      -1.1346836
+    ],
+    [
+      37.9831621,
+      -1.1349
+    ],
+    [
+      37.9831777,
+      -1.1350028
+    ],
+    [
+      37.9830776,
+      -1.1358496
+    ],
+    [
+      37.9830483,
+      -1.1360299
+    ],
+    [
+      37.9830162,
+      -1.1362221
+    ],
+    [
+      37.9829785,
+      -1.1364369
+    ],
+    [
+      37.9828832,
+      -1.1368964
+    ],
+    [
+      37.982912,
+      -1.1369049
+    ],
+    [
+      37.9830054,
+      -1.1369373
+    ],
+    [
+      37.9830091,
+      -1.1370483
+    ],
+    [
+      37.9830054,
+      -1.1369373
+    ],
+    [
+      37.982912,
+      -1.1369049
+    ],
+    [
+      37.9828832,
+      -1.1368964
+    ],
+    [
+      37.982877,
+      -1.1368943
+    ],
+    [
+      37.982512,
+      -1.1367661
+    ],
+    [
+      37.9824235,
+      -1.1366378
+    ],
+    [
+      37.9823026,
+      -1.136569
+    ],
+    [
+      37.9822752,
+      -1.1365358
+    ],
+    [
+      37.9822265,
+      -1.1364567
+    ],
+    [
+      37.9822016,
+      -1.1364298
+    ],
+    [
+      37.9821953,
+      -1.1364506
+    ],
+    [
+      37.9821685,
+      -1.1365389
+    ],
+    [
+      37.9821349,
+      -1.1366916
+    ],
+    [
+      37.9821685,
+      -1.1365389
+    ],
+    [
+      37.9821953,
+      -1.1364506
+    ],
+    [
+      37.9822016,
+      -1.1364298
+    ],
+    [
+      37.9822068,
+      -1.1364179
+    ],
+    [
+      37.9823324,
+      -1.1361349
+    ],
+    [
+      37.9823402,
+      -1.1360783
+    ],
+    [
+      37.982681,
+      -1.1361386
+    ],
+    [
+      37.9827828,
+      -1.1357329
+    ],
+    [
+      37.9827347,
+      -1.1357226
+    ],
+    [
+      37.9827484,
+      -1.135619
+    ],
+    [
+      37.9827951,
+      -1.1356289
+    ],
+    [
+      37.9828013,
+      -1.1355808
+    ],
+    [
+      37.9829139,
+      -1.1347062
+    ],
+    [
+      37.9828127,
+      -1.1346847
+    ],
+    [
+      37.9828281,
+      -1.1345683
+    ],
+    [
+      37.982775,
+      -1.1345567
+    ],
+    [
+      37.9827355,
+      -1.1345481
+    ],
+    [
+      37.9826715,
+      -1.134533
+    ],
+    [
+      37.9826086,
+      -1.1345173
+    ],
+    [
+      37.9826303,
+      -1.1344363
+    ],
+    [
+      37.98265,
+      -1.1343603
+    ],
+    [
+      37.9827836,
+      -1.13385
+    ],
+    [
+      37.9828177,
+      -1.1337087
+    ],
+    [
+      37.9828608,
+      -1.1335798
+    ],
+    [
+      37.9828115,
+      -1.133548
+    ],
+    [
+      37.9827812,
+      -1.1335195
+    ],
+    [
+      37.982759,
+      -1.1334893
+    ],
+    [
+      37.9826761,
+      -1.1333768
+    ],
+    [
+      37.982542,
+      -1.1335081
+    ],
+    [
+      37.9825134,
+      -1.1336162
+    ],
+    [
+      37.9824466,
+      -1.1337323
+    ],
+    [
+      37.9823462,
+      -1.1338488
+    ],
+    [
+      37.9822792,
+      -1.1339104
+    ],
+    [
+      37.9821842,
+      -1.1339858
+    ],
+    [
+      37.9822792,
+      -1.1339104
+    ],
+    [
+      37.9823462,
+      -1.1338488
+    ],
+    [
+      37.9824466,
+      -1.1337323
+    ],
+    [
+      37.9825134,
+      -1.1336162
+    ],
+    [
+      37.982542,
+      -1.1335081
+    ],
+    [
+      37.9826761,
+      -1.1333768
+    ],
+    [
+      37.9826503,
+      -1.1333419
+    ],
+    [
+      37.9826261,
+      -1.1333048
+    ],
+    [
+      37.9825981,
+      -1.1332695
+    ],
+    [
+      37.9825675,
+      -1.1332378
+    ],
+    [
+      37.9825347,
+      -1.1332099
+    ],
+    [
+      37.9824998,
+      -1.1331862
+    ],
+    [
+      37.9824633,
+      -1.1331669
+    ],
+    [
+      37.9824256,
+      -1.1331522
+    ],
+    [
+      37.9823868,
+      -1.1331422
+    ],
+    [
+      37.9823475,
+      -1.1331369
+    ],
+    [
+      37.982308,
+      -1.1331365
+    ],
+    [
+      37.9822687,
+      -1.133141
+    ],
+    [
+      37.9822408,
+      -1.1331476
+    ],
+    [
+      37.982222,
+      -1.1331529
+    ],
+    [
+      37.9821959,
+      -1.1331583
+    ],
+    [
+      37.9821363,
+      -1.1331706
+    ],
+    [
+      37.9820525,
+      -1.1332977
+    ],
+    [
+      37.9819535,
+      -1.1331931
+    ],
+    [
+      37.9819693,
+      -1.1331713
+    ],
+    [
+      37.9817644,
+      -1.1329139
+    ],
+    [
+      37.9817207,
+      -1.1328591
+    ],
+    [
+      37.9818686,
+      -1.1326595
+    ],
+    [
+      37.9818176,
+      -1.1325971
+    ],
+    [
+      37.9818627,
+      -1.1323714
+    ],
+    [
+      37.9816724,
+      -1.132143
+    ],
+    [
+      37.981695,
+      -1.1319888
+    ],
+    [
+      37.9817041,
+      -1.1318251
+    ],
+    [
+      37.9817082,
+      -1.1315449
+    ],
+    [
+      37.9816647,
+      -1.1315255
+    ],
+    [
+      37.9816011,
+      -1.1314933
+    ],
+    [
+      37.9813287,
+      -1.1313624
+    ],
+    [
+      37.9812803,
+      -1.13134
+    ],
+    [
+      37.9812923,
+      -1.1312612
+    ],
+    [
+      37.9813393,
+      -1.1309531
+    ],
+    [
+      37.9813468,
+      -1.1309034
+    ],
+    [
+      37.9813514,
+      -1.1308735
+    ],
+    [
+      37.9813595,
+      -1.1308204
+    ],
+    [
+      37.9813804,
+      -1.1306882
+    ],
+    [
+      37.9813559,
+      -1.1306632
+    ],
+    [
+      37.9813422,
+      -1.1306492
+    ],
+    [
+      37.9813302,
+      -1.1306369
+    ],
+    [
+      37.9812957,
+      -1.1306028
+    ],
+    [
+      37.9812547,
+      -1.1305623
+    ],
+    [
+      37.9809476,
+      -1.1303077
+    ],
+    [
+      37.9807686,
+      -1.1301923
+    ],
+    [
+      37.9806623,
+      -1.1301238
+    ],
+    [
+      37.9803855,
+      -1.1299455
+    ],
+    [
+      37.9801475,
+      -1.1297921
+    ],
+    [
+      37.9799497,
+      -1.1296646
+    ],
+    [
+      37.9799462,
+      -1.1296738
+    ],
+    [
+      37.9799319,
+      -1.1296923
+    ],
+    [
+      37.9799138,
+      -1.129704
+    ],
+    [
+      37.9799319,
+      -1.1296923
+    ],
+    [
+      37.9799462,
+      -1.1296738
+    ],
+    [
+      37.9799497,
+      -1.1296646
+    ],
+    [
+      37.9801475,
+      -1.1297921
+    ],
+    [
+      37.9803855,
+      -1.1299455
+    ],
+    [
+      37.9806623,
+      -1.1301238
+    ],
+    [
+      37.9807686,
+      -1.1301923
+    ],
+    [
+      37.9809476,
+      -1.1303077
+    ],
+    [
+      37.9812547,
+      -1.1305623
+    ],
+    [
+      37.9812957,
+      -1.1306028
+    ],
+    [
+      37.9813193,
+      -1.1305839
+    ],
+    [
+      37.9813374,
+      -1.1305715
+    ],
+    [
+      37.9813551,
+      -1.1305657
+    ],
+    [
+      37.9813694,
+      -1.1305636
+    ],
+    [
+      37.9814004,
+      -1.1304369
+    ],
+    [
+      37.9814018,
+      -1.1304198
+    ],
+    [
+      37.9814013,
+      -1.1304069
+    ],
+    [
+      37.981399,
+      -1.1303969
+    ],
+    [
+      37.9813918,
+      -1.1303876
+    ],
+    [
+      37.9813687,
+      -1.1303674
+    ],
+    [
+      37.9813734,
+      -1.1303539
+    ],
+    [
+      37.9813877,
+      -1.1303129
+    ],
+    [
+      37.9814169,
+      -1.1302474
+    ],
+    [
+      37.9814284,
+      -1.1302478
+    ],
+    [
+      37.9814407,
+      -1.1302429
+    ],
+    [
+      37.9814515,
+      -1.1302372
+    ],
+    [
+      37.9814588,
+      -1.1302248
+    ],
+    [
+      37.9814712,
+      -1.1301766
+    ],
+    [
+      37.9815097,
+      -1.1301928
+    ],
+    [
+      37.9815491,
+      -1.1302093
+    ],
+    [
+      37.9815976,
+      -1.130027
+    ],
+    [
+      37.9816008,
+      -1.1300183
+    ],
+    [
+      37.9816126,
+      -1.1299863
+    ],
+    [
+      37.9816322,
+      -1.1299438
+    ],
+    [
+      37.9816499,
+      -1.1299111
+    ],
+    [
+      37.9816555,
+      -1.1299004
+    ],
+    [
+      37.981667,
+      -1.1298836
+    ],
+    [
+      37.9816801,
+      -1.1298645
+    ],
+    [
+      37.9819973,
+      -1.1296204
+    ],
+    [
+      37.9820335,
+      -1.1295904
+    ],
+    [
+      37.9820514,
+      -1.1298912
+    ],
+    [
+      37.9820663,
+      -1.1301425
+    ],
+    [
+      37.9820702,
+      -1.1302087
+    ],
+    [
+      37.9821423,
+      -1.1302063
+    ],
+    [
+      37.982266,
+      -1.1307943
+    ],
+    [
+      37.9821703,
+      -1.1307899
+    ],
+    [
+      37.982165,
+      -1.1308575
+    ],
+    [
+      37.9821113,
+      -1.1312568
+    ],
+    [
+      37.9821089,
+      -1.1312745
+    ],
+    [
+      37.9822266,
+      -1.1313256
+    ],
+    [
+      37.9824955,
+      -1.1314459
+    ],
+    [
+      37.9825651,
+      -1.131477
+    ],
+    [
+      37.9825759,
+      -1.1314807
+    ],
+    [
+      37.9829692,
+      -1.1316134
+    ],
+    [
+      37.982993,
+      -1.1316191
+    ],
+    [
+      37.9830169,
+      -1.1314857
+    ],
+    [
+      37.9830167,
+      -1.131381
+    ],
+    [
+      37.9829825,
+      -1.1311201
+    ],
+    [
+      37.9830067,
+      -1.1311219
+    ],
+    [
+      37.9830219,
+      -1.131123
+    ],
+    [
+      37.9830869,
+      -1.1311262
+    ],
+    [
+      37.9831467,
+      -1.1311296
+    ],
+    [
+      37.9831616,
+      -1.1311288
+    ],
+    [
+      37.9831338,
+      -1.1309243
+    ],
+    [
+      37.9831293,
+      -1.130891
+    ],
+    [
+      37.9831258,
+      -1.1308651
+    ],
+    [
+      37.983121,
+      -1.1308295
+    ],
+    [
+      37.9830628,
+      -1.1302953
+    ]
+  ],
+  "stops": [
+    {
+      "id": 1,
+      "title": "Glorieta de España y Ayuntamiento",
+      "category": "El jardín junto al río",
+      "time": "PARADA 1 · Glorieta de España y Ayuntamiento",
+      "history": "La Glorieta reúne jardines, agua y arquitectura civil junto al Segura. El Ayuntamiento y el cercano Palacio Episcopal explican la importancia de este frente urbano como espacio de representación de la ciudad. El jardín suaviza esa solemnidad y convierte la plaza en un lugar de encuentro.",
+      "look": "Los parterres, las fuentes y el ritmo de ventanas y balcones del Ayuntamiento.",
+      "visit": "Aquí comienza y termina el paseo. Mira cómo se relacionan los jardines con el río y con las fachadas que los delimitan.",
+      "lat": 37.98332,
+      "lon": -1.13045,
+      "sources": [
+        {
+          "label": "Turismo de Murcia",
+          "url": "https://www.turismodemurcia.es/es/jardin-de-la-glorieta"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Plaza del Cardenal Belluga",
+      "category": "Una plaza, varias épocas",
+      "time": "PARADA 2 · Plaza del Cardenal Belluga",
+      "history": "La Catedral reúne etapas góticas, renacentistas y barrocas. Su fachada principal, concebida como un gran retablo de piedra, preside la plaza junto al Palacio Episcopal. El edificio municipal de Rafael Moneo incorpora otra época a esta conversación entre fachadas.",
+      "look": "Las columnas y esculturas de la fachada, y el contraste entre la piedra de la Catedral, el palacio y el edificio de Moneo.",
+      "visit": "La plaza permite contemplar el conjunto desde distintas distancias. La visita se centra en el exterior: cada fachada cuenta una forma de representar a la ciudad.",
+      "lat": 37.98394,
+      "lon": -1.12955,
+      "sources": [
+        {
+          "label": "Turismo de Murcia",
+          "url": "https://www.turismodemurcia.es/es/catedral-de-murcia"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Plaza de los Apóstoles",
+      "category": "La Catedral por su otro lado",
+      "time": "PARADA 3 · Plaza de los Apóstoles",
+      "history": "Rodear la Catedral descubre una arquitectura diferente de la fachada principal. La capilla de los Vélez muestra al exterior su volumen gótico y una cadena esculpida en piedra que abraza sus muros. La cercana puerta de los Apóstoles completa esta lectura de la Catedral como edificio de muchas épocas.",
+      "look": "La cadena de piedra y los contrafuertes de la capilla; después, compara sus formas con el barroco que acabas de ver.",
+      "visit": "Esta parada se disfruta desde la plaza. Continúa rodeando la Catedral hacia la plaza de la Cruz y la calle Trapería.",
+      "lat": 37.98396,
+      "lon": -1.12795,
+      "sources": [
+        {
+          "label": "Turismo de Murcia",
+          "url": "https://www.turismodemurcia.es/es/pasear-de-plaza-en-plaza"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Calle Trapería y Real Casino",
+      "category": "El comercio y la vida social",
+      "time": "PARADA 4 · Calle Trapería y Real Casino",
+      "history": "Trapería conserva en su nombre la memoria de los oficios y del comercio. En ella se encuentra el Real Casino, cuya construcción comenzó en el siglo XIX. La mezcla de lenguajes artísticos del edificio y sus salones refleja las formas de reunión y representación de la sociedad burguesa.",
+      "look": "La portada del Casino, sus relieves y los grandes ventanales que se asoman a la calle.",
+      "visit": "El recorrido observa la fachada y la calle. Los patios y salones del Casino forman parte de su historia, pero recorrer sus interiores sería una ampliación del paseo.",
+      "lat": 37.98545,
+      "lon": -1.12905,
+      "sources": [
+        {
+          "label": "Turismo de Murcia",
+          "url": "https://www.turismodemurcia.es/es/real-casino-de-murcia"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Plaza de Santo Domingo",
+      "category": "Una plaza para encontrarse",
+      "time": "PARADA 5 · Plaza de Santo Domingo",
+      "history": "Santo Domingo es uno de los grandes espacios de relación del centro histórico. La iglesia, las fachadas que rodean la plaza y el gran ficus forman un paisaje donde conviven arquitectura y vida cotidiana. Desde aquí, el paseo se abre hacia Alfonso X y el conjunto de Santa Clara.",
+      "look": "La escala del ficus frente a los edificios y las distintas fachadas que delimitan la plaza.",
+      "visit": "Recorre la plaza con calma antes de acercarte a Santa Clara. La sombra, los bancos y el espacio abierto ayudan a entender el papel de las plazas en la vida urbana.",
+      "lat": 37.98723,
+      "lon": -1.1291,
+      "sources": [
+        {
+          "label": "Turismo de Murcia",
+          "url": "https://www.turismodemurcia.es/es/pasear-de-plaza-en-plaza"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Santa Clara y Alfonso X",
+      "category": "La memoria del palacio",
+      "time": "PARADA 6 · Santa Clara y Alfonso X",
+      "history": "El monasterio de Santa Clara se levantó sobre un palacio islámico medieval. El conjunto conserva la memoria de distintas culturas y etapas de la ciudad, entre ellas la alberca del antiguo palacio. Su historia permite imaginar una Murcia anterior a las grandes fachadas barrocas.",
+      "look": "La relación entre el conjunto monástico y el paseo de Alfonso X; en la imagen interior, la alberca y sus galerías.",
+      "visit": "La parada se sitúa en el exterior del conjunto. La alberca pertenece al interior: su imagen explica la historia del lugar, sin convertir la entrada en parte necesaria del recorrido.",
+      "lat": 37.98843,
+      "lon": -1.13005,
+      "sources": [
+        {
+          "label": "Turismo de Murcia",
+          "url": "https://www.turismodemurcia.es/es/museo-convento-de-santa-clara"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Arco de Santo Domingo y Teatro Romea",
+      "category": "La ciudad sale a escena",
+      "time": "PARADA 7 · Arco de Santo Domingo y Teatro Romea",
+      "history": "El entorno del arco de Santo Domingo enlaza espacios del casco histórico con la plaza del Teatro Romea. El teatro, nacido en el siglo XIX, habla de la importancia de la vida cultural y de los lugares donde una ciudad se reúne para escuchar historias. Su fachada convierte la plaza en una antesala urbana.",
+      "look": "La composición de la fachada del teatro, sus balcones y el paso del arco entre calles y plazas.",
+      "visit": "El paseo contempla el teatro desde su plaza. Para llegar desde Santa Clara puedes volver hacia Santo Domingo y atravesar el arco; la línea del mapa recoge ese paso.",
+      "lat": 37.98712,
+      "lon": -1.13065,
+      "sources": [
+        {
+          "label": "Turismo de Murcia",
+          "url": "https://www.turismodemurcia.es/es/teatro-romea"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Calle Platería",
+      "category": "Los oficios escritos en la ciudad",
+      "time": "PARADA 8 · Calle Platería",
+      "history": "El nombre de Platería recuerda a los artesanos que trabajaban la plata y a una ciudad organizada también por sus oficios. Su encuentro con Trapería forma las conocidas Cuatro Esquinas. Estas calles permiten leer el casco histórico como una red de intercambios, talleres y encuentros.",
+      "look": "Los balcones, la escala estrecha de la calle y los cambios de dirección entre sus fachadas.",
+      "visit": "Baja desde el entorno del Romea hacia las Cuatro Esquinas y recorre Platería hacia Santa Catalina. La ruta sigue la calle para que el nombre y el lugar se entiendan juntos.",
+      "lat": 37.98555,
+      "lon": -1.1316,
+      "sources": [
+        {
+          "label": "Turismo de Murcia",
+          "url": "https://www.turismodemurcia.es/es/calles-plateria-y-traperia"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Plaza de Santa Catalina",
+      "category": "Una plaza de memoria cívica",
+      "time": "PARADA 9 · Plaza de Santa Catalina",
+      "history": "Santa Catalina fue uno de los espacios centrales de la vida histórica de Murcia. La iglesia y el entorno del Museo Ramón Gaya reúnen memoria religiosa, artística y ciudadana en una plaza de escala recogida. Su proximidad a las Flores permite comparar dos formas distintas de habitar el espacio público.",
+      "look": "Las fachadas que cierran la plaza y la relación de la iglesia con las calles que desembocan en ella.",
+      "visit": "Dedica una mirada al conjunto antes de seguir a las Flores. La parada se plantea en la plaza y no requiere una visita al museo ni al interior de la iglesia.",
+      "lat": 37.98505,
+      "lon": -1.1326,
+      "sources": [
+        {
+          "label": "Turismo de Murcia",
+          "url": "https://www.turismodemurcia.es/es/pasear-de-plaza-en-plaza"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Plaza de las Flores",
+      "category": "La ciudad conversa",
+      "time": "PARADA 10 · Plaza de las Flores",
+      "history": "Las plazas también cuentan la historia de cómo se relaciona la gente. En las Flores, la fuente, los edificios y el espacio para sentarse forman un escenario ligado al encuentro y a la cultura de compartir comida y conversación. Su nombre enlaza con la tradición de los puestos de flores.",
+      "look": "La fuente, los balcones y el modo en que las calles desembocan en este espacio pequeño y abierto.",
+      "visit": "Es un lugar para observar la vida de la ciudad y la relación entre plaza y barrio. Desde aquí, las calles conducen hacia San Pedro y Verónicas.",
+      "lat": 37.98465,
+      "lon": -1.13315,
+      "sources": [
+        {
+          "label": "Turismo de Murcia",
+          "url": "https://www.turismodemurcia.es/es/plaza-de-las-flores"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Mercado de Verónicas y muralla",
+      "category": "La huerta entra en la ciudad",
+      "time": "PARADA 11 · Mercado de Verónicas y muralla",
+      "history": "El mercado de Verónicas, de comienzos del siglo XX, continúa la tradición comercial del entorno del Arenal. Su arquitectura modernista cuenta una etapa de transformación urbana. Cerca del edificio, los restos de la muralla recuerdan la ciudad medieval y permiten enlazar la historia del abastecimiento con la de sus defensas.",
+      "look": "El ladrillo y los grandes vanos del mercado; en su entorno, la diferencia entre la construcción moderna y los restos medievales.",
+      "visit": "La fachada y los restos de muralla son el centro de esta parada exterior. El vínculo entre huerta, productos y ciudad aporta otra lectura del paisaje que vienes recorriendo.",
+      "lat": 37.9839,
+      "lon": -1.1341,
+      "sources": [
+        {
+          "label": "Turismo de Murcia",
+          "url": "https://www.turismodemurcia.es/es/mercado-de-veronicas"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Palacio del Almudí",
+      "category": "Guardar el grano, sostener la ciudad",
+      "time": "PARADA 12 · Palacio del Almudí",
+      "history": "El Almudí fue un depósito de grano. Su función recuerda que la vida urbana dependía del abastecimiento y de la relación con el territorio agrícola. El edificio forma parte del paisaje histórico del Plano de San Francisco, cerca del mercado y del río.",
+      "look": "La portada, los escudos y la sobriedad del volumen del antiguo almacén.",
+      "visit": "Observa el exterior antes de acercarte a los jardines del Malecón. Mercado, almacén y río permiten entender distintas piezas de la economía histórica de Murcia.",
+      "lat": 37.9835,
+      "lon": -1.13295,
+      "sources": [
+        {
+          "label": "Turismo Región de Murcia · Palacio del Almudí",
+          "url": "https://www.turismoregiondemurcia.es/es/monumento/palacio-del-almudi-328/"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Jardines y comienzo del Malecón",
+      "category": "Entre la ciudad y la huerta",
+      "time": "PARADA 13 · Jardines y comienzo del Malecón",
+      "history": "El Malecón nació como protección frente a las crecidas del Segura y se transformó también en un lugar de paseo. Su trazado elevado y los jardines cercanos hacen visible la relación entre la ciudad, el agua y la huerta. Aquí cambia el ritmo del recorrido y ganan presencia los árboles y el paisaje.",
+      "look": "El desnivel del paseo y la relación entre la piedra, los jardines y el horizonte de la huerta.",
+      "visit": "La ruta hace una vuelta corta por los jardines y el comienzo del paseo elevado. Después regresa hacia la pasarela de Manterola; no recorre el Malecón completo.",
+      "lat": 37.98255,
+      "lon": -1.1355,
+      "sources": [
+        {
+          "label": "Turismo de Murcia",
+          "url": "https://www.turismodemurcia.es/es/paseo-del-malecon"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Pasarela de Manterola y río Segura",
+      "category": "Otra forma de cruzar el río",
+      "time": "PARADA 14 · Pasarela de Manterola y río Segura",
+      "history": "La pasarela de Manterola incorpora una estructura ligera al paisaje de puentes del Segura. Frente a la masa de piedra del Puente Viejo, su tablero y sus tirantes ofrecen otra manera de resolver el cruce. Desde aquí se entiende el río como un espacio que conecta barrios y recorridos.",
+      "look": "El mástil, los tirantes y la curva del tablero sobre el agua.",
+      "visit": "Cruza hacia el barrio del Carmen y continúa por el paseo de la ribera. La siguiente parada lleva al jardín de Floridablanca.",
+      "lat": 37.98245,
+      "lon": -1.1332,
+      "sources": [
+        {
+          "label": "Turismo de Murcia",
+          "url": "https://www.turismodemurcia.es/es/recorrer-el-rio-puente-a-puente"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Jardín de Floridablanca e iglesia del Carmen",
+      "category": "El jardín del otro lado",
+      "time": "PARADA 15 · Jardín de Floridablanca e iglesia del Carmen",
+      "history": "El jardín de Floridablanca forma parte de la memoria del barrio del Carmen. Sus árboles, caminos y monumentos reúnen paisaje e historia urbana. La fachada de la iglesia del Carmen, visible desde el jardín, completa un conjunto que permite conocer Murcia al otro lado del Segura.",
+      "look": "Los grandes ficus, sus raíces y la sombra que proyectan sobre los caminos.",
+      "visit": "Recorre el jardín y observa la iglesia desde el exterior. La vuelta continúa hacia el Puente de los Peligros para cerrar el paseo en la Glorieta.",
+      "lat": 37.98042,
+      "lon": -1.13,
+      "sources": [
+        {
+          "label": "Turismo de Murcia",
+          "url": "https://www.turismodemurcia.es/es/jardin-de-floridablanca"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Puente de los Peligros",
+      "category": "Volver al otro lado",
+      "time": "PARADA 16 · Puente de los Peligros",
+      "history": "El Puente de los Peligros, también llamado Puente Viejo, es un puente de piedra del siglo XVIII. Sus dos arcos unen el centro histórico con el barrio del Carmen. El nombre recuerda la imagen de la Virgen de los Peligros situada en el extremo del Carmen.",
+      "look": "Los dos arcos, el apoyo central y las vistas del río hacia los otros puentes.",
+      "visit": "Cruza hacia el centro y regresa a la Glorieta. El paseo termina donde comenzó: junto al río que ha acompañado buena parte de la historia de Murcia.",
+      "lat": 37.98275,
+      "lon": -1.13155,
+      "sources": [
+        {
+          "label": "Turismo de Murcia",
+          "url": "https://www.turismodemurcia.es/es/puente-de-los-peligros"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": 2,
+      "title": "La ciudad en sus fachadas",
+      "copy": "Catedral, Palacio Episcopal y arquitectura de distintas épocas."
+    },
+    {
+      "id": 10,
+      "title": "De plaza en plaza",
+      "copy": "Espacios pequeños para descubrir la vida cotidiana de Murcia."
+    },
+    {
+      "id": 13,
+      "title": "El río y la huerta",
+      "copy": "Un cambio de ritmo entre jardines, puentes y la memoria del agua."
+    }
+  ],
+  "coverPhoto": {
+    "title": "File:Murcia 2022 - West facade 2.jpg",
+    "author": "Fernando",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Murcia_2022_-_West_facade_2.jpg",
+    "id": 2,
+    "file": "assets/murcia/02.webp",
+    "caption": "Fachada principal de la Catedral de Murcia, en la plaza del Cardenal Belluga.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murcia_2022_-_West_facade_2.jpg",
+    "adaptation": "Fotografía redimensionada y convertida a WebP. Las imágenes de archivo conservan su contexto histórico.",
+    "watercolorFile": "assets/watercolor/murcia-cover.webp",
+    "bytes": 417800
+  }
+}

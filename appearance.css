@@ -333,6 +333,9 @@ body[data-route=ricote] .skin-preview[data-hp-layout=journal] .mini-photo{backgr
 html[data-hp-skin=cuaderno] .journal-cover.journal-cover-single{margin-inline:0;background:transparent;padding:0;border-radius:0;box-shadow:none}
 body[data-route=cartagena] .skin-preview[data-hp-layout=journal] .mini-photo{background-image:url('assets/watercolor/cartagena-1-0.webp')!important}
 body[data-route=ricote] .skin-preview[data-hp-layout=journal] .mini-photo{background-image:url('assets/watercolor/ricote-4-0.webp')!important}
+body[data-route=murcia] .skin-preview[data-hp-layout=journal] .mini-photo{background-image:url('assets/watercolor/murcia-cover.webp')!important}
+body[data-route=murcia] .journal-route-slip i,
+html[data-hp-skin=cuaderno] body[data-route=murcia] .look-box::after{background-image:url('assets/watercolor/murcia-cover.webp')}
 
 /* Overlay the same action on the photograph or journal watercolor in every skin. */
 html[data-hp-skin] #homeView .hero-start{position:relative;inset:auto;grid-area:photo;align-self:center;justify-self:center;justify-content:center;margin:0 16px;z-index:4;transform:none;min-height:52px;padding:13px 26px;background:rgba(31,43,38,.64);color:#fff;border:1px solid #ffffff3d;border-radius:8px;box-shadow:0 2px 12px #0002;text-shadow:0 1px 2px #0003}
