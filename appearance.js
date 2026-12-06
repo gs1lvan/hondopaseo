@@ -84,7 +84,7 @@
     scope.querySelectorAll('.hp-menu-item').forEach(el => {
       const slot = el.querySelector('.hp-menu-icon'); if (!slot) return;
       const label = el.querySelector('strong')?.textContent || '';
-      const type = el.id === 'hpExperienceButton' ? 'walk' : el.id === 'hpSavedToggle' ? 'saved' : el.id === 'hpRouteHome' ? 'home' : el.id === 'hpAppearanceButton' ? 'appearance' : label.includes('Favoritos') ? 'heart' : label.includes('notas') ? 'notes' : 'settings';
+      const type = el.id === 'hpExperienceButton' ? 'walk' : el.id === 'hpSavedToggle' ? 'saved' : ['hpRouteHome','hpAppHome'].includes(el.id) ? 'home' : el.id === 'hpAppearanceButton' ? 'appearance' : label.includes('Favoritos') ? 'heart' : label.includes('notas') ? 'notes' : 'settings';
       slot.innerHTML = icons(style,type);
     });
     scope.querySelectorAll('.close-button').forEach(el => {el.innerHTML = icons(style,'close');});

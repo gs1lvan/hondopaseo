@@ -71,7 +71,7 @@ def main():
         'href="data:application/vnd.google-earth.kml+xml;base64,' + encode_file(ROOT / kml_name) +
         '" download="' + kml_name + '"')
     page = page.replace('assets/cartagena-01-puerto.webp', photos[0]['file'])
-    menu = (ROOT / 'menu.js').read_text(encoding='utf-8').replace('href="murcia.html#inicio"', 'href="https://gs1lvan.github.io/hondopaseo/murcia.html#inicio"').replace('href="ricote.html#inicio"', 'href="https://gs1lvan.github.io/hondopaseo/ricote.html#inicio"')
+    menu = (ROOT / 'menu.js').read_text(encoding='utf-8').replace('href="index.html"', 'href="https://gs1lvan.github.io/hondopaseo/"').replace('href="murcia.html#inicio"', 'href="https://gs1lvan.github.io/hondopaseo/murcia.html#inicio"').replace('href="ricote.html#inicio"', 'href="https://gs1lvan.github.io/hondopaseo/ricote.html#inicio"')
     swipe = (ROOT / 'swipe.js').read_text(encoding='utf-8')
     progress = (ROOT / 'route-progress.js').read_text(encoding='utf-8')
     experience = (ROOT / 'experience.js').read_text(encoding='utf-8')
