@@ -344,7 +344,66 @@ document.addEventListener('hondopaseo:appearance-changed',()=>{
   });
   if(mode==='guide')renderStopPhotos(selectedStopPhoto);
 });
-function locate(){if(!navigator.geolocation){$('mapMessage').textContent='Este navegador no permite consultar la ubicación.';return;}$('locateButton').disabled=true;$('mapMessage').textContent='Buscando tu ubicación…';navigator.geolocation.getCurrentPosition(p=>{$('locateButton').disabled=false;const point=[p.coords.latitude,p.coords.longitude];if(userMarker)userMarker.remove();userMarker=L.circleMarker(point,{radius:8,color:'white',weight:3,fillColor:'#147dc0',fillOpacity:1}).addTo(map);if(!L.latLngBounds(guide.stops.map(stop=>[stop.lat,stop.lon])).pad(0.5).contains(point)){$('mapMessage').textContent='Tu ubicación está lejos de esta ruta. El mapa sigue mostrando el recorrido.';}else{map.setView(point,17);$('mapMessage').textContent='Ubicación aproximada. Sigue las calles y la señalización local.';}},()=>{$('locateButton').disabled=false;$('mapMessage').textContent='No se ha podido obtener tu ubicación. Puedes usar el mapa sin compartirla.';},{enableHighAccuracy:true,timeout:12000,maximumAge:60000});}
+function reducedLocationMotion(){return window.matchMedia?.('(prefers-reduced-motion: reduce)').matches===true;}
+function moveUserPosition(point){
+  if(!userMarker){
+    userMarker=L.circleMarker(point,{radius:8,color:'white',weight:3,fillColor:'#147dc0',fillOpacity:1}).addTo(map);
+    return Promise.resolve();
+  }
+  const previous=userMarker.getLatLng(),from=[previous.lat,previous.lng];
+  if(reducedLocationMotion()||!$('mapDialog').open||document.hidden||
+    (from[0]===point[0]&&from[1]===point[1])){
+    userMarker.setLatLng(point);return Promise.resolve();
+  }
+  // Move the existing dot between fixes; this is not continuous GPS tracking.
+  return new Promise(resolve=>{
+    const started=performance.now(),duration=1100;
+    function frame(now){
+      const progress=Math.min(1,Math.max(0,(now-started)/duration));
+      if(progress===1||!$('mapDialog').open||document.hidden||reducedLocationMotion()){
+        userMarker.setLatLng(point);resolve();return;
+      }
+      const eased=progress*progress*(3-2*progress);
+      userMarker.setLatLng([from[0]+(point[0]-from[0])*eased,from[1]+(point[1]-from[1])*eased]);
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  });
+}
+function locate(){
+  const button=$('locateButton'),message=$('mapMessage');
+  if(button.disabled)return;
+  if(!navigator.geolocation){message.textContent='Este navegador no permite consultar la ubicación.';return;}
+  if(!map){message.textContent='El mapa no se ha podido cargar. Vuelve a abrirlo para consultar tu ubicación.';return;}
+  button.disabled=true;button.textContent='Recalculando…';
+  button.classList.add('is-locating');button.setAttribute('aria-busy','true');
+  message.textContent='Recalculando posición…';
+  const finish=()=>{
+    button.disabled=false;button.textContent='Mi ubicación';
+    button.classList.remove('is-locating');button.removeAttribute('aria-busy');
+  };
+  const failed=()=>{
+    finish();message.textContent='No se ha podido obtener tu ubicación. Puedes volver a intentarlo.'+(userMarker?' El mapa conserva la última posición conocida.':'');
+  };
+  try{
+    navigator.geolocation.getCurrentPosition(async position=>{
+      try{
+        const point=[position.coords.latitude,position.coords.longitude];
+        const nearby=L.latLngBounds(guide.stops.map(stop=>[stop.lat,stop.lon])).pad(0.5).contains(point);
+        if(nearby&&$('mapDialog').open){
+          if(userMarker&&!reducedLocationMotion()){
+            // Keep both fixes in view so the movement is visible before centring.
+            map.fitBounds(L.latLngBounds([userMarker.getLatLng(),point]),{padding:[36,36],maxZoom:17,animate:false});
+          }else map.setView(point,17,{animate:false});
+        }
+        await moveUserPosition(point);
+        if(nearby&&$('mapDialog').open)map.panTo(point,{animate:!reducedLocationMotion(),duration:0.35});
+        message.textContent=nearby?'Posición actualizada. Ubicación aproximada: sigue las calles y la señalización local.':'Tu ubicación está lejos de esta ruta. El mapa sigue mostrando el recorrido.';
+        finish();
+      }catch{failed();}
+    },failed,{enableHighAccuracy:true,timeout:12000,maximumAge:0});
+  }catch{failed();}
+}
 function buildHome(){updateRouteDistances();setPhoto($('heroPhoto'),0);const h=$('highlights');(guide.highlights||[]).forEach(item=>{const b=document.createElement('button');b.className='highlight';const img=document.createElement('img');img.className='highlight-image';img.loading='lazy';setPhoto(img,item.id-1);const tag=document.createElement('span');tag.className='eyebrow';tag.textContent=categoryAt(item.id-1);const title=document.createElement('h3');title.textContent=item.title;const copy=document.createElement('p');copy.textContent=item.copy;b.append(img,tag,title,copy);b.onclick=()=>openStop(item.id-1);h.append(b);});updateStartButton();}
 function buildCredits(){const root=$('creditsList');root.replaceChildren();guide.stops.forEach((s,i)=>{const list=photosFor(i);if(!list.length)return;const section=document.createElement('section');section.className='credits-item';const heading=document.createElement('h3');heading.textContent=`${String(i+1).padStart(2,'0')}. ${simpleTitle(i)}`;section.append(heading);list.forEach(photo=>{const block=document.createElement('div'),caption=document.createElement('p');caption.textContent=photo.caption||photo.title||simpleTitle(i);block.append(caption);appendPhotoCredit(block,photo);section.append(block);});root.append(section);});
   const reference=guide.coverPhoto||(routeId==='ricote'?photoAt(6)?.gallery?.[1]:photoAt(13));

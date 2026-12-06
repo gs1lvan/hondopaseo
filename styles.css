@@ -109,3 +109,8 @@
 /* Place each stop's identity before its photo, keeping the reading column alignment. */
 .stop-heading{max-width:740px;padding:26px 30px 0;margin:0 auto}
 @media(max-width:600px){.stop-heading{padding:19px 22px 0}}
+
+/* Feedback stays visible while obtaining and animating a fresh location fix. */
+#locateButton.is-locating::before{content:'';display:inline-block;width:12px;height:12px;margin-right:8px;vertical-align:-2px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:hp-location-spin .8s linear infinite}
+@keyframes hp-location-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#locateButton.is-locating::before{animation:none}}

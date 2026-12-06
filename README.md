@@ -154,3 +154,7 @@ Todas las fichas muestran `PARADA N · Nombre`, el título y el botón de copiar
 ### Icono de la aplicación
 
 La identidad de HondoPaseo es la acuarela del puerto de Cartagena elegida como logotipo. Se comparte en las dos rutas, el botón de inicio de la cabecera y las vistas de Apariencia. El manifiesto incluye PNG de 192 y 512 px y una variante de 512 px con margen para iconos adaptables de Android. Se añaden favicon, icono de inicio de iOS y una alternativa SVG con la misma ilustración. Los recursos se incluyen en la caché y el exportador los integra en el HTML autónomo.
+
+### Actualizar mi ubicación
+
+Cada pulsación de «Mi ubicación» solicita una posición nueva, sin reutilizar una lectura anterior. El botón muestra «Recalculando…», con un indicador, y el mapa anuncia «Recalculando posición…». La primera consulta coloca el punto azul; las siguientes desplazan el mismo punto desde la última posición conocida hasta la nueva durante aproximadamente un segundo. Si ambas posiciones coinciden, no se simula movimiento. Cerca de la ruta se muestran ambas posiciones durante el desplazamiento y después se centra la nueva; lejos de ella se mantiene el recorrido visible. Se respeta Reducir movimiento. Un fallo conserva la última posición y permite reintentar. No hay seguimiento continuo ni cambios automáticos de parada.
