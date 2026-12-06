@@ -390,15 +390,15 @@ function locate(){
       try{
         const point=[position.coords.latitude,position.coords.longitude];
         const nearby=L.latLngBounds(guide.stops.map(stop=>[stop.lat,stop.lon])).pad(0.5).contains(point);
-        if(nearby&&$('mapDialog').open){
+        if($('mapDialog').open){
           if(userMarker&&!reducedLocationMotion()){
             // Keep both fixes in view so the movement is visible before centring.
             map.fitBounds(L.latLngBounds([userMarker.getLatLng(),point]),{padding:[36,36],maxZoom:17,animate:false});
           }else map.setView(point,17,{animate:false});
         }
         await moveUserPosition(point);
-        if(nearby&&$('mapDialog').open)map.panTo(point,{animate:!reducedLocationMotion(),duration:0.35});
-        message.textContent=nearby?'Posición actualizada. Ubicación aproximada: sigue las calles y la señalización local.':'Tu ubicación está lejos de esta ruta. El mapa sigue mostrando el recorrido.';
+        if($('mapDialog').open)map.setView(point,17,{animate:!reducedLocationMotion()});
+        message.textContent=nearby?'Posición actualizada. Ubicación aproximada: sigue las calles y la señalización local.':'Posición actualizada. Estás lejos de la ruta. Pulsa «Ver toda la ruta» para volver al recorrido.';
         finish();
       }catch{failed();}
     },failed,{enableHighAccuracy:true,timeout:12000,maximumAge:0});
