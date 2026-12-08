@@ -373,3 +373,10 @@ html[data-hp-skin] .topbar .brand-route-meta{font-family:var(--hp-body);font-siz
   html[data-hp-skin] #guideTools .nav-button svg{width:17px;height:17px}
   html[data-hp-skin=cuaderno] .topbar .hp-brand{font-size:20px}
 }
+
+/* Keep the route introduction close to the cover after removing its duplicate action. */
+html[data-hp-skin] #homeView .hero{padding-bottom:0}
+html[data-hp-skin] #homeView .hero + .home-body{padding-top:32px}
+@media(max-width:600px){
+  html[data-hp-skin] #homeView .hero + .home-body{padding-top:24px}
+}
